@@ -6,7 +6,7 @@ use axum::body::Body;
 use axum::http::{Request, StatusCode, header};
 use axum::middleware;
 use axum::routing::{get, post};
-use jsonwebtoken::{DecodingKey, EncodingKey, Header, Validation, decode, encode};
+use jsonwebtoken::{Algorithm, DecodingKey, EncodingKey, Header, Validation, decode, encode};
 use tower::ServiceExt;
 
 use aionui_auth::{
@@ -223,7 +223,7 @@ fn identity_echo_app(
 
 fn expired_token(jwt_service: &JwtService, secret: &str, user_id: &str, username: &str) -> String {
     let token = jwt_service.sign(user_id, username).unwrap();
-    let mut validation = Validation::default();
+    let mut validation = Validation::new(Algorithm::HS256);
     validation.validate_exp = false;
     validation.validate_aud = false;
 
@@ -235,7 +235,7 @@ fn expired_token(jwt_service: &JwtService, secret: &str, user_id: &str, username
     claims.exp = 1001;
 
     encode(
-        &Header::default(),
+        &Header::new(Algorithm::HS256),
         &claims,
         &EncodingKey::from_secret(secret.as_bytes()),
     )

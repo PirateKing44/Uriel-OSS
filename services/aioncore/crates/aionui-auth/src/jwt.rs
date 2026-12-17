@@ -4,7 +4,7 @@ use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
 use base64::Engine as _;
 use dashmap::DashMap;
-use jsonwebtoken::{DecodingKey, EncodingKey, Header, Validation, decode, encode};
+use jsonwebtoken::{Algorithm, DecodingKey, EncodingKey, Header, Validation, decode, encode};
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 
@@ -165,7 +165,7 @@ impl JwtService {
             .map_err(|e| AuthError::TokenInvalid(format!("Secret lock poisoned: {e}")))?;
 
         encode(
-            &Header::default(),
+            &Header::new(Algorithm::HS256),
             &claims,
             &EncodingKey::from_secret(secret.as_bytes()),
         )
@@ -186,7 +186,7 @@ impl JwtService {
             .read()
             .map_err(|e| AuthError::TokenInvalid(format!("Secret lock poisoned: {e}")))?;
 
-        let mut validation = Validation::default();
+        let mut validation = Validation::new(Algorithm::HS256);
         validation.set_issuer(&[JWT_ISSUER]);
         validation.set_audience(&[JWT_AUDIENCE]);
 
@@ -266,7 +266,7 @@ impl JwtService {
     /// Try to extract the expiry time from a token without rejecting expired tokens.
     fn extract_expiry(&self, token: &str) -> Option<u64> {
         let secret = self.secret.read().ok()?;
-        let mut validation = Validation::default();
+        let mut validation = Validation::new(Algorithm::HS256);
         validation.validate_exp = false;
         validation.set_issuer(&[JWT_ISSUER]);
         validation.set_audience(&[JWT_AUDIENCE]);
@@ -438,7 +438,7 @@ mod tests {
             token_type: TokenType::Access,
         };
         let token = encode(
-            &Header::default(),
+            &Header::new(Algorithm::HS256),
             &claims,
             &EncodingKey::from_secret(secret.as_bytes()),
         )
@@ -521,7 +521,7 @@ mod tests {
             token_type: TokenType::Access,
         };
         let token = encode(
-            &Header::default(),
+            &Header::new(Algorithm::HS256),
             &claims,
             &EncodingKey::from_secret(secret.as_bytes()),
         )
@@ -728,7 +728,7 @@ mod tests {
         let now = now_secs().unwrap();
         let secret = service.secret.read().unwrap();
         let token = encode(
-            &Header::default(),
+            &Header::new(Algorithm::HS256),
             &LegacyClaims {
                 user_id: "user_1".into(),
                 username: "admin".into(),

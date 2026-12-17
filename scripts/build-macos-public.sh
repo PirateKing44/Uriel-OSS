@@ -47,9 +47,28 @@ ln -s "$(command -v bun)" "$release_root/build-tools/bunx"
 export PATH="$release_root/build-tools:$PATH"
 export NODE_OPTIONS=--max-old-space-size=8192
 export CARGO_BUILD_JOBS="${CARGO_BUILD_JOBS:-3}"
+# Linker debug records can retain physical toolchain paths even with
+# compiler prefix remapping enabled.
+export CARGO_PROFILE_RELEASE_STRIP=debuginfo
 unset RUSTFLAGS
-# Unit separators preserve build directories containing spaces.
-export CARGO_ENCODED_RUSTFLAGS="--remap-path-prefix=$repo_root=/src"$'\x1f'"--remap-path-prefix=$release_root=/build"$'\x1f'"--remap-path-prefix=$HOME=/home/builder"
+# rustc can record both the path passed by the caller and its resolved
+# location. Cargo and rustup may live outside an isolated build HOME.
+typeset -a remaps
+add_path_remap() {
+  local original="$1" replacement="$2"
+  [[ -n "$original" && "$original" != / && "$original" != *$'\x1f'* ]] || return 2
+  remaps+=("--remap-path-prefix=$original=$replacement")
+  if [[ "$original" != "${original:A}" ]]; then
+    remaps+=("--remap-path-prefix=${original:A}=$replacement")
+  fi
+}
+# rustc uses the last matching prefix. Put specific paths last.
+add_path_remap "$HOME" /home/builder
+add_path_remap "${RUSTUP_HOME:-$HOME/.rustup}" /toolchains
+add_path_remap "${CARGO_HOME:-$HOME/.cargo}" /cargo
+add_path_remap "$release_root" /build
+add_path_remap "$repo_root" /src
+export CARGO_ENCODED_RUSTFLAGS="${(pj:\x1f:)remaps}"
 
 # Build the backend from this candidate's source. prepare-aioncore receives
 # this local bundle and must not download a binary from a release or artifact.
@@ -69,6 +88,8 @@ mkdir -p "$backend_bundle"
   CARGO_TARGET_DIR="$backend_target" cargo build --release --locked --bin aioncore --target aarch64-apple-darwin
 )
 cp "$backend_target/aarch64-apple-darwin/release/aioncore" "$backend_bundle/aioncore"
+# Catch embedded paths before creating any distributable archive.
+python3 "$repo_root/scripts/scan-artifacts.py" "$URIELOSS_PRIVATE_IDENTIFIER_FILE" "$backend_bundle"
 "$backend_bundle/aioncore" --data-dir "$prepare_data" prepare-managed-resources --bundle-out "$backend_bundle/managed-resources"
 rm -rf -- "$prepare_data"
 export AIONUI_BACKEND_LOCAL_BUNDLE_DIR="$backend_bundle"
@@ -77,9 +98,24 @@ export AIONUI_BACKEND_LOCAL_BUNDLE_DIR="$backend_bundle"
 [[ -f "$backend_bundle/managed-resources/manifest.json" ]] || { print -u2 'Missing managed resources'; exit 1; }
 mkdir -p public/licenses
 for file in LICENSE NOTICE THIRD_PARTY_NOTICES.md; do cp "$repo_root/$file" "public/licenses/$file"; done
-bun install --frozen-lockfile
+# better-sqlite3 ships a native arm64 build. Skip the best-effort local
+# node-gyp rebuild and require a working binding before and after packaging.
+check_sqlite() {
+  node - "$1" <<'NODE'
+const Database = require(process.argv[2]);
+const db = new Database(':memory:');
+try {
+  if (db.prepare('SELECT 1').pluck().get() !== 1) throw new Error('SQLite smoke test failed');
+} finally {
+  db.close();
+}
+NODE
+}
+CI=true bun install --frozen-lockfile
+check_sqlite "$app_root/node_modules/better-sqlite3"
 node scripts/build-with-builder.js arm64 --mac --arm64 --force "-c.extraMetadata.version=$version"
 
+check_sqlite "$app_root/out/mac-arm64/Uriel.app/Contents/Resources/app.asar.unpacked/node_modules/better-sqlite3"
 artifact="Uriel-$version-mac-arm64"
 for file in "out/$artifact.dmg" "out/$artifact.zip"; do
   [[ -f "$file" ]] || { print -u2 "Expected artifact was not built: $file"; exit 1; }

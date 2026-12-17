@@ -69,7 +69,7 @@ serde_json.workspace = true
 sha2.workspace = true
 sqlx.workspace = true
 reqwest.workspace = true
-rmcp = { version = "1.5", features = ["server", "transport-io", "schemars"] }
+rmcp = { version = "2.1", features = ["server", "transport-io", "schemars"] }
 anyhow.workspace = true
 async-trait.workspace = true
 rpassword.workspace = true

@@ -44,9 +44,10 @@ async function main() {
     version: '1.0.0',
   });
 
-  server.tool(
+  server.registerTool(
     'aionui_image_generation',
-    `REQUIRED tool for generating or editing images. You MUST use this tool for ANY image generation request.
+    {
+      description: `REQUIRED tool for generating or editing images. You MUST use this tool for ANY image generation request.
 
 CRITICAL: You (the AI assistant) CANNOT generate images directly. You MUST call this tool for:
 - Creating/generating any new images from text descriptions
@@ -75,18 +76,19 @@ Output:
 - Returns image path and AI description/analysis
 
 IMPORTANT: When user provides multiple images, ALWAYS pass ALL images to the image_uris parameter as an array.`,
-    {
-      prompt: z
-        .string()
-        .describe(
-          'The text prompt in English that must clearly specify the operation type: "Generate image: [description]" for creating new images, "Analyze image: [what to analyze]" for image recognition/analysis, or "Edit image: [modifications]" for image editing.'
-        ),
-      image_uris: z
-        .array(z.string())
-        .optional()
-        .describe(
-          'Optional: Array of paths to existing local image files or HTTP/HTTPS URLs to edit/modify. Examples: ["test.jpg", "https://example.com/img.png"]. For single image, use array format: ["test.jpg"]. Relative paths are resolved against the current working directory.'
-        ),
+      inputSchema: {
+        prompt: z
+          .string()
+          .describe(
+            'The text prompt in English that must clearly specify the operation type: "Generate image: [description]" for creating new images, "Analyze image: [what to analyze]" for image recognition/analysis, or "Edit image: [modifications]" for image editing.'
+          ),
+        image_uris: z
+          .array(z.string())
+          .optional()
+          .describe(
+            'Optional: Array of paths to existing local image files or HTTP/HTTPS URLs to edit/modify. Examples: ["test.jpg", "https://example.com/img.png"]. For single image, use array format: ["test.jpg"]. Relative paths are resolved against the current working directory.'
+          ),
+      },
     },
     async ({ prompt, image_uris }) => {
       const provider = getProviderFromEnv();

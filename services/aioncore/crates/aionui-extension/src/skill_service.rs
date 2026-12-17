@@ -2109,8 +2109,10 @@ fn extract_zip_archive(archive_path: &Path, destination: &Path) -> Result<(), Ex
 
     for index in 0..archive.len() {
         let mut entry = archive.by_index(index).map_err(zip_error)?;
-        let entry_name = entry.name().to_string();
-        reject_zip_symlink(&entry)?;
+        let entry_name = entry.name().map_err(zip_error)?;
+        if entry.is_symlink() {
+            return Err(ExtensionError::SkillImportSymlinkEntry(entry_name.into_owned()));
+        }
         let relative_path = safe_zip_entry_path(&entry_name)?;
         let output_path = destination.join(relative_path);
 
@@ -2153,15 +2155,6 @@ fn safe_zip_entry_path(name: &str) -> Result<PathBuf, ExtensionError> {
     }
 
     Ok(safe_path)
-}
-
-fn reject_zip_symlink(entry: &zip::read::ZipFile<'_>) -> Result<(), ExtensionError> {
-    if let Some(mode) = entry.unix_mode()
-        && mode & 0o170000 == 0o120000
-    {
-        return Err(ExtensionError::SkillImportSymlinkEntry(entry.name().to_string()));
-    }
-    Ok(())
 }
 
 fn zip_error(err: zip::result::ZipError) -> ExtensionError {
@@ -3012,6 +3005,21 @@ mod tests {
         assert!(user_root.join("zip-one").join("data.txt").exists());
         assert!(!user_root.join("zip-one").is_symlink());
         assert!(!user_root.join(".import-tmp").join("skills.zip").exists());
+    }
+
+    #[test]
+    fn zip_import_rejects_symlinks_before_writing() {
+        let tmp = TempDir::new().unwrap();
+        let archive = tmp.path().join("skills.zip");
+        let mut writer = zip::ZipWriter::new(std::fs::File::create(&archive).unwrap());
+        writer
+            .add_symlink("alias", "target", zip::write::SimpleFileOptions::default())
+            .unwrap();
+        writer.finish().unwrap();
+
+        let result = extract_zip_archive(&archive, tmp.path());
+        assert!(matches!(result, Err(ExtensionError::SkillImportSymlinkEntry(name)) if name == "alias"));
+        assert!(tmp.path().join("alias").symlink_metadata().is_err());
     }
 
     #[tokio::test]
