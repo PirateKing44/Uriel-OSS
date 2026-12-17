@@ -6,6 +6,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 
 const require = createRequire(import.meta.url);
 const afterPack = require('../../../scripts/afterPack.js') as {
+  verifySqlitePrebuild: (resourcesDir: string, platform: string, arch: string) => void;
   restoreMacOSHelperBundleNames: (appOutDir: string, productFilename: string) => void;
 };
 
@@ -25,6 +26,21 @@ afterEach(() => {
 });
 
 describe('macOS packaged helper compatibility', () => {
+  it('requires a matching SQLite binding and rejects a stale build that takes precedence', () => {
+    const resources = mkdtempSync(join(tmpdir(), 'uriel-sqlite-'));
+    temporaryDirectories.push(resources);
+    const sqlite = join(resources, 'app.asar.unpacked', 'node_modules', 'better-sqlite3');
+    const check = () => afterPack.verifySqlitePrebuild(resources, 'darwin', 'arm64');
+    mkdirSync(join(sqlite, 'prebuilds'), { recursive: true });
+    writeFileSync(join(sqlite, 'prebuilds', 'darwin-x64.node'), 'fixture');
+    expect(check).toThrow('Missing SQLite binding');
+    writeFileSync(join(sqlite, 'prebuilds', 'darwin-arm64.node'), 'fixture');
+    expect(check).not.toThrow();
+    mkdirSync(join(sqlite, 'build', 'Release'), { recursive: true });
+    writeFileSync(join(sqlite, 'build', 'Release', 'better_sqlite3.node'), 'fixture');
+    expect(check).toThrow('shadow');
+  });
+
   it('restores Electron helper bundle, executable, and plist names before signing', () => {
     const appOutDir = mkdtempSync(join(tmpdir(), 'uriel-after-pack-'));
     temporaryDirectories.push(appOutDir);

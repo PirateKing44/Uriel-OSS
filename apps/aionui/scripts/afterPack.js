@@ -38,6 +38,21 @@ function verifyBundledResources(resourcesDir, electronPlatformName, targetArch) 
   console.log(`   ✓ Bundled resources verified for ${result.runtimeKey} (${result.checked.length} checks)`);
 }
 
+// better-sqlite3 13 ships Node-API bindings. A stale local build would
+// override the prebuild, so fail before signing rather than shipping it.
+function verifySqlitePrebuild(resourcesDir, platform, arch) {
+  const root = path.join(resourcesDir, 'app.asar.unpacked', 'node_modules', 'better-sqlite3');
+  const binding = path.join(root, 'prebuilds', `${platform}-${arch}.node`);
+  if (!fs.existsSync(binding) || !fs.statSync(binding).isFile() || !fs.statSync(binding).size) {
+    throw new Error(`Missing SQLite binding for ${platform}-${arch}`);
+  }
+  for (const config of ['Debug', 'Release']) {
+    if (fs.existsSync(path.join(root, 'build', config, 'better_sqlite3.node'))) {
+      throw new Error('A local SQLite build would shadow the packaged binding');
+    }
+  }
+}
+
 const MACOS_HELPER_SUFFIXES = ['', ' (GPU)', ' (Plugin)', ' (Renderer)'];
 
 /**
@@ -119,6 +134,7 @@ module.exports = async function afterPack(context) {
   }
 
   if (electronPlatformName === 'darwin') {
+    verifySqlitePrebuild(resourcesDir, electronPlatformName, targetArch);
     restoreMacOSHelperBundleNames(appOutDir, packager?.appInfo?.productFilename || 'AionUi');
   }
 
@@ -153,7 +169,9 @@ module.exports = async function afterPack(context) {
 
   // Modules that need to be rebuilt for cross-compilation
   // Use platform-specific module list (Windows skips node-pty due to cross-compilation issues)
-  const modulesToRebuild = getModulesToRebuild(electronPlatformName);
+  const modulesToRebuild = getModulesToRebuild(electronPlatformName).filter(
+    (name) => name !== 'better-sqlite3' || electronPlatformName !== 'darwin'
+  );
   console.log(`   Modules to rebuild: ${modulesToRebuild.join(', ')}`);
 
   // For cross-compilation, clean up build artifacts from the wrong architecture
@@ -271,3 +289,5 @@ module.exports = async function afterPack(context) {
 };
 
 module.exports.restoreMacOSHelperBundleNames = restoreMacOSHelperBundleNames;
+
+module.exports.verifySqlitePrebuild = verifySqlitePrebuild;
