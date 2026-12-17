@@ -1,0 +1,20 @@
+{
+  "name": "uriel-control",
+  "version": "1.0.0",
+  "description": "CLI and MCP connector for a Uriel host",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.17"
+  },
+  "bin": {
+    "uriel": "cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  }
+}

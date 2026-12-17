@@ -1,0 +1,109 @@
+{
+  "agentFallbackNotice": "{{original}} ist nicht verfügbar, stattdessen wird {{fallback}} verwendet.",
+  "noAgentAvailable": "Kein Hauptagent verfügbar. Bitte bei Google anmelden oder Claude/Codex CLI installieren. Zu den Einstellungen?",
+  "noAgentAvailableShort": "Kein Hauptagent verfügbar. Zum Konfigurieren klicken.",
+  "agentTabAutoSwitch": "Modell nicht kompatibel mit Gemini, automatisch zu {{fallback}} gewechselt",
+  "autoSwitchToAgent": "Gemini ist nicht konfiguriert, automatischer Wechsel zu {{agent}}",
+  "autoSwitchedAgent": "{{from}} ist nicht verfügbar, zu {{to}} gewechselt",
+  "promptExamplesHint": "Diese Anweisungen ausprobieren",
+  "defaultPrompts": {
+    "understand": "Verschaffe dir einen Überblick über dieses Projekt und erkläre mir in einfachen Worten, was es macht und wo ich anfangen sollte",
+    "cleanup": "Finde doppelte und unnötige Dateien in diesem Ordner und liste sie zur Bestätigung auf",
+    "create": "Erstelle mir eine schöne persönliche Homepage und öffne sie, sobald sie fertig ist"
+  },
+  "selectAssistantHint": "Wähle einen Assistenten, um eine Aufgabe zu starten",
+  "agentSwitcherLabel": "Agent",
+  "switchedToAgent": "Zu {{agent}} gewechselt",
+  "workspace": {
+    "workInProject": "In einem Projekt arbeiten",
+    "optional": "Optional",
+    "clearWorkspace": "Löschen",
+    "specifyWorkspace": "Projektordner wählen",
+    "searchPlaceholder": "Projekte suchen…",
+    "noProject": "Kein Projekt"
+  },
+  "scanning": {
+    "initialMessage": "Aktueller Agent nicht verfügbar, andere verfügbare Agenten werden gesucht...",
+    "scanningMessage": "Lokale verfügbare Agenten werden gescannt...",
+    "connectingMessage": "Verbindung erfolgreich, bitte warten...",
+    "establishingConnection": "Verbindung wird hergestellt...",
+    "statusQueued": "In der Warteschlange",
+    "statusTesting": "Latenz wird gemessen...",
+    "statusUnreachable": "Nicht erreichbar",
+    "statusAvailable": "Verfügbar"
+  },
+  "worktreeRepository": {
+    "title": "Git-Repository erstellen?",
+    "content": "„{{folder}}“ ist kein Git-Repository. Ein Worktree braucht eines, damit dieser Chat auf einem eigenen Branch arbeiten kann. Uriel kann hier eines anlegen und die aktuellen Dateien des Ordners als ersten Commit speichern.",
+    "create": "Repository erstellen",
+    "continueShared": "Ohne Worktree fortfahren",
+    "failed": "Git-Repository konnte nicht erstellt werden: {{reason}}"
+  },
+  "onboarding": {
+    "title": "Uriel einrichten",
+    "skip": "Einrichtung überspringen",
+    "continue": "Weiter",
+    "back": "Zurück",
+    "finishFailed": "Die Einrichtung konnte nicht abgeschlossen werden. Versuche es erneut.",
+    "steps": {
+      "agents": "Agenten verbinden",
+      "skills": "Skills importieren",
+      "projects": "Projekte importieren"
+    },
+    "agents": {
+      "title": "Agenten verbinden",
+      "description": "Uriel führt Claude Code und Codex auf diesem Host aus. Mach mindestens einen bereit, um mit dem Programmieren zu beginnen. Weitere kannst du später hinzufügen.",
+      "claude": "Claude Code",
+      "codex": "Codex",
+      "state": {
+        "checking": "Wird geprüft",
+        "install": "Nicht installiert",
+        "signIn": "Anmeldung nötig",
+        "ready": "Bereit",
+        "attention": "Prüfen nötig"
+      },
+      "hint": {
+        "checking": "Dieser Agent wird auf dem Host geprüft…",
+        "install": "Installiere ihn auf dem Host und prüfe dann erneut.",
+        "signIn": "Er ist installiert, aber nicht angemeldet. Melde dich auf dem Host an und prüfe dann erneut.",
+        "ready": "Bereit zum Programmieren.",
+        "attention": "Der Host konnte diesen Agenten nicht starten. Öffne seine Einstellungen, um die Ursache zu sehen."
+      },
+      "runOnHost": "Führe das in einem Terminal auf dem Computer aus, auf dem Uriel läuft:",
+      "recheck": "Erledigt, erneut prüfen",
+      "openSettings": "Agenteneinstellungen öffnen",
+      "noCredentials": "Uriel fragt nie nach deinen Passwörtern oder API-Schlüsseln. Die Anmeldung erfolgt über die eigene Anmeldung des Agenten auf dem Host."
+    },
+    "projects": {
+      "title": "Projekte importieren",
+      "description": "Ordner, in denen Sie auf diesem Host mit Claude Code oder Codex gearbeitet haben, nach Repository gruppiert. Git-Repositories mit mindestens 3 Sitzungen in den letzten 30 Tagen sind bereits ausgewählt.",
+      "scanning": "Suche nach aktuellen Projekten…",
+      "scanFailed": "Der Sitzungsverlauf auf dem Host konnte nicht gelesen werden.",
+      "retry": "Erneut versuchen",
+      "empty": "Auf diesem Host wurden keine aktuellen Claude-Code- oder Codex-Projekte gefunden.",
+      "selectedCount": "{{selected}} von {{total}} ausgewählt",
+      "selectAll": "Alle auswählen",
+      "selectNone": "Auswahl aufheben",
+      "sessions": "Sitzungen: {{n}}",
+      "truncated": "Es wurden nur die neuesten Sitzungen durchsucht, daher können ältere Ordner fehlen.",
+      "import": "Auswahl importieren ({{n}})",
+      "finishWithoutImport": "Ohne Import abschließen",
+      "otherFolders": "Andere Ordner",
+      "folderCount": "Ordner: {{n}}",
+      "historyNote": "Aktuelle Chats der gewählten Projekte werden mitimportiert, damit Sie sie hier fortsetzen können.",
+      "historyFailed": "Die Projekte wurden hinzugefügt, einige Chats konnten aber nicht importiert werden."
+    },
+    "skills": {
+      "title": "Skills importieren",
+      "description": "Skills, die du schon in Claude, Codex, Hermes und im gemeinsamen Agents-Ordner nutzt. Beim Import werden sie mit Uriel verknüpft: Änderungen im ursprünglichen Tool erscheinen hier, und jeder Chat kann sie mit jedem Modell nutzen. Hermes-Skills brauchen evtl. Hermes-Tools.",
+      "skip": "Überspringen",
+      "import": "Importieren ({{n}})"
+    }
+  },
+  "noProjects": {
+    "title": "Woran arbeiten wir?",
+    "description": "Füge ein Projekt hinzu oder starte ohne.",
+    "addProject": "Projekt hinzufügen",
+    "startWithoutProject": "Ohne Projekt starten"
+  }
+}

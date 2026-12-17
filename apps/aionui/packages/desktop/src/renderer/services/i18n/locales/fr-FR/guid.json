@@ -1,0 +1,91 @@
+{
+  "promptExamplesHint": "Essayez ces exemples de prompts :",
+  "defaultPrompts": {
+    "understand": "Découvre ce projet et explique-moi simplement ce qu'il fait et par où commencer",
+    "cleanup": "Trouve les fichiers en double et inutiles dans ce dossier et liste-les pour que je confirme",
+    "create": "Crée-moi une belle page personnelle et ouvre-la une fois terminée"
+  },
+  "selectAssistantHint": "Sélectionnez un assistant pour démarrer une tâche",
+  "workspace": {
+    "workInProject": "Travailler dans un projet",
+    "optional": "Facultatif",
+    "clearWorkspace": "Clair",
+    "specifyWorkspace": "Sélectionnez le dossier du projet",
+    "searchPlaceholder": "Rechercher des projets…",
+    "noProject": "Aucun projet"
+  },
+  "worktreeRepository": {
+    "title": "Créer un dépôt Git ?",
+    "content": "« {{folder}} » n’est pas un dépôt Git. Le worktree en a besoin pour que cette conversation travaille sur sa propre branche. Uriel peut en créer un ici et enregistrer les fichiers actuels du dossier comme premier commit.",
+    "create": "Créer le dépôt",
+    "continueShared": "Continuer sans worktree",
+    "failed": "Impossible de créer le dépôt Git : {{reason}}"
+  },
+  "onboarding": {
+    "title": "Configurer Uriel",
+    "skip": "Passer la configuration",
+    "continue": "Continuer",
+    "back": "Retour",
+    "finishFailed": "Impossible de terminer la configuration. Réessayez.",
+    "steps": {
+      "agents": "Connectez vos agents",
+      "skills": "Importez vos skills",
+      "projects": "Importez vos projets"
+    },
+    "agents": {
+      "title": "Connectez vos agents",
+      "description": "Uriel exécute Claude Code et Codex sur cet hôte. Préparez-en au moins un pour commencer à coder. Vous pourrez en ajouter d'autres plus tard.",
+      "claude": "Claude Code",
+      "codex": "Codex",
+      "state": {
+        "checking": "Vérification",
+        "install": "Non installé",
+        "signIn": "Connexion requise",
+        "ready": "Prêt",
+        "attention": "À vérifier"
+      },
+      "hint": {
+        "checking": "Vérification de cet agent sur l'hôte…",
+        "install": "Installez-le sur l'hôte, puis vérifiez à nouveau.",
+        "signIn": "Il est installé mais non connecté. Connectez-vous sur l'hôte, puis vérifiez à nouveau.",
+        "ready": "Prêt à coder.",
+        "attention": "L'hôte n'a pas pu démarrer cet agent. Ouvrez ses paramètres pour voir ce qui ne va pas."
+      },
+      "runOnHost": "Exécutez ceci dans un terminal sur l'ordinateur où tourne Uriel :",
+      "recheck": "C'est fait, vérifier à nouveau",
+      "openSettings": "Ouvrir les paramètres de l'agent",
+      "noCredentials": "Uriel ne demande jamais vos mots de passe ni vos clés API. La connexion se fait via la connexion propre de l'agent sur l'hôte."
+    },
+    "projects": {
+      "title": "Importez vos projets",
+      "description": "Dossiers dans lesquels vous avez travaillé avec Claude Code ou Codex sur cet hôte, regroupés par dépôt. Les dépôts Git avec au moins 3 sessions au cours des 30 derniers jours sont déjà sélectionnés.",
+      "scanning": "Recherche des projets récents…",
+      "scanFailed": "Impossible de lire l'historique des sessions sur l'hôte.",
+      "retry": "Réessayer",
+      "empty": "Aucun projet Claude Code ou Codex récent trouvé sur cet hôte.",
+      "selectedCount": "{{selected}} sur {{total}} sélectionnés",
+      "selectAll": "Tout sélectionner",
+      "selectNone": "Tout désélectionner",
+      "sessions": "Sessions : {{n}}",
+      "truncated": "Seules les sessions les plus récentes ont été analysées ; certains dossiers plus anciens peuvent manquer.",
+      "import": "Importer la sélection ({{n}})",
+      "finishWithoutImport": "Terminer sans importer",
+      "otherFolders": "Autres dossiers",
+      "folderCount": "Dossiers : {{n}}",
+      "historyNote": "Les conversations récentes des projets choisis sont aussi importées pour que vous puissiez les poursuivre ici.",
+      "historyFailed": "Les projets ont été ajoutés, mais certaines conversations n'ont pas pu être importées."
+    },
+    "skills": {
+      "title": "Importez vos skills",
+      "description": "Les skills que vous utilisez déjà dans Claude, Codex, Hermes et le dossier agents partagé. L’importation les relie à Uriel : les modifications de l’outil d’origine apparaissent ici, et chaque conversation peut les utiliser avec n’importe quel modèle. Les skills Hermes peuvent nécessiter les outils Hermes.",
+      "skip": "Passer",
+      "import": "Importer ({{n}})"
+    }
+  },
+  "noProjects": {
+    "title": "Sur quoi travaille-t-on ?",
+    "description": "Ajoutez un projet ou commencez sans projet.",
+    "addProject": "Ajouter un projet",
+    "startWithoutProject": "Commencer sans projet"
+  }
+}

@@ -1,0 +1,47 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+target/
+dist/
+out/
+.expo/
+.build/
+.turbo/
+coverage/
+*.log
+
+# Xcode user state and local SwiftPM state. The generated project itself is
+# committed so Xcode Cloud can discover and archive the app immediately after
+# cloning the repository.
+apps/apple/CCCommandCenter.xcodeproj/xcuserdata/
+apps/apple/CCCommandCenter.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcuserstate
+apps/apple/.swiftpm/
+
+# Mac-mini-local runtime state. Never sync or commit these.
+.cc-command-center/
+worktrees/
+
+# Local signing, session state and release outputs
+*.p8
+*.p12
+*.pfx
+*.key
+*.pem
+*.keychain*
+*.mobileprovision
+*.provisionprofile
+*.xcarchive/
+*.ipa
+*.dmg
+*.sqlite*
+*.db
+*.dSYM/
+*.xcconfig.local
+ExportOptions.plist
+session.json
+credentials.json
+releases/
+DerivedData/

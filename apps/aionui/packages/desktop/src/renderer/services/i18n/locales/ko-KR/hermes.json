@@ -1,0 +1,234 @@
+{
+  "title": "Hermes",
+  "tabs": {
+    "hermes": "Hermes",
+    "mark": {
+      "waiting": "확인이 필요한 Hermes 스레드가 있습니다",
+      "done": "Hermes 작업이 완료되었습니다"
+    }
+  },
+  "loading": "Loading Hermes…",
+  "error": "Could not reach Hermes.",
+  "retry": "Retry",
+  "emptyAgents": "No Hermes agents found on this host.",
+  "selectAgent": "Pick an agent to see its threads.",
+  "selectThread": "Pick a thread, or start a new one.",
+  "back": "Agents",
+  "notInstalled": {
+    "title": "Hermes is not installed on this host",
+    "description": "Uriel could not find a Hermes home on the machine it runs on. Install Hermes Agent there to see its agents and threads here."
+  },
+  "readOnlyNote": "Hermes is read-only on this host. You can read threads, but not send, start or answer.",
+  "agent": {
+    "start": "Start",
+    "starting": "Starting…",
+    "startConfirm": "Start the Hermes gateway for {{name}}?",
+    "startConfirmOk": "Start",
+    "startFailed": "Could not start {{name}}.",
+    "updating": "Hermes is updating",
+    "codeSkew": "Restart recommended",
+    "codeSkewHint": "The running gateway is older than the installed Hermes code.",
+    "state": {
+      "online": "Online",
+      "starting": "Starting",
+      "offline": "Not running",
+      "warning": "Needs attention"
+    },
+    "switch": "에이전트 전환",
+    "activity": {
+      "working": "실행 중인 스레드가 있습니다",
+      "waiting": "승인 또는 답변이 필요한 스레드가 있습니다",
+      "done": "작업이 완료되었습니다",
+      "other": {
+        "working": "다른 에이전트가 작업 중입니다",
+        "waiting": "다른 에이전트가 확인을 기다립니다",
+        "done": "다른 에이전트의 작업이 완료되었습니다"
+      }
+    }
+  },
+  "threads": {
+    "new": "New thread",
+    "newFailed": "Could not create a thread.",
+    "search": "Search threads",
+    "empty": "No threads yet.",
+    "noResults": "No threads match your search.",
+    "loadMore": "Load more",
+    "untitled": "Untitled thread",
+    "running": "Running",
+    "messages": "{{count}} messages",
+    "creating": "만드는 중…",
+    "groups": {
+      "pinned": "고정됨",
+      "today": "오늘",
+      "yesterday": "어제",
+      "previous7": "지난 7일",
+      "previous30": "지난 30일",
+      "older": "이전"
+    },
+    "status": {
+      "waiting": "승인 또는 답변을 기다리는 중",
+      "waitingShort": "대기 중",
+      "completed": "완료됨, 아직 열지 않음"
+    }
+  },
+  "source": {
+    "telegram": "Telegram",
+    "cron": "Cron",
+    "gui": "Uriel",
+    "cli": "CLI",
+    "other": "Other"
+  },
+  "thread": {
+    "rename": "Rename",
+    "renamePlaceholder": "Thread title",
+    "renameFailed": "Could not rename the thread.",
+    "archive": "Archive",
+    "archiveConfirm": "Archive this thread?",
+    "archiveFailed": "Could not archive the thread.",
+    "continueTelegram": "Continue in Telegram",
+    "continueBusy": "Wait for the current turn to finish before handing off.",
+    "handoffRunning": "Handing off to Telegram…",
+    "handoffCompleted": "Now continuing in Telegram — a new topic was opened with the full context; this thread stays live here too.",
+    "handoffCompletedIn": "Now continuing in Telegram ({{name}}) — a new topic was opened with the full context; this thread stays live here too.",
+    "handoffFailed": "Handoff failed: {{error}}",
+    "handoffTimedOut": "The handoff is taking very long. Check Telegram; this thread stays live here.",
+    "telegramNote": "Shared with Telegram — replies here also appear in the Telegram chat.",
+    "loadOlder": "Load earlier messages",
+    "loadingOlder": "Loading…",
+    "empty": "No messages yet.",
+    "handoffStill": "Still transferring to Telegram…",
+    "more": "더 보기",
+    "renameHint": "클릭하여 이름 변경",
+    "readOnlyBadge": "읽기 전용",
+    "heroTitle": "무엇을 도와드릴까요?",
+    "heroSubtitle": "Hermes · {{name}}",
+    "scrollToBottom": "맨 아래로 스크롤",
+    "handoffChip": {
+      "running": "넘기는 중…",
+      "completed": "Telegram에서 계속",
+      "failed": "넘기기 실패",
+      "slow": "넘기기가 느립니다"
+    }
+  },
+  "transcript": {
+    "thinking": "Thinking",
+    "tool": {
+      "running": "Running",
+      "done": "Done",
+      "seconds": "{{seconds}}s",
+      "result": "Result",
+      "diff": "Changes",
+      "used": "{{name}} 사용함",
+      "usedCount": "도구 {{count}}개 사용함",
+      "runningName": "{{name}} 실행 중",
+      "call": "호출",
+      "summary": "요약"
+    },
+    "compaction": "Earlier context was compacted",
+    "thought": "생각함",
+    "thoughtFor": "{{seconds}}초 동안 생각함",
+    "turn": {
+      "completed": "완료됨",
+      "completedIn": "{{duration}} 만에 완료",
+      "working": "작업 중",
+      "workingFor": "{{duration}} 동안 작업 중 ···",
+      "noReply": "답장을 보내지 않음"
+    },
+    "notice": {
+      "delegation": "백그라운드 에이전트 완료",
+      "delegationOne": "백그라운드 에이전트 완료",
+      "delegationMany": "백그라운드 에이전트 {{count}}개 완료",
+      "process": "백그라운드 프로세스 완료",
+      "schedule": "예약된 작업",
+      "notification": "Hermes 알림",
+      "modelSwitch": "모델 변경됨",
+      "autoContinue": "중단된 턴 재개됨",
+      "personalitySwitch": "성격 변경됨",
+      "explanation": "이 알림으로 이 응답이 시작되었습니다.",
+      "scheduleExplanation": "이 예약된 작업이 실행을 시작했습니다."
+    }
+  },
+  "composer": {
+    "placeholder": "Message this agent… (type / for commands)",
+    "send": "Send",
+    "stop": "Stop",
+    "readOnly": "Read-only: sending is disabled on this host.",
+    "commandHint": "Commands",
+    "attach": "사진 및 파일 추가",
+    "placeholderNamed": "{{name}}에게 메시지"
+  },
+  "prompt": {
+    "approvalTitle": "Approval needed",
+    "allowOnce": "Allow once",
+    "allowSession": "Allow this session",
+    "deny": "Deny",
+    "clarifyTitle": "Hermes has a question",
+    "clarifyPlaceholder": "Your answer",
+    "clarifySubmit": "Answer",
+    "clarifySkip": "Skip",
+    "clarifyCancel": "Cancel"
+  },
+  "errors": {
+    "generic": "Something went wrong.",
+    "HERMES_GATEWAY_UNAVAILABLE": "This agent's Hermes gateway is not reachable. Start it from the agent list, or try again shortly.",
+    "HERMES_RATE_LIMITED": "Hermes is rate limiting requests. Wait a moment and try again.",
+    "HERMES_READ_ONLY": "Hermes is read-only on this host.",
+    "HERMES_DISABLED": "Hermes is turned off on this host."
+  },
+  "dismiss": "닫기",
+  "media": {
+    "download": "다운로드",
+    "open": "열기",
+    "openNamed": "{{name}} 열기",
+    "downloadNamed": "{{name}} 다운로드",
+    "unavailable": "이 파일은 여기서 열 수 없습니다.",
+    "loadFailed": "불러오지 못했습니다. 클릭하여 다시 시도하세요.",
+    "kind": {
+      "image": "이미지",
+      "video": "동영상",
+      "audio": "오디오",
+      "pdf": "PDF",
+      "file": "파일"
+    },
+    "counter": "{{current}} / {{total}}"
+  },
+  "attachments": {
+    "unnamed": "파일",
+    "tooMany": "메시지당 최대 {{max}}개 파일입니다.",
+    "imageTooLarge": "이미지는 최대 20MB입니다.",
+    "fileTooLarge": "파일은 최대 100MB입니다.",
+    "uploading": "업로드 중 {{percent}}%",
+    "removeNamed": "{{name}} 제거",
+    "dropTitle": "파일을 놓아 첨부",
+    "dropDisabled": "이 호스트에서는 파일 보내기가 꺼져 있습니다",
+    "dropLimits": "이미지 최대 20MB, 기타 파일 최대 100MB, 메시지당 10개"
+  },
+  "mobile": {
+    "menu": "메뉴 열기",
+    "agents": "에이전트",
+    "updating": "업데이트 중",
+    "photos": "사진",
+    "camera": "카메라",
+    "files": "파일"
+  },
+  "message": {
+    "react": "반응",
+    "reply": "답장",
+    "more": "더 보기",
+    "moreReactions": "반응 더 보기",
+    "you": "나",
+    "yourself": "나",
+    "agent": "Hermes",
+    "removeReaction": "내 {{emoji}} 반응 삭제",
+    "reactedBy": "{{who}}의 {{emoji}}",
+    "downloadNamed": "{{name}} 다운로드",
+    "downloadMarkdown": "Markdown으로 다운로드",
+    "replyingTo": "{{name}}에게 답장",
+    "cancelReply": "답장 취소"
+  },
+  "overview": {
+    "profiles": "프로필",
+    "threads": "스레드",
+    "scheduled": "예약된 작업"
+  }
+}

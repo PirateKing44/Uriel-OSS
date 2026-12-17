@@ -1,0 +1,37 @@
+{
+  "selectFile": "ファイルを選択",
+  "selectDirectory": "ディレクトリを選択",
+  "pleaseSelectFile": "ファイルを選択してください",
+  "pleaseSelectDirectory": "ディレクトリを選択してください",
+  "webFsPicker": {
+    "loadFailed": "このディレクトリを開けません",
+    "titleDirectory": "サーバー上のフォルダーを選択",
+    "titleFile": "サーバー上のファイルを選択",
+    "selectedCount": "{{count}} 件選択中",
+    "empty": "ここには何もありません",
+    "emptyFolders": "フォルダーがありません",
+    "noMatches": "「{{filter}}」に一致する項目はありません",
+    "goToParent": "親フォルダーへ",
+    "goHome": "ホームフォルダーへ移動",
+    "pathPlaceholder": "パスを入力（例: ~/Projects/）",
+    "pathLabel": "サーバー上のパス",
+    "breadcrumb": "フォルダーのパス",
+    "showHidden": "隠しファイルを表示",
+    "places": "場所",
+    "recent": "最近使った項目",
+    "listLabel": "フォルダー",
+    "open": "開く",
+    "openNamed": "{{name}} を開く",
+    "openFolder": "フォルダー {{name}} を開く",
+    "symlink": "リンク",
+    "symlinkTooltip": "シンボリックリンク",
+    "shortcuts": {
+      "home": "ホーム",
+      "desktop": "デスクトップ",
+      "documents": "書類",
+      "downloads": "ダウンロード",
+      "localProjects": "ローカルプロジェクト",
+      "projects": "プロジェクト"
+    }
+  }
+}

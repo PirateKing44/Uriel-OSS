@@ -1,0 +1,468 @@
+/*
+ * Hero, drop overlay and docked-composer layout adapted from DeepSeek Harness
+ * (https://github.com/deepseek-ai/deepseek-harness), commit
+ * fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159:
+ * `packages/client/ui-conversation/src/client/skeleton/HeroShell.module.css`,
+ * `packages/client/ui-attachment/src/DropOverlay.module.css`,
+ * `packages/client/ui-chat/src/client/chat/ChatView.module.css` (bottom fade, scroll pill).
+ * MIT License, Copyright (c) 2026 DeepSeek. See THIRD_PARTY_NOTICES.md.
+ * Changes: Uriel tokens, ChatGPT's 768px reading column.
+ */
+
+.root {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  --hermes-column: 748px;
+  --hermes-gutter: 24px;
+}
+
+@media (max-width: 767px) {
+  .root {
+    --hermes-gutter: 14px;
+  }
+}
+
+/* ---- header ---- */
+
+.header {
+  position: relative;
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 6px 12px 6px 16px;
+}
+
+.titleWrap {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.title {
+  min-width: 0;
+  max-width: 100%;
+  padding: 4px 8px;
+  overflow: hidden;
+  border-radius: var(--dsw-radius-sm);
+  color: var(--dsw-alias-label-primary);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 22px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.title[data-editable] {
+  cursor: text;
+}
+
+@media (hover: hover) {
+  .title[data-editable]:hover {
+    background: var(--dsw-alias-interactive-bg-hover);
+  }
+}
+
+.telegramMark {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  color: var(--dsw-alias-state-business-primary);
+}
+
+.badge {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 5px;
+  max-width: 220px;
+  height: 26px;
+  padding: 0 10px;
+  border-radius: 13px;
+  background: var(--dsw-alias-interactive-bg-hover);
+  color: var(--dsw-alias-label-tertiary);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.badge[data-danger] {
+  background: var(--dsw-alias-interactive-bg-hover-danger);
+  color: var(--dsw-alias-state-error-primary);
+}
+
+.headerButton:global(.arco-btn),
+.headerButton:global(.arco-btn:focus),
+.headerButton:global(.arco-btn:active) {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--dsw-radius-sm);
+  color: var(--dsw-alias-label-tertiary);
+}
+
+@media (hover: hover) {
+  .headerButton:global(.arco-btn:hover) {
+    background: var(--dsw-alias-interactive-bg-hover);
+    color: var(--dsw-alias-label-primary);
+  }
+}
+
+.headerError {
+  flex-basis: 100%;
+  padding: 0 8px;
+}
+
+.menu :global(.arco-dropdown-menu-item) {
+  height: auto;
+  min-height: 36px;
+  padding: 6px 12px;
+  line-height: 20px;
+}
+
+.menuItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menuHint {
+  display: block;
+  max-width: 220px;
+  color: var(--dsw-alias-label-tertiary);
+  font-size: 12px;
+  white-space: normal;
+}
+
+/* ---- body ---- */
+
+.body {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.root[data-empty] .body {
+  justify-content: center;
+  padding-bottom: 12vh;
+}
+
+.scroller {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.root[data-empty] .scroller {
+  flex: 0 0 auto;
+  overflow: visible;
+}
+
+.column {
+  box-sizing: content-box;
+  max-width: var(--hermes-column);
+  margin: 0 auto;
+  padding: 16px var(--hermes-gutter) 32px;
+}
+
+.root[data-empty] .column {
+  padding-bottom: 16px;
+}
+
+.loadOlder {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+/* ---- dock ---- */
+
+/* The input card is 16px wider than the reading column on each side (Harness's
+   composer-card-max-width = chat width + 32px), and never closer than 8px to the edge. */
+.dock {
+  --hermes-dock-side: max(8px, calc(var(--hermes-gutter) - 16px));
+  position: relative;
+  flex: none;
+  box-sizing: content-box;
+  width: calc(100% - 2 * var(--hermes-dock-side));
+  max-width: calc(var(--hermes-column) + 32px);
+  margin: 0 auto;
+  padding: 0 var(--hermes-dock-side) 12px;
+}
+
+@media (max-width: 767px) {
+  .dock {
+    padding-bottom: 10px;
+  }
+}
+
+/* Fade the transcript into the composer, like ChatGPT. */
+.dock::before {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 100%;
+  left: 0;
+  height: 28px;
+  background: linear-gradient(to bottom, transparent, var(--dsw-alias-bg-base));
+  pointer-events: none;
+}
+
+.root[data-empty] .dock::before {
+  display: none;
+}
+
+.prompts {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 45vh;
+  margin-bottom: 10px;
+  overflow-y: auto;
+}
+
+.actionError {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  border-radius: var(--dsw-radius-md);
+  background: var(--dsw-alias-interactive-bg-hover-danger);
+}
+
+/* At the reading column's right edge, 16px above the input card. */
+.scrollPill {
+  position: absolute;
+  right: calc(var(--hermes-dock-side) + 16px);
+  bottom: calc(100% + 16px);
+  z-index: 5;
+}
+
+.scrollPill:global(.arco-btn) {
+  width: 34px;
+  min-width: 34px;
+  height: 34px;
+  border: 0;
+  --dsw-elevation-stroke-color: var(--dsw-alias-border-l3);
+  background: var(--dsw-alias-button-floating-fill);
+  color: var(--dsw-alias-label-primary);
+  box-shadow: var(--dsw-elevation-panel);
+}
+
+/* ---- hero ---- */
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 0 0 18px;
+  text-align: center;
+}
+
+.heroAvatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--dsw-specific-bubble);
+  color: var(--dsw-alias-state-business-primary);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.heroTitle {
+  margin: 0;
+  color: var(--dsw-alias-label-primary);
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 32px;
+}
+
+.heroSubtitle {
+  color: var(--dsw-alias-label-tertiary);
+  font-size: 14px;
+}
+
+@media (max-width: 767px) {
+  .heroTitle {
+    font-size: 22px;
+    line-height: 30px;
+  }
+}
+
+/* ---- skeleton ---- */
+
+.skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-top: 12px;
+}
+
+.skeletonLine {
+  height: 14px;
+  border-radius: 7px;
+  background: linear-gradient(
+    90deg,
+    var(--dsw-alias-bg-skeleton) 25%,
+    var(--dsw-alias-interactive-bg-active) 50%,
+    var(--dsw-alias-bg-skeleton) 75%
+  );
+  background-size: 200% 100%;
+  animation: hermes-skeleton 1.4s ease-in-out infinite;
+}
+
+.skeletonBubble {
+  align-self: flex-end;
+  width: 42%;
+  height: 40px;
+  border-radius: 20px;
+}
+
+.skeletonGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+@keyframes hermes-skeleton {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeletonLine {
+    animation: none;
+  }
+}
+
+/* ---- drop overlay ---- */
+
+.dropMask {
+  position: absolute;
+  inset: 8px;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  border: 1px dashed var(--dsw-alias-state-business-primary);
+  border-radius: var(--dsw-radius-xl);
+  background: var(--dsw-alias-bg-mask-drop);
+  pointer-events: none;
+}
+
+.dropMask[data-disabled] {
+  border-color: var(--dsw-alias-border-l4);
+}
+
+.dropTitle {
+  color: var(--dsw-alias-label-primary);
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.dropDesc {
+  margin-top: 6px;
+  color: var(--dsw-alias-label-tertiary);
+  font-size: 13px;
+}
+
+/* ---- phone (ChatGPT's mobile app) ---- */
+
+.root[data-phone] {
+  --hermes-gutter: 16px;
+}
+
+.root[data-phone] .column {
+  padding-top: 8px;
+  padding-bottom: 24px;
+}
+
+/* A new thread: the greeting in the middle, the composer on the bottom edge. */
+.root[data-phone][data-empty] .body {
+  justify-content: flex-start;
+  padding-bottom: 0;
+}
+
+.root[data-phone][data-empty] .scroller {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.root[data-phone][data-empty] .column {
+  width: calc(100% - 2 * var(--hermes-gutter));
+  padding-bottom: 8vh;
+}
+
+/* Clear of the home indicator, except while the keyboard covers it. */
+.root[data-phone] .dock {
+  padding-bottom: calc(8px + env(safe-area-inset-bottom, 0px));
+}
+
+:global(html[data-keyboard-open]) .root[data-phone] .dock {
+  padding-bottom: 8px;
+}
+
+.root[data-phone] .dock::before {
+  height: 20px;
+}
+
+.root[data-phone] .scrollPill:global(.arco-btn) {
+  width: 44px;
+  height: 44px;
+}
+
+/* Approvals and questions: full-width, 44px answers for thumbs. */
+.root[data-phone] .prompts {
+  max-height: 50dvh;
+}
+
+.root[data-phone] .prompts :global(.arco-btn) {
+  flex: 1 1 100%;
+  height: 44px;
+  font-size: 15px;
+}
+
+.root[data-phone] .prompts :global(.arco-radio) {
+  display: flex;
+  align-items: center;
+  min-height: 40px;
+}
+
+.root[data-phone] .prompts :global(.arco-input) {
+  height: 44px;
+  font-size: 16px;
+}
+
+.root[data-phone] .actionError {
+  font-size: 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroller {
+    scroll-behavior: auto;
+  }
+}

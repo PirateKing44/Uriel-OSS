@@ -1,0 +1,4 @@
+{
+  "name": "realtime.ready",
+  "data": { "epoch": "epoch-1", "seq": 12, "resumed": true }
+}

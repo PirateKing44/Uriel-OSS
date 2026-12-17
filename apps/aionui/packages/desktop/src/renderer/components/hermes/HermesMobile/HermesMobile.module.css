@@ -1,0 +1,402 @@
+/*
+ * The Hermes phone layout: ChatGPT's mobile structure (top bar, left drawer,
+ * bottom sheets) in the Hermes tab's Harness-derived visual language.
+ * Layers: drawer scrim 980, drawer 990, sheet scrim 999, sheet 1000; Arco
+ * dialogs (1001+) open above a sheet.
+ */
+
+/* ---- top bar ---- */
+
+.topBar {
+  position: relative;
+  z-index: 10;
+  flex: none;
+  padding-top: env(safe-area-inset-top, 0px);
+  background: var(--dsw-alias-bg-base);
+}
+
+.topBarRow {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 52px;
+  padding: 0 4px;
+}
+
+.barButton:global(.arco-btn),
+.barButton:global(.arco-btn:focus),
+.barButton:global(.arco-btn:active) {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--dsw-alias-label-primary);
+}
+
+.barButton:global(.arco-btn:active) {
+  background: var(--dsw-alias-interactive-bg-hover);
+}
+
+.topBarEnd {
+  display: flex;
+  flex: none;
+  align-items: center;
+  margin-left: auto;
+}
+
+/* Centered on the bar, whatever sits on either side. */
+.agentTitle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: calc(100% - 2 * 96px);
+  min-height: 44px;
+  padding: 0 10px;
+  border-radius: 12px;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.agentTitle:active {
+  background: var(--dsw-alias-interactive-bg-hover);
+}
+
+.agentTitle:not([role='button']) {
+  cursor: default;
+}
+
+.agentTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.agentTitleName {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--dsw-alias-label-primary);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 22px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.agentChevron {
+  display: inline-flex;
+  flex: none;
+  color: var(--dsw-alias-label-tertiary);
+}
+
+.agentSubtitle {
+  max-width: 100%;
+  overflow: hidden;
+  color: var(--dsw-alias-label-tertiary);
+  font-size: 12px;
+  line-height: 16px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.statusDot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--dsw-alias-border-l4);
+}
+
+.statusDot[data-state='online'] {
+  background: var(--dsw-alias-state-success-primary);
+}
+
+.statusDot[data-state='starting'] {
+  background: var(--dsw-alias-state-warn-primary);
+}
+
+.statusDot[data-state='warning'] {
+  background: var(--dsw-alias-state-error-primary);
+}
+
+.notice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 32px;
+  margin: 0 12px 6px;
+  padding: 6px 12px;
+  border-radius: 12px;
+  background: var(--dsw-alias-markdown-code-block);
+  color: var(--dsw-alias-label-tertiary);
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.notice[data-danger] {
+  background: var(--dsw-alias-interactive-bg-hover-danger);
+  color: var(--dsw-alias-state-error-primary);
+}
+
+/* ---- drawer ---- */
+
+.drawerScrim {
+  position: fixed;
+  inset: 0;
+  z-index: 980;
+  background: rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 220ms ease;
+}
+
+.drawerScrim[data-open] {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.drawer {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 990;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: min(86vw, 340px);
+  height: var(--app-vvh, 100dvh);
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+  background: var(--dsw-alias-markdown-code-block);
+  box-shadow: 0 0 32px rgba(0, 0, 0, 0.18);
+  transform: translateX(-100%);
+  visibility: hidden;
+  transition:
+    transform 260ms cubic-bezier(0.32, 0.72, 0, 1),
+    visibility 0s linear 260ms;
+}
+
+.drawer[data-open] {
+  transform: translateX(0);
+  visibility: visible;
+  transition:
+    transform 260ms cubic-bezier(0.32, 0.72, 0, 1),
+    visibility 0s;
+}
+
+.drawerTabs {
+  flex: none;
+  padding: 12px 4px 8px;
+}
+
+.drawerBody {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+/* ---- sheets ---- */
+
+.sheetScrim {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: rgba(0, 0, 0, 0.4);
+  opacity: 0;
+  transition: opacity 220ms ease;
+}
+
+.sheetScrim[data-visible] {
+  opacity: 1;
+}
+
+.sheet {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  max-height: min(78dvh, 640px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  border-radius: 22px 22px 0 0;
+  background: var(--dsw-alias-button-floating-fill);
+  box-shadow: 0 -8px 32px rgba(0, 0, 0, 0.16);
+  transform: translateY(100%);
+  transition: transform 260ms cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+.sheet[data-visible] {
+  transform: translateY(0);
+}
+
+.sheet[data-dragging] {
+  transition: none;
+}
+
+.sheetGrip {
+  flex: none;
+  padding: 8px 20px 4px;
+  touch-action: none;
+}
+
+.sheetHandle {
+  display: block;
+  width: 38px;
+  height: 5px;
+  margin: 0 auto 8px;
+  border-radius: 3px;
+  background: var(--dsw-alias-border-l3);
+}
+
+.sheetTitle {
+  overflow: hidden;
+  padding: 2px 0 6px;
+  color: var(--dsw-alias-label-primary);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 22px;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sheetBody {
+  flex: 1;
+  min-height: 0;
+  padding: 4px 8px 12px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.sheetRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 52px;
+  padding: 6px 12px;
+  border-radius: 14px;
+  color: var(--dsw-alias-label-primary);
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.sheetRow:active,
+.sheetRow[aria-current='true'] {
+  background: var(--dsw-alias-interactive-bg-hover);
+}
+
+.sheetRow[aria-disabled='true'] {
+  color: var(--dsw-alias-label-caption);
+  cursor: not-allowed;
+}
+
+.sheetRow[data-danger]:not([aria-disabled='true']) {
+  color: var(--dsw-alias-state-error-primary);
+}
+
+.sheetRow:focus-visible {
+  outline: 2px solid var(--dsw-alias-state-business-primary);
+  outline-offset: -2px;
+}
+
+.sheetRowIcon {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+}
+
+.sheetRowText {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.sheetRowLabel {
+  overflow: hidden;
+  font-size: 16px;
+  line-height: 22px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sheetRowHint {
+  overflow: hidden;
+  color: var(--dsw-alias-label-tertiary);
+  font-size: 13px;
+  line-height: 18px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sheetRow[aria-disabled='true'] .sheetRowHint {
+  color: var(--dsw-alias-label-caption);
+}
+
+.sheetRowTrailing {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 10px;
+  color: var(--dsw-alias-label-primary);
+}
+
+.sheetRowTrailing :global(.arco-btn) {
+  height: 32px;
+  padding: 0 14px;
+}
+
+.agentHint[data-warning] {
+  color: var(--dsw-alias-state-warn-primary);
+}
+
+/* ---- phone screen shell ---- */
+
+.shell {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--dsw-alias-bg-base);
+}
+
+.shellMessage {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 24px 12vh;
+  color: var(--dsw-alias-label-tertiary);
+  font-size: 15px;
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drawer,
+  .drawer[data-open],
+  .drawerScrim,
+  .sheet,
+  .sheetScrim {
+    transition: none;
+  }
+}

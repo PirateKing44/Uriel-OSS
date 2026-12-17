@@ -1,0 +1,10 @@
+{
+  "control": {
+    "appRunning": true,
+    "controllable": false,
+    "controlPort": 9335,
+    "windowPresent": false,
+    "blockedReason": "GROKBOT_PORT_UNUSABLE",
+    "remedy": "relaunch_with_control"
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "rule": "curl-auth-header",
+    "file": "services/aioncore/crates/aionui-app/assets/builtin-skills/moltbook/HEARTBEAT.md",
+    "sha256": "358b5f6606b3fb8e6aaed3d7b3cda482bbf3201965d2e6e45ffcb40b4852a36b",
+    "count": 13
+  },
+  {
+    "rule": "curl-auth-header",
+    "file": "services/aioncore/crates/aionui-app/assets/builtin-skills/moltbook/MESSAGING.md",
+    "sha256": "358b5f6606b3fb8e6aaed3d7b3cda482bbf3201965d2e6e45ffcb40b4852a36b",
+    "count": 15
+  },
+  {
+    "rule": "curl-auth-header",
+    "file": "services/aioncore/crates/aionui-app/assets/builtin-skills/moltbook/SKILL.md",
+    "sha256": "358b5f6606b3fb8e6aaed3d7b3cda482bbf3201965d2e6e45ffcb40b4852a36b",
+    "count": 40
+  },
+  {
+    "rule": "generic-api-key",
+    "file": "apps/aionui/packages/web-host/src/static-server.unit.test.ts",
+    "sha256": "15cef4b629cc2d07a4563df9516739d4c8d6097eb283e5260fd59299a3c99c56",
+    "count": 3
+  },
+  {
+    "rule": "generic-api-key",
+    "file": "services/aioncore/crates/aionui-api-types/src/auth.rs",
+    "sha256": "e3cada7c6ef7dff11bc12d234500b459db2cfdc27169023a798d2dedf297086b",
+    "count": 2
+  },
+  {
+    "rule": "generic-api-key",
+    "file": "services/aioncore/crates/aionui-api-types/tests/auth_types.rs",
+    "sha256": "ebfcdbbf73e578de0ffb74044c70f9e2d4c2e411098faee2d0e9ae348b2c09c0",
+    "count": 2
+  },
+  {
+    "rule": "generic-api-key",
+    "file": "services/aioncore/crates/aionui-app/tests/system_version_e2e.rs",
+    "sha256": "63f1d7e6c563875fc4aad8a0084340ff926508f46be7ff4c543ab528399baf2e",
+    "count": 1
+  },
+  {
+    "rule": "generic-api-key",
+    "file": "services/aioncore/crates/aionui-app/tests/worktree_e2e.rs",
+    "sha256": "f4ae32c283bce57e83ae9fedf8ab0119777fd596a5943d84936edcaf45a32d22",
+    "count": 1
+  },
+  {
+    "rule": "generic-api-key",
+    "file": "services/aioncore/crates/aionui-auth/tests/middleware_tests.rs",
+    "sha256": "9fac355710bb2183bf0cdf2c15c151b1c81d923a5586e7aab065b5fb6ebf889f",
+    "count": 1
+  },
+  {
+    "rule": "jwt",
+    "file": "apps/aionui/tests/unit/renderer/errorDiagnostics.test.ts",
+    "sha256": "7c5b0229189828de2e99ca33b64d64b3430252dcfbf4b55a344f5cfdb1d1f1b1",
+    "count": 1
+  },
+  {
+    "rule": "private-key",
+    "file": "apps/apple/Tests/CommandCenterCoreTests/TextPiecesTests.swift",
+    "sha256": "1ebaf2242a3e2cfa9ed9b5adcf9da0227bc9166ce9e90b4dfe7561049f250147",
+    "count": 1
+  }
+]

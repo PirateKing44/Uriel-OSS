@@ -1,0 +1,234 @@
+{
+  "title": "Hermes",
+  "tabs": {
+    "hermes": "Hermes",
+    "mark": {
+      "waiting": "یک رشتهٔ Hermes به شما نیاز دارد",
+      "done": "یک کار Hermes تمام شد"
+    }
+  },
+  "loading": "Loading Hermes…",
+  "error": "Could not reach Hermes.",
+  "retry": "Retry",
+  "emptyAgents": "No Hermes agents found on this host.",
+  "selectAgent": "Pick an agent to see its threads.",
+  "selectThread": "Pick a thread, or start a new one.",
+  "back": "Agents",
+  "notInstalled": {
+    "title": "Hermes is not installed on this host",
+    "description": "Uriel could not find a Hermes home on the machine it runs on. Install Hermes Agent there to see its agents and threads here."
+  },
+  "readOnlyNote": "Hermes is read-only on this host. You can read threads, but not send, start or answer.",
+  "agent": {
+    "start": "Start",
+    "starting": "Starting…",
+    "startConfirm": "Start the Hermes gateway for {{name}}?",
+    "startConfirmOk": "Start",
+    "startFailed": "Could not start {{name}}.",
+    "updating": "Hermes is updating",
+    "codeSkew": "Restart recommended",
+    "codeSkewHint": "The running gateway is older than the installed Hermes code.",
+    "state": {
+      "online": "Online",
+      "starting": "Starting",
+      "offline": "Not running",
+      "warning": "Needs attention"
+    },
+    "switch": "تغییر عامل",
+    "activity": {
+      "working": "یک رشته در حال اجراست",
+      "waiting": "یک رشته به تأیید یا پاسخ شما نیاز دارد",
+      "done": "یک کار تمام شد",
+      "other": {
+        "working": "عامل دیگری در حال کار است",
+        "waiting": "عامل دیگری به شما نیاز دارد",
+        "done": "عامل دیگری کاری را تمام کرد"
+      }
+    }
+  },
+  "threads": {
+    "new": "New thread",
+    "newFailed": "Could not create a thread.",
+    "search": "Search threads",
+    "empty": "No threads yet.",
+    "noResults": "No threads match your search.",
+    "loadMore": "Load more",
+    "untitled": "Untitled thread",
+    "running": "Running",
+    "messages": "{{count}} messages",
+    "creating": "در حال ایجاد…",
+    "groups": {
+      "pinned": "سنجاق‌شده",
+      "today": "امروز",
+      "yesterday": "دیروز",
+      "previous7": "۷ روز گذشته",
+      "previous30": "۳۰ روز گذشته",
+      "older": "قدیمی‌تر"
+    },
+    "status": {
+      "waiting": "در انتظار تأیید یا پاسخ شما",
+      "waitingShort": "در انتظار",
+      "completed": "تمام شد، هنوز باز نشده"
+    }
+  },
+  "source": {
+    "telegram": "Telegram",
+    "cron": "Cron",
+    "gui": "Uriel",
+    "cli": "CLI",
+    "other": "Other"
+  },
+  "thread": {
+    "rename": "Rename",
+    "renamePlaceholder": "Thread title",
+    "renameFailed": "Could not rename the thread.",
+    "archive": "Archive",
+    "archiveConfirm": "Archive this thread?",
+    "archiveFailed": "Could not archive the thread.",
+    "continueTelegram": "Continue in Telegram",
+    "continueBusy": "Wait for the current turn to finish before handing off.",
+    "handoffRunning": "Handing off to Telegram…",
+    "handoffCompleted": "Now continuing in Telegram — a new topic was opened with the full context; this thread stays live here too.",
+    "handoffCompletedIn": "Now continuing in Telegram ({{name}}) — a new topic was opened with the full context; this thread stays live here too.",
+    "handoffFailed": "Handoff failed: {{error}}",
+    "handoffTimedOut": "The handoff is taking very long. Check Telegram; this thread stays live here.",
+    "telegramNote": "Shared with Telegram — replies here also appear in the Telegram chat.",
+    "loadOlder": "Load earlier messages",
+    "loadingOlder": "Loading…",
+    "empty": "No messages yet.",
+    "handoffStill": "Still transferring to Telegram…",
+    "more": "بیشتر",
+    "renameHint": "برای تغییر نام کلیک کنید",
+    "readOnlyBadge": "فقط خواندنی",
+    "heroTitle": "چه کمکی از من برمی‌آید؟",
+    "heroSubtitle": "Hermes · {{name}}",
+    "scrollToBottom": "پیمایش به پایین",
+    "handoffChip": {
+      "running": "در حال واگذاری…",
+      "completed": "در Telegram",
+      "failed": "واگذاری ناموفق بود",
+      "slow": "واگذاری کند است"
+    }
+  },
+  "transcript": {
+    "thinking": "Thinking",
+    "tool": {
+      "running": "Running",
+      "done": "Done",
+      "seconds": "{{seconds}}s",
+      "result": "Result",
+      "diff": "Changes",
+      "used": "{{name}} استفاده شد",
+      "usedCount": "{{count}} ابزار استفاده شد",
+      "runningName": "در حال اجرای {{name}}",
+      "call": "فراخوانی",
+      "summary": "خلاصه"
+    },
+    "compaction": "Earlier context was compacted",
+    "thought": "فکر کرد",
+    "thoughtFor": "{{seconds}} ثانیه فکر کرد",
+    "turn": {
+      "completed": "کامل شد",
+      "completedIn": "در {{duration}} کامل شد",
+      "working": "در حال کار",
+      "workingFor": "{{duration}} در حال کار ···",
+      "noReply": "پاسخی ارسال نشد"
+    },
+    "notice": {
+      "delegation": "عامل‌های پس‌زمینه تمام شدند",
+      "delegationOne": "عامل پس‌زمینه تمام شد",
+      "delegationMany": "{{count}} عامل پس‌زمینه تمام شدند",
+      "process": "فرایند پس‌زمینه تمام شد",
+      "schedule": "کار زمان‌بندی‌شده",
+      "notification": "اعلان از Hermes",
+      "modelSwitch": "مدل تغییر کرد",
+      "autoContinue": "نوبت قطع‌شده ادامه یافت",
+      "personalitySwitch": "شخصیت تغییر کرد",
+      "explanation": "این اعلان باعث این پاسخ شد.",
+      "scheduleExplanation": "این کار زمان‌بندی‌شده اجرا را آغاز کرد."
+    }
+  },
+  "composer": {
+    "placeholder": "Message this agent… (type / for commands)",
+    "send": "Send",
+    "stop": "Stop",
+    "readOnly": "Read-only: sending is disabled on this host.",
+    "commandHint": "Commands",
+    "attach": "افزودن عکس و فایل",
+    "placeholderNamed": "پیام به {{name}}"
+  },
+  "prompt": {
+    "approvalTitle": "Approval needed",
+    "allowOnce": "Allow once",
+    "allowSession": "Allow this session",
+    "deny": "Deny",
+    "clarifyTitle": "Hermes has a question",
+    "clarifyPlaceholder": "Your answer",
+    "clarifySubmit": "Answer",
+    "clarifySkip": "Skip",
+    "clarifyCancel": "Cancel"
+  },
+  "errors": {
+    "generic": "Something went wrong.",
+    "HERMES_GATEWAY_UNAVAILABLE": "This agent's Hermes gateway is not reachable. Start it from the agent list, or try again shortly.",
+    "HERMES_RATE_LIMITED": "Hermes is rate limiting requests. Wait a moment and try again.",
+    "HERMES_READ_ONLY": "Hermes is read-only on this host.",
+    "HERMES_DISABLED": "Hermes is turned off on this host."
+  },
+  "dismiss": "بستن",
+  "media": {
+    "download": "دانلود",
+    "open": "باز کردن",
+    "openNamed": "باز کردن {{name}}",
+    "downloadNamed": "دانلود {{name}}",
+    "unavailable": "این فایل از اینجا باز نمی‌شود.",
+    "loadFailed": "بارگیری نشد. برای تلاش دوباره کلیک کنید.",
+    "kind": {
+      "image": "تصویر",
+      "video": "ویدیو",
+      "audio": "صدا",
+      "pdf": "PDF",
+      "file": "فایل"
+    },
+    "counter": "{{current}} از {{total}}"
+  },
+  "attachments": {
+    "unnamed": "فایل",
+    "tooMany": "حداکثر {{max}} فایل در هر پیام.",
+    "imageTooLarge": "حداکثر حجم تصویر ۲۰ مگابایت است.",
+    "fileTooLarge": "حداکثر حجم فایل ۱۰۰ مگابایت است.",
+    "uploading": "در حال بارگذاری {{percent}}٪",
+    "removeNamed": "حذف {{name}}",
+    "dropTitle": "فایل‌ها را برای پیوست رها کنید",
+    "dropDisabled": "ارسال فایل در این میزبان خاموش است",
+    "dropLimits": "تصاویر تا ۲۰ مگابایت، سایر فایل‌ها تا ۱۰۰ مگابایت، ۱۰ فایل در هر پیام"
+  },
+  "mobile": {
+    "menu": "باز کردن منو",
+    "agents": "عامل‌ها",
+    "updating": "در حال به‌روزرسانی",
+    "photos": "عکس‌ها",
+    "camera": "دوربین",
+    "files": "فایل‌ها"
+  },
+  "message": {
+    "react": "واکنش",
+    "reply": "پاسخ",
+    "more": "بیشتر",
+    "moreReactions": "واکنش‌های بیشتر",
+    "you": "شما",
+    "yourself": "خودتان",
+    "agent": "Hermes",
+    "removeReaction": "حذف واکنش {{emoji}} شما",
+    "reactedBy": "{{emoji}} از {{who}}",
+    "downloadNamed": "دانلود {{name}}",
+    "downloadMarkdown": "دانلود به صورت Markdown",
+    "replyingTo": "پاسخ به {{name}}",
+    "cancelReply": "لغو پاسخ"
+  },
+  "overview": {
+    "profiles": "نمایه‌ها",
+    "threads": "گفتگوها",
+    "scheduled": "کارهای زمان‌بندی‌شده"
+  }
+}

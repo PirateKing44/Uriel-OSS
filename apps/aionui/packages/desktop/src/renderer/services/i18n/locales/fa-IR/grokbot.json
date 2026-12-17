@@ -1,0 +1,66 @@
+{
+  "title": "Grok Bots",
+  "tabs": {
+    "projects": "پروژهها",
+    "bots": "Grok Bots"
+  },
+  "loading": "در حال خواندن Grok Bot…",
+  "error": "Grok Bot خوانده نشد.",
+  "empty": "هنوز رباتی نیست. برای شروع یکی بسازید.",
+  "selectBot": "یک ربات را برای خواندن رشتهاش انتخاب کنید.",
+  "truncated": "پیامهای قبلی توسط Grok Bot کوتاه شدهاند.",
+  "openInGrokBot": "باز کردن در Grok Bot",
+  "openInGrokBotHint": "پنجرهٔ واقعی Grok Bot را روی این ربات بیاور.",
+  "newBot": {
+    "title": "ربات جدید",
+    "nameLabel": "نام ربات",
+    "placeholder": "به ربات خود نام بدهید",
+    "create": "ساختن",
+    "cancel": "لغو",
+    "sectionLabel": "بخش (اختیاری)"
+  },
+  "composer": {
+    "placeholder": "پیام به این ربات…",
+    "send": "فرستادن",
+    "blocked": "برای فرستادن پیام Grok Bot را باز کنید",
+    "landed": "فرستاده شد — Grok Bot آن را دریافت کرد.",
+    "unconfirmed": "فرستاده شد، اما Grok Bot هنوز نشانش نداده."
+  },
+  "provenance": {
+    "from": "از Grok Bot",
+    "fromWithTime": "{{time}} · از Grok Bot"
+  },
+  "blocked": {
+    "notCommandable": "Grok Bot با کنترل فعال اجرا نشده است."
+  },
+  "remedy": {
+    "enableControl": "فعالکردن کنترل",
+    "openApp": "باز کردن Grok Bot"
+  },
+  "message": {
+    "react": "واکنش",
+    "reactWith": "واکنش با {{emoji}}",
+    "moreReactions": "واکنش‌های بیشتر",
+    "reply": "پاسخ",
+    "more": "بیشتر",
+    "copy": "کپی",
+    "copyRequestId": "کپی شناسه درخواست",
+    "download": "دانلود",
+    "downloadNamed": "دانلود {{name}}",
+    "downloadInApp": "{{name}}: در Grok Bot دانلود کنید",
+    "copied": "کپی شد",
+    "copyFailed": "کپی نشد",
+    "you": "شما",
+    "teammate": "هم‌تیمی",
+    "reactedBy": "{{who}} با {{emoji}} واکنش داد",
+    "removeReaction": "حذف واکنش {{emoji}} شما",
+    "reactFailed": "Grok Bot واکنش را نپذیرفت.",
+    "reactUnconfirmed": "واکنش ارسال شد، اما Grok Bot هنوز آن را نشان نداده است.",
+    "notReachable": "Grok Bot آن پیام را در پنجره‌اش پیدا نکرد.",
+    "blocked": "برای واکنش، پاسخ یا دانلود، Grok Bot را با کنترل فعال باز کنید",
+    "replyingTo": "در پاسخ به {{name}}",
+    "cancelReply": "لغو پاسخ",
+    "replyQuoted": "با نقل‌قول ارسال شد: Grok Bot نتوانست به پیامی که باید پاسخ داده شود برسد.",
+    "earlierMessage": "یک پیام قبلی"
+  }
+}

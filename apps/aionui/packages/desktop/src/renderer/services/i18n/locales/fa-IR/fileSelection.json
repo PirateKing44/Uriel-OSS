@@ -1,0 +1,37 @@
+{
+  "selectFile": "انتخاب فایل",
+  "selectDirectory": "انتخاب پوشه",
+  "pleaseSelectFile": "لطفاً یک فایل انتخاب کنید",
+  "pleaseSelectDirectory": "لطفاً یک پوشه انتخاب کنید",
+  "webFsPicker": {
+    "loadFailed": "نمی‌توان این پوشه را باز کرد",
+    "titleDirectory": "یک پوشه روی سرور انتخاب کنید",
+    "titleFile": "یک فایل روی سرور انتخاب کنید",
+    "selectedCount": "{{count}} انتخاب شد",
+    "empty": "اینجا چیزی نیست",
+    "emptyFolders": "اینجا پوشه‌ای نیست",
+    "noMatches": "موردی با «{{filter}}» مطابقت ندارد",
+    "goToParent": "رفتن به پوشهٔ بالاتر",
+    "goHome": "رفتن به پوشهٔ خانگی",
+    "pathPlaceholder": "یک مسیر وارد کنید، مثلاً ~/Projects/",
+    "pathLabel": "مسیر روی سرور",
+    "breadcrumb": "مسیر پوشه",
+    "showHidden": "نمایش موارد پنهان",
+    "places": "مکان‌ها",
+    "recent": "اخیر",
+    "listLabel": "پوشه‌ها",
+    "open": "باز کردن",
+    "openNamed": "باز کردن {{name}}",
+    "openFolder": "باز کردن پوشهٔ {{name}}",
+    "symlink": "پیوند",
+    "symlinkTooltip": "پیوند نمادین",
+    "shortcuts": {
+      "home": "خانه",
+      "desktop": "میز کار",
+      "documents": "اسناد",
+      "downloads": "دانلودها",
+      "localProjects": "پروژه‌های محلی",
+      "projects": "پروژه‌ها"
+    }
+  }
+}

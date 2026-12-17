@@ -1,0 +1,146 @@
+/* Slim command palette shell. Behavior follows t3code's palette; styling uses Arco tokens. */
+.dialog {
+  width: min(640px, calc(100vw - 32px));
+  padding: 0;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.dialog :global(.arco-modal-header),
+.dialog :global(.arco-modal-footer) {
+  display: none;
+}
+.dialog :global(.arco-modal-content) {
+  padding: 0;
+}
+.contents {
+  display: flex;
+  flex-direction: column;
+  max-height: min(520px, calc(100dvh - 120px));
+  min-height: 0;
+}
+.inputRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--color-border-2);
+}
+.input {
+  flex: 1;
+  min-width: 0;
+}
+.input :global(.arco-input-inner-wrapper) {
+  background: transparent;
+  border-color: transparent;
+}
+.crumb {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--color-text-3);
+}
+.list {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 6px 8px 10px;
+}
+.groupLabel {
+  padding: 10px 10px 4px;
+  color: var(--color-text-3);
+  font-size: 12px;
+  line-height: 18px;
+}
+.groupLabelFirst {
+  padding-top: 4px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  color: var(--color-text-1);
+  cursor: pointer;
+}
+.rowActive {
+  background: var(--color-fill-2);
+}
+.rowDisabled {
+  cursor: default;
+  opacity: 0.5;
+}
+.rowIcon {
+  flex: none;
+  display: inline-flex;
+  color: var(--color-text-3);
+}
+.rowBody {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.rowTitle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  font-size: 14px;
+  line-height: 20px;
+}
+.rowTitleText {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.hintLine {
+  overflow: hidden;
+  color: var(--color-text-3);
+  font-size: 12px;
+  line-height: 18px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.hintLabel {
+  color: var(--color-text-3);
+}
+.mark {
+  background: transparent;
+  color: var(--color-text-1);
+  font-weight: 600;
+}
+.rowKeys {
+  flex: none;
+  color: var(--color-text-3);
+  font-size: 12px;
+}
+.rowTime {
+  flex: none;
+  color: var(--color-text-3);
+  font-size: 12px;
+}
+.rowChevron {
+  flex: none;
+  color: var(--color-text-3);
+}
+.empty {
+  padding: 40px 16px;
+  color: var(--color-text-3);
+  font-size: 14px;
+  text-align: center;
+}
+.footer {
+  display: flex;
+  flex: none;
+  gap: 16px;
+  padding: 8px 14px;
+  border-top: 1px solid var(--color-border-2);
+  color: var(--color-text-3);
+  font-size: 12px;
+}

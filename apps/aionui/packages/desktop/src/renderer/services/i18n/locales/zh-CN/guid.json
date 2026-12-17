@@ -1,0 +1,91 @@
+{
+  "promptExamplesHint": "试试这些指令",
+  "defaultPrompts": {
+    "understand": "了解一下这个项目，用大白话告诉我它是做什么的、从哪里入手",
+    "cleanup": "帮我找出这个文件夹里重复和没用的文件，列出来让我确认",
+    "create": "帮我做一个精美的个人主页网页，做好后直接打开给我看"
+  },
+  "selectAssistantHint": "选择一位助手开始任务",
+  "workspace": {
+    "workInProject": "在项目中工作",
+    "optional": "可选",
+    "clearWorkspace": "清除",
+    "specifyWorkspace": "选择项目文件夹",
+    "searchPlaceholder": "搜索项目…",
+    "noProject": "不使用项目"
+  },
+  "worktreeRepository": {
+    "title": "创建 Git 仓库？",
+    "content": "“{{folder}}”不是 Git 仓库。工作树需要 Git 仓库，才能让此对话在独立分支上工作。Uriel 可以在此创建仓库，并将文件夹当前的文件保存为首次提交。",
+    "create": "创建仓库",
+    "continueShared": "不使用工作树继续",
+    "failed": "无法创建 Git 仓库：{{reason}}"
+  },
+  "onboarding": {
+    "title": "设置 Uriel",
+    "skip": "跳过设置",
+    "continue": "继续",
+    "back": "返回",
+    "finishFailed": "无法完成设置，请重试。",
+    "steps": {
+      "agents": "连接你的智能体",
+      "skills": "导入你的技能",
+      "projects": "导入你的项目"
+    },
+    "agents": {
+      "title": "连接你的智能体",
+      "description": "Uriel 在这台主机上运行 Claude Code 和 Codex。至少准备好一个即可开始编程，之后还可以添加更多。",
+      "claude": "Claude Code",
+      "codex": "Codex",
+      "state": {
+        "checking": "检查中",
+        "install": "未安装",
+        "signIn": "需要登录",
+        "ready": "就绪",
+        "attention": "需要处理"
+      },
+      "hint": {
+        "checking": "正在主机上检查此智能体…",
+        "install": "请在主机上安装，然后再次检查。",
+        "signIn": "已安装但未登录。请在主机上登录，然后再次检查。",
+        "ready": "可以开始编程了。",
+        "attention": "主机无法启动此智能体。打开它的设置查看原因。"
+      },
+      "runOnHost": "在运行 Uriel 的电脑的终端中执行：",
+      "recheck": "我已完成，再次检查",
+      "openSettings": "打开智能体设置",
+      "noCredentials": "Uriel 从不索要你的密码或 API 密钥。你需要在主机上通过智能体自己的登录流程登录。"
+    },
+    "projects": {
+      "title": "导入你的项目",
+      "description": "你在此主机上用 Claude Code 或 Codex 工作过的文件夹，按仓库分组。最近 30 天内至少有 3 个会话的 Git 仓库已默认选中。",
+      "scanning": "正在查找最近的项目…",
+      "scanFailed": "无法读取主机上的会话历史。",
+      "retry": "重试",
+      "empty": "在这台主机上没有找到最近的 Claude Code 或 Codex 项目。",
+      "selectedCount": "已选 {{selected}} / {{total}}",
+      "selectAll": "全选",
+      "selectNone": "全不选",
+      "sessions": "会话数：{{n}}",
+      "truncated": "只扫描了最近的会话，部分较早的文件夹可能未列出。",
+      "import": "导入所选（{{n}}）",
+      "finishWithoutImport": "不导入，直接完成",
+      "otherFolders": "其他文件夹",
+      "folderCount": "文件夹：{{n}}",
+      "historyNote": "所选项目最近的对话也会一并导入，方便你在此继续。",
+      "historyFailed": "项目已添加，但部分对话无法导入。"
+    },
+    "skills": {
+      "title": "导入你的技能",
+      "description": "你已在 Claude、Codex、Hermes 和共享 agents 文件夹中使用的技能。导入会把它们链接到 Uriel：原工具中的修改会显示在这里，所有聊天无论使用哪个模型都能使用。Hermes 的技能可能需要 Hermes 工具。",
+      "skip": "跳过",
+      "import": "导入（{{n}}）"
+    }
+  },
+  "noProjects": {
+    "title": "我们要做些什么？",
+    "description": "添加一个项目，或者不使用项目直接开始。",
+    "addProject": "添加项目",
+    "startWithoutProject": "不使用项目开始"
+  }
+}

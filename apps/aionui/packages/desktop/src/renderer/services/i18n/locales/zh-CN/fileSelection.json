@@ -1,0 +1,37 @@
+{
+  "selectFile": "选择文件",
+  "selectDirectory": "选择目录",
+  "pleaseSelectFile": "请选择一个文件",
+  "pleaseSelectDirectory": "请选择一个目录",
+  "webFsPicker": {
+    "loadFailed": "无法打开该目录",
+    "titleDirectory": "选择服务器上的文件夹",
+    "titleFile": "选择服务器上的文件",
+    "selectedCount": "已选择 {{count}} 项",
+    "empty": "这里空空如也",
+    "emptyFolders": "这里没有文件夹",
+    "noMatches": "没有与“{{filter}}”匹配的项",
+    "goToParent": "上一级",
+    "goHome": "前往主文件夹",
+    "pathPlaceholder": "输入路径，例如 ~/Projects/",
+    "pathLabel": "服务器上的路径",
+    "breadcrumb": "文件夹路径",
+    "showHidden": "显示隐藏项",
+    "places": "位置",
+    "recent": "最近使用",
+    "listLabel": "文件夹",
+    "open": "打开",
+    "openNamed": "打开 {{name}}",
+    "openFolder": "打开文件夹 {{name}}",
+    "symlink": "链接",
+    "symlinkTooltip": "符号链接",
+    "shortcuts": {
+      "home": "主文件夹",
+      "desktop": "桌面",
+      "documents": "文稿",
+      "downloads": "下载",
+      "localProjects": "本地项目",
+      "projects": "项目"
+    }
+  }
+}

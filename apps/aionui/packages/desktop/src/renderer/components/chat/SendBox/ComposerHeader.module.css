@@ -1,0 +1,39 @@
+/* Only the common outline extends behind the rounded input. Rows never overlap. */
+.header {
+  margin: 0 14px -16px;
+  padding-bottom: 16px;
+  border: 1px solid var(--line, var(--color-border-2));
+  border-bottom: 0;
+  border-radius: 16px 16px 0 0;
+  background: var(--rail, var(--color-fill-1));
+}
+
+.header:empty {
+  display: none;
+}
+
+.header > * + * {
+  border-top: 1px solid var(--line, var(--color-border-2));
+}
+
+.header :global(.command-queue-preview) {
+  color: var(--text-primary);
+  font-size: var(--chat-font-size, 16px);
+  font-weight: 450;
+  line-height: 24px;
+  letter-spacing: -0.003em;
+}
+
+.header :global(.arco-spin-icon) {
+  color: var(--text-secondary);
+}
+
+.mobileHeader {
+  margin: 0 8px -12px;
+  padding-bottom: 12px;
+}
+
+.mobileHeader :global(.command-queue-preview) {
+  font-size: var(--chat-font-size, 14px);
+  line-height: calc(var(--chat-font-size, 14px) * 1.4);
+}

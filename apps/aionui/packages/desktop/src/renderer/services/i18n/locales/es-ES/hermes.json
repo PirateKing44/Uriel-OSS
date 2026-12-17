@@ -1,0 +1,234 @@
+{
+  "title": "Hermes",
+  "tabs": {
+    "hermes": "Hermes",
+    "mark": {
+      "waiting": "Un hilo de Hermes te necesita",
+      "done": "Una tarea de Hermes ha terminado"
+    }
+  },
+  "loading": "Loading Hermes…",
+  "error": "Could not reach Hermes.",
+  "retry": "Retry",
+  "emptyAgents": "No Hermes agents found on this host.",
+  "selectAgent": "Pick an agent to see its threads.",
+  "selectThread": "Pick a thread, or start a new one.",
+  "back": "Agents",
+  "notInstalled": {
+    "title": "Hermes is not installed on this host",
+    "description": "Uriel could not find a Hermes home on the machine it runs on. Install Hermes Agent there to see its agents and threads here."
+  },
+  "readOnlyNote": "Hermes is read-only on this host. You can read threads, but not send, start or answer.",
+  "agent": {
+    "start": "Start",
+    "starting": "Starting…",
+    "startConfirm": "Start the Hermes gateway for {{name}}?",
+    "startConfirmOk": "Start",
+    "startFailed": "Could not start {{name}}.",
+    "updating": "Hermes is updating",
+    "codeSkew": "Restart recommended",
+    "codeSkewHint": "The running gateway is older than the installed Hermes code.",
+    "state": {
+      "online": "Online",
+      "starting": "Starting",
+      "offline": "Not running",
+      "warning": "Needs attention"
+    },
+    "switch": "Cambiar de agente",
+    "activity": {
+      "working": "Hay un hilo en ejecución",
+      "waiting": "Un hilo necesita tu aprobación o respuesta",
+      "done": "Una tarea ha terminado",
+      "other": {
+        "working": "Otro agente está trabajando",
+        "waiting": "Otro agente te necesita",
+        "done": "Otro agente terminó una tarea"
+      }
+    }
+  },
+  "threads": {
+    "new": "New thread",
+    "newFailed": "Could not create a thread.",
+    "search": "Search threads",
+    "empty": "No threads yet.",
+    "noResults": "No threads match your search.",
+    "loadMore": "Load more",
+    "untitled": "Untitled thread",
+    "running": "Running",
+    "messages": "{{count}} messages",
+    "creating": "Creando…",
+    "groups": {
+      "pinned": "Fijados",
+      "today": "Hoy",
+      "yesterday": "Ayer",
+      "previous7": "Últimos 7 días",
+      "previous30": "Últimos 30 días",
+      "older": "Más antiguos"
+    },
+    "status": {
+      "waiting": "Esperando tu aprobación o respuesta",
+      "waitingShort": "En espera",
+      "completed": "Terminado, sin abrir"
+    }
+  },
+  "source": {
+    "telegram": "Telegram",
+    "cron": "Cron",
+    "gui": "Uriel",
+    "cli": "CLI",
+    "other": "Other"
+  },
+  "thread": {
+    "rename": "Rename",
+    "renamePlaceholder": "Thread title",
+    "renameFailed": "Could not rename the thread.",
+    "archive": "Archive",
+    "archiveConfirm": "Archive this thread?",
+    "archiveFailed": "Could not archive the thread.",
+    "continueTelegram": "Continue in Telegram",
+    "continueBusy": "Wait for the current turn to finish before handing off.",
+    "handoffRunning": "Handing off to Telegram…",
+    "handoffCompleted": "Now continuing in Telegram — a new topic was opened with the full context; this thread stays live here too.",
+    "handoffCompletedIn": "Now continuing in Telegram ({{name}}) — a new topic was opened with the full context; this thread stays live here too.",
+    "handoffFailed": "Handoff failed: {{error}}",
+    "handoffTimedOut": "The handoff is taking very long. Check Telegram; this thread stays live here.",
+    "telegramNote": "Shared with Telegram — replies here also appear in the Telegram chat.",
+    "loadOlder": "Load earlier messages",
+    "loadingOlder": "Loading…",
+    "empty": "No messages yet.",
+    "handoffStill": "Still transferring to Telegram…",
+    "more": "Más",
+    "renameHint": "Haz clic para renombrar",
+    "readOnlyBadge": "Solo lectura",
+    "heroTitle": "¿En qué puedo ayudarte?",
+    "heroSubtitle": "Hermes · {{name}}",
+    "scrollToBottom": "Ir al final",
+    "handoffChip": {
+      "running": "Transfiriendo…",
+      "completed": "En Telegram",
+      "failed": "Falló la transferencia",
+      "slow": "La transferencia va lenta"
+    }
+  },
+  "transcript": {
+    "thinking": "Thinking",
+    "tool": {
+      "running": "Running",
+      "done": "Done",
+      "seconds": "{{seconds}}s",
+      "result": "Result",
+      "diff": "Changes",
+      "used": "Usó {{name}}",
+      "usedCount": "Usó {{count}} herramientas",
+      "runningName": "Ejecutando {{name}}",
+      "call": "Llamada",
+      "summary": "Resumen"
+    },
+    "compaction": "Earlier context was compacted",
+    "thought": "Pensó",
+    "thoughtFor": "Pensó durante {{seconds}} s",
+    "turn": {
+      "completed": "Completado",
+      "completedIn": "Completado en {{duration}}",
+      "working": "Trabajando",
+      "workingFor": "Trabajando desde hace {{duration}} ···",
+      "noReply": "No se envió respuesta"
+    },
+    "notice": {
+      "delegation": "Agentes en segundo plano terminados",
+      "delegationOne": "Agente en segundo plano terminado",
+      "delegationMany": "{{count}} agentes en segundo plano terminados",
+      "process": "Proceso en segundo plano terminado",
+      "schedule": "Tarea programada",
+      "notification": "Notificación de Hermes",
+      "modelSwitch": "Modelo cambiado",
+      "autoContinue": "Turno interrumpido reanudado",
+      "personalitySwitch": "Personalidad cambiada",
+      "explanation": "Esta notificación provocó esta respuesta.",
+      "scheduleExplanation": "Esta tarea programada inició la ejecución."
+    }
+  },
+  "composer": {
+    "placeholder": "Message this agent… (type / for commands)",
+    "send": "Send",
+    "stop": "Stop",
+    "readOnly": "Read-only: sending is disabled on this host.",
+    "commandHint": "Commands",
+    "attach": "Añadir fotos y archivos",
+    "placeholderNamed": "Mensaje para {{name}}"
+  },
+  "prompt": {
+    "approvalTitle": "Approval needed",
+    "allowOnce": "Allow once",
+    "allowSession": "Allow this session",
+    "deny": "Deny",
+    "clarifyTitle": "Hermes has a question",
+    "clarifyPlaceholder": "Your answer",
+    "clarifySubmit": "Answer",
+    "clarifySkip": "Skip",
+    "clarifyCancel": "Cancel"
+  },
+  "errors": {
+    "generic": "Something went wrong.",
+    "HERMES_GATEWAY_UNAVAILABLE": "This agent's Hermes gateway is not reachable. Start it from the agent list, or try again shortly.",
+    "HERMES_RATE_LIMITED": "Hermes is rate limiting requests. Wait a moment and try again.",
+    "HERMES_READ_ONLY": "Hermes is read-only on this host.",
+    "HERMES_DISABLED": "Hermes is turned off on this host."
+  },
+  "dismiss": "Descartar",
+  "media": {
+    "download": "Descargar",
+    "open": "Abrir",
+    "openNamed": "Abrir {{name}}",
+    "downloadNamed": "Descargar {{name}}",
+    "unavailable": "Este archivo no se puede abrir desde aquí.",
+    "loadFailed": "No se pudo cargar. Haz clic para reintentar.",
+    "kind": {
+      "image": "Imagen",
+      "video": "Vídeo",
+      "audio": "Audio",
+      "pdf": "PDF",
+      "file": "Archivo"
+    },
+    "counter": "{{current}} de {{total}}"
+  },
+  "attachments": {
+    "unnamed": "archivo",
+    "tooMany": "Como máximo {{max}} archivos por mensaje.",
+    "imageTooLarge": "Las imágenes pueden ocupar hasta 20 MB.",
+    "fileTooLarge": "Los archivos pueden ocupar hasta 100 MB.",
+    "uploading": "Subiendo {{percent}} %",
+    "removeNamed": "Quitar {{name}}",
+    "dropTitle": "Suelta archivos para adjuntarlos",
+    "dropDisabled": "El envío de archivos está desactivado en este host",
+    "dropLimits": "Imágenes hasta 20 MB, otros archivos hasta 100 MB, 10 por mensaje"
+  },
+  "mobile": {
+    "menu": "Abrir menú",
+    "agents": "Agentes",
+    "updating": "Actualizando",
+    "photos": "Fotos",
+    "camera": "Cámara",
+    "files": "Archivos"
+  },
+  "message": {
+    "react": "Reaccionar",
+    "reply": "Responder",
+    "more": "Más",
+    "moreReactions": "Más reacciones",
+    "you": "Tú",
+    "yourself": "ti",
+    "agent": "Hermes",
+    "removeReaction": "Quitar tu reacción {{emoji}}",
+    "reactedBy": "{{emoji}} de {{who}}",
+    "downloadNamed": "Descargar {{name}}",
+    "downloadMarkdown": "Descargar como Markdown",
+    "replyingTo": "Respondiendo a {{name}}",
+    "cancelReply": "Cancelar respuesta"
+  },
+  "overview": {
+    "profiles": "Perfiles",
+    "threads": "Hilos",
+    "scheduled": "Trabajo programado"
+  }
+}

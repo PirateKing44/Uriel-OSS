@@ -1,0 +1,66 @@
+{
+  "title": "Grok Bots",
+  "tabs": {
+    "projects": "프로젝트",
+    "bots": "Grok Bots"
+  },
+  "loading": "Grok Bot 읽는 중…",
+  "error": "Grok Bot을 읽을 수 없습니다.",
+  "empty": "아직 봇이 없습니다. 하나 만들어 시작하세요.",
+  "selectBot": "봇을 선택해 스레드를 읽으세요.",
+  "truncated": "이전 메시지는 Grok Bot에 의해 잘렸습니다.",
+  "openInGrokBot": "Grok Bot에서 열기",
+  "openInGrokBotHint": "이 봇에서 실제 Grok Bot 창을 띄웁니다.",
+  "newBot": {
+    "title": "새 봇",
+    "nameLabel": "봇 이름",
+    "placeholder": "봇 이름 지정",
+    "create": "만들기",
+    "cancel": "취소",
+    "sectionLabel": "섹션(선택)"
+  },
+  "composer": {
+    "placeholder": "이 봇에게 메시지…",
+    "send": "보내기",
+    "blocked": "메시지를 보내려면 Grok Bot을 여세요",
+    "landed": "보냄 — Grok Bot이 받았습니다.",
+    "unconfirmed": "보냈지만 Grok Bot이 아직 표시하지 않았습니다."
+  },
+  "provenance": {
+    "from": "Grok Bot에서",
+    "fromWithTime": "{{time}} · Grok Bot에서"
+  },
+  "blocked": {
+    "notCommandable": "Grok Bot이 제어가 활성화된 상태로 실행되지 않았습니다."
+  },
+  "remedy": {
+    "enableControl": "제어 활성화",
+    "openApp": "Grok Bot 열기"
+  },
+  "message": {
+    "react": "반응",
+    "reactWith": "{{emoji}}(으)로 반응",
+    "moreReactions": "더 많은 반응",
+    "reply": "답장",
+    "more": "더 보기",
+    "copy": "복사",
+    "copyRequestId": "요청 ID 복사",
+    "download": "다운로드",
+    "downloadNamed": "{{name}} 다운로드",
+    "downloadInApp": "{{name}}: Grok Bot에서 다운로드하세요",
+    "copied": "복사됨",
+    "copyFailed": "복사하지 못했습니다",
+    "you": "나",
+    "teammate": "팀원",
+    "reactedBy": "{{who}} 님이 {{emoji}}(으)로 반응함",
+    "removeReaction": "내 {{emoji}} 반응 취소",
+    "reactFailed": "Grok Bot이 반응을 받지 않았습니다.",
+    "reactUnconfirmed": "반응을 보냈지만 Grok Bot에 아직 표시되지 않았습니다.",
+    "notReachable": "Grok Bot 창에서 해당 메시지를 찾을 수 없습니다.",
+    "blocked": "반응, 답장, 다운로드를 하려면 제어를 켠 상태로 Grok Bot을 여세요",
+    "replyingTo": "{{name}}에게 답장",
+    "cancelReply": "답장 취소",
+    "replyQuoted": "인용과 함께 보냈습니다: Grok Bot이 답장할 메시지에 접근하지 못했습니다.",
+    "earlierMessage": "이전 메시지"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "agentId": "agent-1",
+  "entryId": "entry-abc123",
+  "emoji": "👍",
+  "nowMine": true,
+  "landed": true,
+  "waitedMs": 840
+}

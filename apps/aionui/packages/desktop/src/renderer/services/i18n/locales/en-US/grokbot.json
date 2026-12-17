@@ -1,0 +1,66 @@
+{
+  "title": "Grok Bots",
+  "tabs": {
+    "projects": "Projects",
+    "bots": "Grok Bots"
+  },
+  "loading": "Reading Grok Bot…",
+  "error": "Couldn't read Grok Bot.",
+  "empty": "No bots yet. Create one to get started.",
+  "selectBot": "Pick a bot to read its thread.",
+  "truncated": "Earlier messages were trimmed by Grok Bot.",
+  "openInGrokBot": "Open in Grok Bot",
+  "openInGrokBotHint": "Raise the real Grok Bot window on this bot.",
+  "newBot": {
+    "title": "New bot",
+    "nameLabel": "Bot name",
+    "placeholder": "Name your bot",
+    "create": "Create",
+    "cancel": "Cancel",
+    "sectionLabel": "Section (optional)"
+  },
+  "composer": {
+    "placeholder": "Message this bot…",
+    "send": "Send",
+    "blocked": "Open Grok Bot to send messages",
+    "landed": "Sent — Grok Bot picked it up.",
+    "unconfirmed": "Sent, but Grok Bot hasn't shown it yet."
+  },
+  "provenance": {
+    "from": "from Grok Bot",
+    "fromWithTime": "{{time}} · from Grok Bot"
+  },
+  "blocked": {
+    "notCommandable": "Grok Bot isn't running with control enabled."
+  },
+  "remedy": {
+    "enableControl": "Enable control",
+    "openApp": "Open Grok Bot"
+  },
+  "message": {
+    "react": "React",
+    "reactWith": "React with {{emoji}}",
+    "moreReactions": "More reactions",
+    "reply": "Reply",
+    "more": "More",
+    "copy": "Copy",
+    "copyRequestId": "Copy request ID",
+    "download": "Download",
+    "downloadNamed": "Download {{name}}",
+    "downloadInApp": "{{name}}: download in Grok Bot",
+    "copied": "Copied",
+    "copyFailed": "Couldn't copy",
+    "you": "You",
+    "teammate": "Teammate",
+    "reactedBy": "{{who}} reacted {{emoji}}",
+    "removeReaction": "Remove your {{emoji}}",
+    "reactFailed": "Grok Bot didn't take the reaction.",
+    "reactUnconfirmed": "Reaction sent, but Grok Bot hasn't shown it yet.",
+    "notReachable": "Grok Bot couldn't find that message in its window.",
+    "blocked": "Open Grok Bot with control enabled to react, reply or download",
+    "replyingTo": "Replying to {{name}}",
+    "cancelReply": "Cancel reply",
+    "replyQuoted": "Sent with a quote: Grok Bot couldn't reach that message to reply to it.",
+    "earlierMessage": "An earlier message"
+  }
+}

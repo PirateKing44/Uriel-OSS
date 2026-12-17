@@ -1,0 +1,66 @@
+{
+  "title": "Grok Bots",
+  "tabs": {
+    "projects": "Projeler",
+    "bots": "Grok Bots"
+  },
+  "loading": "Grok Bot okunuyor…",
+  "error": "Grok Bot okunamadı.",
+  "empty": "Henüz bot yok. Başlamak için bir tane oluştur.",
+  "selectBot": "Konu başlığını okumak için bir bot seç.",
+  "truncated": "Önceki mesajlar Grok Bot tarafından kırpıldı.",
+  "openInGrokBot": "Grok Bot'ta aç",
+  "openInGrokBotHint": "Bu botta gerçek Grok Bot penceresini aç.",
+  "newBot": {
+    "title": "Yeni bot",
+    "nameLabel": "Bot adı",
+    "placeholder": "Botuna ad ver",
+    "create": "Oluştur",
+    "cancel": "İptal",
+    "sectionLabel": "Bölüm (isteğe bağlı)"
+  },
+  "composer": {
+    "placeholder": "Bu bota mesaj yaz…",
+    "send": "Gönder",
+    "blocked": "Mesaj göndermek için Grok Bot'u aç",
+    "landed": "Gönderildi — Grok Bot aldı.",
+    "unconfirmed": "Gönderildi, ancak Grok Bot henüz göstermedi."
+  },
+  "provenance": {
+    "from": "Grok Bot'tan",
+    "fromWithTime": "{{time}} · Grok Bot'tan"
+  },
+  "blocked": {
+    "notCommandable": "Grok Bot, denetim etkin olarak çalışmıyor."
+  },
+  "remedy": {
+    "enableControl": "Denetimi etkinleştir",
+    "openApp": "Grok Bot'u aç"
+  },
+  "message": {
+    "react": "Tepki ver",
+    "reactWith": "{{emoji}} ile tepki ver",
+    "moreReactions": "Daha fazla tepki",
+    "reply": "Yanıtla",
+    "more": "Daha fazla",
+    "copy": "Kopyala",
+    "copyRequestId": "İstek kimliğini kopyala",
+    "download": "İndir",
+    "downloadNamed": "{{name}} dosyasını indir",
+    "downloadInApp": "{{name}}: Grok Bot içinde indirin",
+    "copied": "Kopyalandı",
+    "copyFailed": "Kopyalanamadı",
+    "you": "Siz",
+    "teammate": "Ekip arkadaşı",
+    "reactedBy": "{{who}} {{emoji}} ile tepki verdi",
+    "removeReaction": "{{emoji}} tepkinizi kaldırın",
+    "reactFailed": "Grok Bot tepkiyi almadı.",
+    "reactUnconfirmed": "Tepki gönderildi ama Grok Bot henüz göstermedi.",
+    "notReachable": "Grok Bot penceresinde bu mesajı bulamadı.",
+    "blocked": "Tepki vermek, yanıtlamak veya indirmek için Grok Bot'u denetim açıkken açın",
+    "replyingTo": "{{name}} yanıtlanıyor",
+    "cancelReply": "Yanıtı iptal et",
+    "replyQuoted": "Alıntıyla gönderildi: Grok Bot yanıtlanacak mesaja ulaşamadı.",
+    "earlierMessage": "Daha önceki bir mesaj"
+  }
+}

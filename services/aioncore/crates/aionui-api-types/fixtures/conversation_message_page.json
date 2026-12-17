@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "msg-row-1",
+      "conversation_id": "conv-1",
+      "msg_id": "wire-msg-1",
+      "type": "text",
+      "content": { "content": "hello" },
+      "position": "right",
+      "status": "work",
+      "hidden": false,
+      "created_at": 1767225600000,
+      "backend_turn_id": "turn-1"
+    },
+    {
+      "id": "msg-row-2",
+      "conversation_id": "conv-1",
+      "msg_id": "wire-msg-2",
+      "type": "thinking",
+      "content": { "content": "hmm" },
+      "position": "center",
+      "status": "pending",
+      "hidden": true,
+      "created_at": 1767225601000,
+      "backend_turn_id": "turn-2"
+    }
+  ],
+  "oldest_cursor": "cur-old",
+  "newest_cursor": "cur-new",
+  "has_more_before": true,
+  "has_more_after": true
+}

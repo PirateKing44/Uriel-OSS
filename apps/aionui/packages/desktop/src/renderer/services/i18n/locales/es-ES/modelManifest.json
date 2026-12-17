@@ -1,0 +1,8 @@
+{
+  "new": "New",
+  "needsNewerCli": "needs a newer CLI (v{{version}}+)",
+  "updateNotice": {
+    "claudeAgent": "Update Claude Code to {{version}} or newer to use {{names}}.",
+    "codex": "Update the Codex CLI to {{version}} or newer to use {{names}}."
+  }
+}

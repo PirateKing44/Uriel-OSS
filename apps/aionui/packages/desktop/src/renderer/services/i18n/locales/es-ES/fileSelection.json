@@ -1,0 +1,37 @@
+{
+  "selectFile": "Seleccionar archivo",
+  "selectDirectory": "Seleccionar directorio",
+  "pleaseSelectFile": "Por favor selecciona un archivo",
+  "pleaseSelectDirectory": "Por favor selecciona un directorio",
+  "webFsPicker": {
+    "loadFailed": "No se puede abrir este directorio",
+    "titleDirectory": "Selecciona una carpeta en el servidor",
+    "titleFile": "Selecciona un archivo en el servidor",
+    "selectedCount": "{{count}} seleccionado(s)",
+    "empty": "No hay nada aquí",
+    "emptyFolders": "No hay carpetas aquí",
+    "noMatches": "Nada coincide con «{{filter}}»",
+    "goToParent": "Ir a la carpeta superior",
+    "goHome": "Ir a la carpeta de inicio",
+    "pathPlaceholder": "Escribe una ruta, p. ej. ~/Projects/",
+    "pathLabel": "Ruta en el servidor",
+    "breadcrumb": "Ruta de la carpeta",
+    "showHidden": "Mostrar ocultos",
+    "places": "Lugares",
+    "recent": "Recientes",
+    "listLabel": "Carpetas",
+    "open": "Abrir",
+    "openNamed": "Abrir {{name}}",
+    "openFolder": "Abrir carpeta {{name}}",
+    "symlink": "Enlace",
+    "symlinkTooltip": "Enlace simbólico",
+    "shortcuts": {
+      "home": "Inicio",
+      "desktop": "Escritorio",
+      "documents": "Documentos",
+      "downloads": "Descargas",
+      "localProjects": "Proyectos locales",
+      "projects": "Proyectos"
+    }
+  }
+}

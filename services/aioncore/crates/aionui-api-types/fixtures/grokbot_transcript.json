@@ -1,0 +1,47 @@
+{
+  "agentId": "agent-1",
+  "entries": [
+    {
+      "seq": 7,
+      "kind": "user_message",
+      "role": "user",
+      "text": "Send me the report.",
+      "atMs": 1767225500000,
+      "streaming": false,
+      "id": "entry-user-1",
+      "requestId": "req-100",
+      "replyTo": "entry-older",
+      "replyQuote": "last week",
+      "reactions": [
+        { "emoji": "🎉", "count": 1, "mine": false, "reactorIds": ["bot-2"] }
+      ],
+      "attachments": [
+        { "index": 0, "name": "photo.png", "sizeBytes": 512, "kind": "image", "downloadable": false }
+      ],
+      "canReply": true,
+      "canReact": false
+    },
+    {
+      "seq": 8,
+      "kind": "assistant_message",
+      "role": "agent",
+      "text": "On it.",
+      "atMs": 1767225560000,
+      "streaming": true,
+      "id": "entry-agent-1",
+      "requestId": "req-100",
+      "replyTo": "entry-user-1",
+      "replyQuote": "Send me",
+      "reactions": [
+        { "emoji": "👀", "count": 3, "mine": true, "reactorIds": ["me", "bot-3", "auth|u9"] }
+      ],
+      "attachments": [
+        { "index": 1, "name": "notes.md", "sizeBytes": 99, "kind": "markdown", "downloadable": true }
+      ],
+      "canReply": true,
+      "canReact": true
+    }
+  ],
+  "truncated": true,
+  "fingerprint": "fp-xyz"
+}

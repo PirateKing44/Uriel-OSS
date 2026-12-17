@@ -1,0 +1,7 @@
+Uriel OSS
+
+This distribution contains modified versions of AionUi and AionCore.
+Original copyright and license notices are preserved in the imported sources.
+Uriel changes include the desktop client, host integration, worktree management,
+agent controls, authentication, mobile support and release packaging.
+See THIRD_PARTY_NOTICES.md for additional attributions and license texts.

@@ -1,0 +1,13 @@
+{
+  "profile": "default",
+  "sessionId": "sess-001",
+  "seq": 15,
+  "type": "message.complete",
+  "payload": {
+    "text": "done",
+    "urielText": "done",
+    "urielSilent": false,
+    "urielMedia": ["a.png"]
+  },
+  "atMs": 1767225600456
+}

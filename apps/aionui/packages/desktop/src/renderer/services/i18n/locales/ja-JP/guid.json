@@ -1,0 +1,91 @@
+{
+  "promptExamplesHint": "これらの指示を試す",
+  "defaultPrompts": {
+    "understand": "このプロジェクトを調べて、何をするものか、どこから手を付ければいいかを分かりやすく教えて",
+    "cleanup": "このフォルダ内の重複ファイルや不要なファイルを見つけて、確認できるようにリストにして",
+    "create": "おしゃれな個人ホームページを作って、完成したらそのまま開いて見せて"
+  },
+  "selectAssistantHint": "アシスタントを選択してタスクを開始",
+  "workspace": {
+    "workInProject": "プロジェクトで作業",
+    "optional": "任意",
+    "clearWorkspace": "クリア",
+    "specifyWorkspace": "プロジェクトフォルダを選択",
+    "searchPlaceholder": "プロジェクトを検索…",
+    "noProject": "プロジェクトなし"
+  },
+  "worktreeRepository": {
+    "title": "Git リポジトリを作成しますか？",
+    "content": "「{{folder}}」は Git リポジトリではありません。このチャットを専用のブランチで作業させるには、ワークツリー用の Git リポジトリが必要です。Uriel がここにリポジトリを作成し、フォルダーの現在のファイルを最初のコミットとして保存できます。",
+    "create": "リポジトリを作成",
+    "continueShared": "ワークツリーなしで続行",
+    "failed": "Git リポジトリを作成できませんでした：{{reason}}"
+  },
+  "onboarding": {
+    "title": "Uriel をセットアップ",
+    "skip": "セットアップをスキップ",
+    "continue": "続行",
+    "back": "戻る",
+    "finishFailed": "セットアップを完了できませんでした。もう一度お試しください。",
+    "steps": {
+      "agents": "エージェントを接続",
+      "skills": "スキルをインポート",
+      "projects": "プロジェクトをインポート"
+    },
+    "agents": {
+      "title": "エージェントを接続",
+      "description": "Uriel はこのホストで Claude Code と Codex を実行します。少なくとも 1 つを準備すればコーディングを始められます。後から追加することもできます。",
+      "claude": "Claude Code",
+      "codex": "Codex",
+      "state": {
+        "checking": "確認中",
+        "install": "未インストール",
+        "signIn": "サインインが必要",
+        "ready": "準備完了",
+        "attention": "要対応"
+      },
+      "hint": {
+        "checking": "ホストでこのエージェントを確認しています…",
+        "install": "ホストにインストールしてから、もう一度確認してください。",
+        "signIn": "インストール済みですがサインインしていません。ホストでサインインしてから、もう一度確認してください。",
+        "ready": "コーディングを始められます。",
+        "attention": "ホストでこのエージェントを起動できませんでした。設定を開いて原因を確認してください。"
+      },
+      "runOnHost": "Uriel を実行しているコンピューターのターミナルで次を実行してください：",
+      "recheck": "完了したので再確認",
+      "openSettings": "エージェント設定を開く",
+      "noCredentials": "Uriel がパスワードや API キーを求めることはありません。サインインはホスト上でエージェント自身のログインから行います。"
+    },
+    "projects": {
+      "title": "プロジェクトをインポート",
+      "description": "このホストで Claude Code や Codex を使って作業したフォルダーをリポジトリごとにまとめています。直近30日に3回以上のセッションがある Git リポジトリは選択済みです。",
+      "scanning": "最近のプロジェクトを探しています…",
+      "scanFailed": "ホストのセッション履歴を読み取れませんでした。",
+      "retry": "再試行",
+      "empty": "このホストで最近の Claude Code / Codex プロジェクトは見つかりませんでした。",
+      "selectedCount": "{{total}} 件中 {{selected}} 件を選択",
+      "selectAll": "すべて選択",
+      "selectNone": "選択解除",
+      "sessions": "セッション数：{{n}}",
+      "truncated": "最近のセッションのみをスキャンしたため、古いフォルダーが表示されない場合があります。",
+      "import": "選択した項目をインポート（{{n}}）",
+      "finishWithoutImport": "インポートせずに完了",
+      "otherFolders": "その他のフォルダー",
+      "folderCount": "フォルダー数：{{n}}",
+      "historyNote": "選択したプロジェクトの最近のチャットも取り込まれ、ここで続けられます。",
+      "historyFailed": "プロジェクトは追加されましたが、一部のチャットを取り込めませんでした。"
+    },
+    "skills": {
+      "title": "スキルをインポート",
+      "description": "Claude、Codex、Hermes、共有の agents フォルダーですでに使っているスキルです。インポートすると Uriel にリンクされ、元のツールでの編集がここに反映され、どのモデルでもすべてのチャットで使えます。Hermes のスキルには Hermes のツールが必要な場合があります。",
+      "skip": "スキップ",
+      "import": "インポート（{{n}}）"
+    }
+  },
+  "noProjects": {
+    "title": "何に取り組みますか？",
+    "description": "プロジェクトを追加するか、プロジェクトなしで始めましょう。",
+    "addProject": "プロジェクトを追加",
+    "startWithoutProject": "プロジェクトなしで始める"
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "title": "Hermes",
+  "tabs": {
+    "hermes": "Hermes",
+    "mark": {
+      "waiting": "Bir Hermes konusunun sana ihtiyacı var",
+      "done": "Bir Hermes işi bitti"
+    }
+  },
+  "loading": "Loading Hermes…",
+  "error": "Could not reach Hermes.",
+  "retry": "Retry",
+  "emptyAgents": "No Hermes agents found on this host.",
+  "selectAgent": "Pick an agent to see its threads.",
+  "selectThread": "Pick a thread, or start a new one.",
+  "back": "Agents",
+  "notInstalled": {
+    "title": "Hermes is not installed on this host",
+    "description": "Uriel could not find a Hermes home on the machine it runs on. Install Hermes Agent there to see its agents and threads here."
+  },
+  "readOnlyNote": "Hermes is read-only on this host. You can read threads, but not send, start or answer.",
+  "agent": {
+    "start": "Start",
+    "starting": "Starting…",
+    "startConfirm": "Start the Hermes gateway for {{name}}?",
+    "startConfirmOk": "Start",
+    "startFailed": "Could not start {{name}}.",
+    "updating": "Hermes is updating",
+    "codeSkew": "Restart recommended",
+    "codeSkewHint": "The running gateway is older than the installed Hermes code.",
+    "state": {
+      "online": "Online",
+      "starting": "Starting",
+      "offline": "Not running",
+      "warning": "Needs attention"
+    },
+    "switch": "Ajan değiştir",
+    "activity": {
+      "working": "Çalışan bir konu var",
+      "waiting": "Bir konu onayını veya yanıtını bekliyor",
+      "done": "Bir iş bitti",
+      "other": {
+        "working": "Başka bir ajan çalışıyor",
+        "waiting": "Başka bir ajanın sana ihtiyacı var",
+        "done": "Başka bir ajan bir işi bitirdi"
+      }
+    }
+  },
+  "threads": {
+    "new": "New thread",
+    "newFailed": "Could not create a thread.",
+    "search": "Search threads",
+    "empty": "No threads yet.",
+    "noResults": "No threads match your search.",
+    "loadMore": "Load more",
+    "untitled": "Untitled thread",
+    "running": "Running",
+    "messages": "{{count}} messages",
+    "creating": "Oluşturuluyor…",
+    "groups": {
+      "pinned": "Sabitlenmiş",
+      "today": "Bugün",
+      "yesterday": "Dün",
+      "previous7": "Son 7 gün",
+      "previous30": "Son 30 gün",
+      "older": "Daha eski"
+    },
+    "status": {
+      "waiting": "Onayını veya yanıtını bekliyor",
+      "waitingShort": "Bekliyor",
+      "completed": "Bitti, henüz açılmadı"
+    }
+  },
+  "source": {
+    "telegram": "Telegram",
+    "cron": "Cron",
+    "gui": "Uriel",
+    "cli": "CLI",
+    "other": "Other"
+  },
+  "thread": {
+    "rename": "Rename",
+    "renamePlaceholder": "Thread title",
+    "renameFailed": "Could not rename the thread.",
+    "archive": "Archive",
+    "archiveConfirm": "Archive this thread?",
+    "archiveFailed": "Could not archive the thread.",
+    "continueTelegram": "Continue in Telegram",
+    "continueBusy": "Wait for the current turn to finish before handing off.",
+    "handoffRunning": "Handing off to Telegram…",
+    "handoffCompleted": "Now continuing in Telegram — a new topic was opened with the full context; this thread stays live here too.",
+    "handoffCompletedIn": "Now continuing in Telegram ({{name}}) — a new topic was opened with the full context; this thread stays live here too.",
+    "handoffFailed": "Handoff failed: {{error}}",
+    "handoffTimedOut": "The handoff is taking very long. Check Telegram; this thread stays live here.",
+    "telegramNote": "Shared with Telegram — replies here also appear in the Telegram chat.",
+    "loadOlder": "Load earlier messages",
+    "loadingOlder": "Loading…",
+    "empty": "No messages yet.",
+    "handoffStill": "Still transferring to Telegram…",
+    "more": "Diğer",
+    "renameHint": "Yeniden adlandırmak için tıklayın",
+    "readOnlyBadge": "Salt okunur",
+    "heroTitle": "Size nasıl yardımcı olabilirim?",
+    "heroSubtitle": "Hermes · {{name}}",
+    "scrollToBottom": "En alta kaydır",
+    "handoffChip": {
+      "running": "Devrediliyor…",
+      "completed": "Telegram'da",
+      "failed": "Devir başarısız",
+      "slow": "Devir yavaş"
+    }
+  },
+  "transcript": {
+    "thinking": "Thinking",
+    "tool": {
+      "running": "Running",
+      "done": "Done",
+      "seconds": "{{seconds}}s",
+      "result": "Result",
+      "diff": "Changes",
+      "used": "{{name}} kullanıldı",
+      "usedCount": "{{count}} araç kullanıldı",
+      "runningName": "{{name}} çalışıyor",
+      "call": "Çağrı",
+      "summary": "Özet"
+    },
+    "compaction": "Earlier context was compacted",
+    "thought": "Düşündü",
+    "thoughtFor": "{{seconds}} sn düşündü",
+    "turn": {
+      "completed": "Tamamlandı",
+      "completedIn": "{{duration}} içinde tamamlandı",
+      "working": "Çalışıyor",
+      "workingFor": "{{duration}} süredir çalışıyor ···",
+      "noReply": "Yanıt gönderilmedi"
+    },
+    "notice": {
+      "delegation": "Arka plan ajanları tamamlandı",
+      "delegationOne": "Arka plan ajanı tamamlandı",
+      "delegationMany": "{{count}} arka plan ajanı tamamlandı",
+      "process": "Arka plan işlemi tamamlandı",
+      "schedule": "Zamanlanmış görev",
+      "notification": "Hermes bildirimi",
+      "modelSwitch": "Model değişti",
+      "autoContinue": "Kesilen tur sürdürüldü",
+      "personalitySwitch": "Kişilik değişti",
+      "explanation": "Bu bildirim bu yanıtı tetikledi.",
+      "scheduleExplanation": "Bu zamanlanmış görev çalıştırmayı başlattı."
+    }
+  },
+  "composer": {
+    "placeholder": "Message this agent… (type / for commands)",
+    "send": "Send",
+    "stop": "Stop",
+    "readOnly": "Read-only: sending is disabled on this host.",
+    "commandHint": "Commands",
+    "attach": "Fotoğraf ve dosya ekle",
+    "placeholderNamed": "{{name}} adlı ajana yaz"
+  },
+  "prompt": {
+    "approvalTitle": "Approval needed",
+    "allowOnce": "Allow once",
+    "allowSession": "Allow this session",
+    "deny": "Deny",
+    "clarifyTitle": "Hermes has a question",
+    "clarifyPlaceholder": "Your answer",
+    "clarifySubmit": "Answer",
+    "clarifySkip": "Skip",
+    "clarifyCancel": "Cancel"
+  },
+  "errors": {
+    "generic": "Something went wrong.",
+    "HERMES_GATEWAY_UNAVAILABLE": "This agent's Hermes gateway is not reachable. Start it from the agent list, or try again shortly.",
+    "HERMES_RATE_LIMITED": "Hermes is rate limiting requests. Wait a moment and try again.",
+    "HERMES_READ_ONLY": "Hermes is read-only on this host.",
+    "HERMES_DISABLED": "Hermes is turned off on this host."
+  },
+  "dismiss": "Kapat",
+  "media": {
+    "download": "İndir",
+    "open": "Aç",
+    "openNamed": "{{name}} dosyasını aç",
+    "downloadNamed": "{{name}} dosyasını indir",
+    "unavailable": "Bu dosya buradan açılamaz.",
+    "loadFailed": "Yüklenemedi. Yeniden denemek için tıklayın.",
+    "kind": {
+      "image": "Görsel",
+      "video": "Video",
+      "audio": "Ses",
+      "pdf": "PDF",
+      "file": "Dosya"
+    },
+    "counter": "{{current}} / {{total}}"
+  },
+  "attachments": {
+    "unnamed": "dosya",
+    "tooMany": "Mesaj başına en fazla {{max}} dosya.",
+    "imageTooLarge": "Görseller en fazla 20 MB olabilir.",
+    "fileTooLarge": "Dosyalar en fazla 100 MB olabilir.",
+    "uploading": "Yükleniyor %{{percent}}",
+    "removeNamed": "{{name}} öğesini kaldır",
+    "dropTitle": "Eklemek için dosyaları bırakın",
+    "dropDisabled": "Bu ana makinede dosya gönderme kapalı",
+    "dropLimits": "Görseller 20 MB'a, diğer dosyalar 100 MB'a kadar, mesaj başına 10"
+  },
+  "mobile": {
+    "menu": "Menüyü aç",
+    "agents": "Ajanlar",
+    "updating": "Güncelleniyor",
+    "photos": "Fotoğraflar",
+    "camera": "Kamera",
+    "files": "Dosyalar"
+  },
+  "message": {
+    "react": "Tepki ver",
+    "reply": "Yanıtla",
+    "more": "Daha fazla",
+    "moreReactions": "Daha fazla tepki",
+    "you": "Sen",
+    "yourself": "kendine",
+    "agent": "Hermes",
+    "removeReaction": "{{emoji}} tepkini kaldır",
+    "reactedBy": "{{who}}: {{emoji}}",
+    "downloadNamed": "{{name}} indir",
+    "downloadMarkdown": "Markdown olarak indir",
+    "replyingTo": "{{name}} yanıtlanıyor",
+    "cancelReply": "Yanıtı iptal et"
+  },
+  "overview": {
+    "profiles": "Profiller",
+    "threads": "Sohbetler",
+    "scheduled": "Planlanmış işler"
+  }
+}

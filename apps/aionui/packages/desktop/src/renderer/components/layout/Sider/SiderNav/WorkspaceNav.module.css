@@ -1,0 +1,141 @@
+.nav,
+.phone {
+  display: flex;
+  gap: 2px;
+  flex: none;
+}
+.nav {
+  flex-direction: column;
+}
+.nav button,
+.phone button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-text-1);
+  font-size: 14px;
+  font-weight: 550;
+  min-height: 35px;
+  padding: 6px 12px;
+  border-radius: 9px;
+}
+.nav button:hover,
+.nav button[aria-current='page'] {
+  background: var(--color-fill-3);
+  color: var(--color-text-1);
+}
+.nav strong,
+.phone strong {
+  margin-inline-start: auto;
+  background: var(--color-warning-light-1);
+  color: rgb(var(--warning-7));
+  border-radius: 7px;
+  padding: 1px 7px;
+  font-weight: 650;
+  font-size: 12px;
+}
+.nav i {
+  width: 7px;
+  height: 7px;
+  background: rgb(var(--warning-6));
+  border-radius: 50%;
+  margin-inline-start: auto;
+}
+.phone {
+  border-top: 1px solid var(--color-border-2);
+  background: var(--color-bg-2);
+  padding: 2px 6px max(3px, env(safe-area-inset-bottom));
+}
+.phone button {
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+  font-size: 13px;
+  gap: 5px;
+  min-height: 46px;
+  padding: 5px 1px;
+  color: var(--color-text-2);
+}
+.phone button[aria-current='page'] {
+  color: rgb(var(--primary-6));
+  font-weight: 650;
+}
+.phone button span,
+.nav button span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.phone strong {
+  margin: 0;
+  font-size: 11px;
+  padding: 1px 4px;
+}
+@media (max-width: 760px) {
+  .nav button {
+    min-height: 44px;
+    font-size: 15px;
+  }
+}
+@media (max-width: 360px) {
+  .phone button {
+    font-size: 12px;
+  }
+  .phone svg {
+    display: none;
+  }
+}
+.nav button {
+  padding-inline: 10px;
+  font-size: 13.5px;
+  min-height: 34px;
+  height: auto;
+  color: var(--ink);
+}
+.nav button:hover,
+.nav button[aria-current='page'] {
+  background: var(--active);
+  color: var(--ink);
+}
+.nav button.more {
+  position: absolute;
+  z-index: 5;
+  bottom: 12px;
+  inset-inline-end: 38px;
+  padding: 7px;
+  min-height: 34px;
+}
+.phone {
+  background: var(--rail);
+  border-color: var(--line);
+  padding: 2px 6px max(3px, env(safe-area-inset-bottom));
+}
+.phone button,
+.phone button:hover {
+  background: transparent;
+  color: var(--sub);
+  font-size: 14px;
+  min-height: 46px;
+  gap: 7px;
+}
+.phone button[aria-current='page'] {
+  color: var(--accent);
+  background: transparent;
+}
+.phone button > span:first-child,
+.nav button > span:first-child {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+.nav strong,
+.phone strong {
+  color: var(--accent);
+  background: var(--tint);
+}
+@media (max-width: 360px) {
+  .phone button {
+    font-size: 12px;
+    gap: 3px;
+  }
+}

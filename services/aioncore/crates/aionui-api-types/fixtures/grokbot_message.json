@@ -1,0 +1,31 @@
+{
+  "seq": 42,
+  "kind": "assistant_message",
+  "role": "agent",
+  "text": "Here is the report you asked for.",
+  "atMs": 1767225600123,
+  "streaming": true,
+  "id": "entry-abc123",
+  "requestId": "req-789",
+  "replyTo": "entry-prev001",
+  "replyQuote": "the quarterly numbers",
+  "reactions": [
+    {
+      "emoji": "👍",
+      "count": 2,
+      "mine": true,
+      "reactorIds": ["me", "bot-7"]
+    }
+  ],
+  "attachments": [
+    {
+      "index": 3,
+      "name": "report.pdf",
+      "sizeBytes": 20480,
+      "kind": "pdf",
+      "downloadable": true
+    }
+  ],
+  "canReply": true,
+  "canReact": true
+}

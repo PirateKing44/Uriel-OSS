@@ -1,0 +1,66 @@
+{
+  "title": "Grok Bots",
+  "tabs": {
+    "projects": "Projekte",
+    "bots": "Grok Bots"
+  },
+  "loading": "Grok Bot wird gelesen…",
+  "error": "Grok Bot konnte nicht gelesen werden.",
+  "empty": "Noch keine Bots. Erstelle einen, um zu starten.",
+  "selectBot": "Wähle einen Bot, um seinen Thread zu lesen.",
+  "truncated": "Frühere Nachrichten wurden von Grok Bot gekürzt.",
+  "openInGrokBot": "In Grok Bot öffnen",
+  "openInGrokBotHint": "Das echte Grok-Bot-Fenster für diesen Bot anzeigen.",
+  "newBot": {
+    "title": "Neuer Bot",
+    "nameLabel": "Bot-Name",
+    "placeholder": "Benenne deinen Bot",
+    "create": "Erstellen",
+    "cancel": "Abbrechen",
+    "sectionLabel": "Abschnitt (optional)"
+  },
+  "composer": {
+    "placeholder": "Nachricht an diesen Bot…",
+    "send": "Senden",
+    "blocked": "Öffne Grok Bot, um Nachrichten zu senden",
+    "landed": "Gesendet — Grok Bot hat es aufgenommen.",
+    "unconfirmed": "Gesendet, aber Grok Bot hat es noch nicht angezeigt."
+  },
+  "provenance": {
+    "from": "von Grok Bot",
+    "fromWithTime": "{{time}} · von Grok Bot"
+  },
+  "blocked": {
+    "notCommandable": "Grok Bot läuft nicht mit aktivierter Steuerung."
+  },
+  "remedy": {
+    "enableControl": "Steuerung aktivieren",
+    "openApp": "Grok Bot öffnen"
+  },
+  "message": {
+    "react": "Reagieren",
+    "reactWith": "Mit {{emoji}} reagieren",
+    "moreReactions": "Weitere Reaktionen",
+    "reply": "Antworten",
+    "more": "Mehr",
+    "copy": "Kopieren",
+    "copyRequestId": "Anfrage-ID kopieren",
+    "download": "Herunterladen",
+    "downloadNamed": "{{name}} herunterladen",
+    "downloadInApp": "{{name}}: in Grok Bot herunterladen",
+    "copied": "Kopiert",
+    "copyFailed": "Kopieren fehlgeschlagen",
+    "you": "Du",
+    "teammate": "Teammitglied",
+    "reactedBy": "{{who}} hat mit {{emoji}} reagiert",
+    "removeReaction": "Deine {{emoji}}-Reaktion entfernen",
+    "reactFailed": "Grok Bot hat die Reaktion nicht übernommen.",
+    "reactUnconfirmed": "Reaktion gesendet, aber Grok Bot zeigt sie noch nicht an.",
+    "notReachable": "Grok Bot hat diese Nachricht in seinem Fenster nicht gefunden.",
+    "blocked": "Öffne Grok Bot mit aktivierter Steuerung, um zu reagieren, zu antworten oder herunterzuladen",
+    "replyingTo": "Antwort an {{name}}",
+    "cancelReply": "Antwort abbrechen",
+    "replyQuoted": "Mit Zitat gesendet: Grok Bot konnte die Nachricht zum Antworten nicht erreichen.",
+    "earlierMessage": "Eine frühere Nachricht"
+  }
+}

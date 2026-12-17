@@ -1,0 +1,234 @@
+{
+  "title": "Hermes",
+  "tabs": {
+    "hermes": "Hermes",
+    "mark": {
+      "waiting": "有 Hermes 会话需要你",
+      "done": "有 Hermes 任务已完成"
+    }
+  },
+  "loading": "Loading Hermes…",
+  "error": "Could not reach Hermes.",
+  "retry": "Retry",
+  "emptyAgents": "No Hermes agents found on this host.",
+  "selectAgent": "Pick an agent to see its threads.",
+  "selectThread": "Pick a thread, or start a new one.",
+  "back": "Agents",
+  "notInstalled": {
+    "title": "Hermes is not installed on this host",
+    "description": "Uriel could not find a Hermes home on the machine it runs on. Install Hermes Agent there to see its agents and threads here."
+  },
+  "readOnlyNote": "Hermes is read-only on this host. You can read threads, but not send, start or answer.",
+  "agent": {
+    "start": "Start",
+    "starting": "Starting…",
+    "startConfirm": "Start the Hermes gateway for {{name}}?",
+    "startConfirmOk": "Start",
+    "startFailed": "Could not start {{name}}.",
+    "updating": "Hermes is updating",
+    "codeSkew": "Restart recommended",
+    "codeSkewHint": "The running gateway is older than the installed Hermes code.",
+    "state": {
+      "online": "Online",
+      "starting": "Starting",
+      "offline": "Not running",
+      "warning": "Needs attention"
+    },
+    "switch": "切换智能体",
+    "activity": {
+      "working": "有会话正在运行",
+      "waiting": "有会话需要你批准或回答",
+      "done": "有任务已完成",
+      "other": {
+        "working": "另一个智能体正在工作",
+        "waiting": "另一个智能体需要你",
+        "done": "另一个智能体完成了任务"
+      }
+    }
+  },
+  "threads": {
+    "new": "New thread",
+    "newFailed": "Could not create a thread.",
+    "search": "Search threads",
+    "empty": "No threads yet.",
+    "noResults": "No threads match your search.",
+    "loadMore": "Load more",
+    "untitled": "Untitled thread",
+    "running": "Running",
+    "messages": "{{count}} messages",
+    "creating": "正在创建…",
+    "groups": {
+      "pinned": "已置顶",
+      "today": "今天",
+      "yesterday": "昨天",
+      "previous7": "过去 7 天",
+      "previous30": "过去 30 天",
+      "older": "更早"
+    },
+    "status": {
+      "waiting": "等待你批准或回答",
+      "waitingShort": "等待中",
+      "completed": "已完成，尚未查看"
+    }
+  },
+  "source": {
+    "telegram": "Telegram",
+    "cron": "Cron",
+    "gui": "Uriel",
+    "cli": "CLI",
+    "other": "Other"
+  },
+  "thread": {
+    "rename": "Rename",
+    "renamePlaceholder": "Thread title",
+    "renameFailed": "Could not rename the thread.",
+    "archive": "Archive",
+    "archiveConfirm": "Archive this thread?",
+    "archiveFailed": "Could not archive the thread.",
+    "continueTelegram": "Continue in Telegram",
+    "continueBusy": "Wait for the current turn to finish before handing off.",
+    "handoffRunning": "Handing off to Telegram…",
+    "handoffCompleted": "Now continuing in Telegram — a new topic was opened with the full context; this thread stays live here too.",
+    "handoffCompletedIn": "Now continuing in Telegram ({{name}}) — a new topic was opened with the full context; this thread stays live here too.",
+    "handoffFailed": "Handoff failed: {{error}}",
+    "handoffTimedOut": "The handoff is taking very long. Check Telegram; this thread stays live here.",
+    "telegramNote": "Shared with Telegram — replies here also appear in the Telegram chat.",
+    "loadOlder": "Load earlier messages",
+    "loadingOlder": "Loading…",
+    "empty": "No messages yet.",
+    "handoffStill": "Still transferring to Telegram…",
+    "more": "更多",
+    "renameHint": "点击重命名",
+    "readOnlyBadge": "只读",
+    "heroTitle": "有什么可以帮你？",
+    "heroSubtitle": "Hermes · {{name}}",
+    "scrollToBottom": "滚动到底部",
+    "handoffChip": {
+      "running": "正在转交…",
+      "completed": "已在 Telegram",
+      "failed": "转交失败",
+      "slow": "转交较慢"
+    }
+  },
+  "transcript": {
+    "thinking": "Thinking",
+    "tool": {
+      "running": "Running",
+      "done": "Done",
+      "seconds": "{{seconds}}s",
+      "result": "Result",
+      "diff": "Changes",
+      "used": "已使用 {{name}}",
+      "usedCount": "已使用 {{count}} 个工具",
+      "runningName": "正在运行 {{name}}",
+      "call": "调用",
+      "summary": "摘要"
+    },
+    "compaction": "Earlier context was compacted",
+    "thought": "已思考",
+    "thoughtFor": "已思考 {{seconds}} 秒",
+    "turn": {
+      "completed": "已完成",
+      "completedIn": "已完成，用时 {{duration}}",
+      "working": "处理中",
+      "workingFor": "处理中，用时 {{duration}} ···",
+      "noReply": "未发送回复"
+    },
+    "notice": {
+      "delegation": "后台智能体已完成",
+      "delegationOne": "后台智能体已完成",
+      "delegationMany": "{{count}} 个后台智能体已完成",
+      "process": "后台进程已结束",
+      "schedule": "定时任务",
+      "notification": "来自 Hermes 的通知",
+      "modelSwitch": "模型已切换",
+      "autoContinue": "已恢复中断的回合",
+      "personalitySwitch": "人格已切换",
+      "explanation": "这条通知触发了本轮回复。",
+      "scheduleExplanation": "此定时任务启动了本次运行。"
+    }
+  },
+  "composer": {
+    "placeholder": "Message this agent… (type / for commands)",
+    "send": "Send",
+    "stop": "Stop",
+    "readOnly": "Read-only: sending is disabled on this host.",
+    "commandHint": "Commands",
+    "attach": "添加图片和文件",
+    "placeholderNamed": "给 {{name}} 发消息"
+  },
+  "prompt": {
+    "approvalTitle": "Approval needed",
+    "allowOnce": "Allow once",
+    "allowSession": "Allow this session",
+    "deny": "Deny",
+    "clarifyTitle": "Hermes has a question",
+    "clarifyPlaceholder": "Your answer",
+    "clarifySubmit": "Answer",
+    "clarifySkip": "Skip",
+    "clarifyCancel": "Cancel"
+  },
+  "errors": {
+    "generic": "Something went wrong.",
+    "HERMES_GATEWAY_UNAVAILABLE": "This agent's Hermes gateway is not reachable. Start it from the agent list, or try again shortly.",
+    "HERMES_RATE_LIMITED": "Hermes is rate limiting requests. Wait a moment and try again.",
+    "HERMES_READ_ONLY": "Hermes is read-only on this host.",
+    "HERMES_DISABLED": "Hermes is turned off on this host."
+  },
+  "dismiss": "关闭",
+  "media": {
+    "download": "下载",
+    "open": "打开",
+    "openNamed": "打开 {{name}}",
+    "downloadNamed": "下载 {{name}}",
+    "unavailable": "无法在此打开该文件。",
+    "loadFailed": "加载失败，点击重试。",
+    "kind": {
+      "image": "图片",
+      "video": "视频",
+      "audio": "音频",
+      "pdf": "PDF",
+      "file": "文件"
+    },
+    "counter": "{{current}} / {{total}}"
+  },
+  "attachments": {
+    "unnamed": "文件",
+    "tooMany": "每条消息最多 {{max}} 个文件。",
+    "imageTooLarge": "图片最大 20 MB。",
+    "fileTooLarge": "文件最大 100 MB。",
+    "uploading": "正在上传 {{percent}}%",
+    "removeNamed": "移除 {{name}}",
+    "dropTitle": "拖放文件以附加",
+    "dropDisabled": "此主机已关闭发送文件",
+    "dropLimits": "图片最大 20 MB，其他文件最大 100 MB，每条消息 10 个"
+  },
+  "mobile": {
+    "menu": "打开菜单",
+    "agents": "智能体",
+    "updating": "正在更新",
+    "photos": "照片",
+    "camera": "相机",
+    "files": "文件"
+  },
+  "message": {
+    "react": "回应",
+    "reply": "回复",
+    "more": "更多",
+    "moreReactions": "更多表情",
+    "you": "你",
+    "yourself": "你自己",
+    "agent": "Hermes",
+    "removeReaction": "移除你的 {{emoji}} 回应",
+    "reactedBy": "{{who}} 的 {{emoji}}",
+    "downloadNamed": "下载 {{name}}",
+    "downloadMarkdown": "下载为 Markdown",
+    "replyingTo": "回复 {{name}}",
+    "cancelReply": "取消回复"
+  },
+  "overview": {
+    "profiles": "配置文件",
+    "threads": "会话",
+    "scheduled": "定时任务"
+  }
+}

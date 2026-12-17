@@ -1,0 +1,234 @@
+{
+  "title": "Hermes",
+  "tabs": {
+    "hermes": "Hermes",
+    "mark": {
+      "waiting": "有 Hermes 對話需要你",
+      "done": "有 Hermes 工作已完成"
+    }
+  },
+  "loading": "Loading Hermes…",
+  "error": "Could not reach Hermes.",
+  "retry": "Retry",
+  "emptyAgents": "No Hermes agents found on this host.",
+  "selectAgent": "Pick an agent to see its threads.",
+  "selectThread": "Pick a thread, or start a new one.",
+  "back": "Agents",
+  "notInstalled": {
+    "title": "Hermes is not installed on this host",
+    "description": "Uriel could not find a Hermes home on the machine it runs on. Install Hermes Agent there to see its agents and threads here."
+  },
+  "readOnlyNote": "Hermes is read-only on this host. You can read threads, but not send, start or answer.",
+  "agent": {
+    "start": "Start",
+    "starting": "Starting…",
+    "startConfirm": "Start the Hermes gateway for {{name}}?",
+    "startConfirmOk": "Start",
+    "startFailed": "Could not start {{name}}.",
+    "updating": "Hermes is updating",
+    "codeSkew": "Restart recommended",
+    "codeSkewHint": "The running gateway is older than the installed Hermes code.",
+    "state": {
+      "online": "Online",
+      "starting": "Starting",
+      "offline": "Not running",
+      "warning": "Needs attention"
+    },
+    "switch": "切換智慧體",
+    "activity": {
+      "working": "有對話正在執行",
+      "waiting": "有對話需要你核准或回答",
+      "done": "有工作已完成",
+      "other": {
+        "working": "另一個代理正在工作",
+        "waiting": "另一個代理需要你",
+        "done": "另一個代理完成了工作"
+      }
+    }
+  },
+  "threads": {
+    "new": "New thread",
+    "newFailed": "Could not create a thread.",
+    "search": "Search threads",
+    "empty": "No threads yet.",
+    "noResults": "No threads match your search.",
+    "loadMore": "Load more",
+    "untitled": "Untitled thread",
+    "running": "Running",
+    "messages": "{{count}} messages",
+    "creating": "正在建立…",
+    "groups": {
+      "pinned": "已釘選",
+      "today": "今天",
+      "yesterday": "昨天",
+      "previous7": "過去 7 天",
+      "previous30": "過去 30 天",
+      "older": "更早"
+    },
+    "status": {
+      "waiting": "等待你核准或回答",
+      "waitingShort": "等待中",
+      "completed": "已完成，尚未查看"
+    }
+  },
+  "source": {
+    "telegram": "Telegram",
+    "cron": "Cron",
+    "gui": "Uriel",
+    "cli": "CLI",
+    "other": "Other"
+  },
+  "thread": {
+    "rename": "Rename",
+    "renamePlaceholder": "Thread title",
+    "renameFailed": "Could not rename the thread.",
+    "archive": "Archive",
+    "archiveConfirm": "Archive this thread?",
+    "archiveFailed": "Could not archive the thread.",
+    "continueTelegram": "Continue in Telegram",
+    "continueBusy": "Wait for the current turn to finish before handing off.",
+    "handoffRunning": "Handing off to Telegram…",
+    "handoffCompleted": "Now continuing in Telegram — a new topic was opened with the full context; this thread stays live here too.",
+    "handoffCompletedIn": "Now continuing in Telegram ({{name}}) — a new topic was opened with the full context; this thread stays live here too.",
+    "handoffFailed": "Handoff failed: {{error}}",
+    "handoffTimedOut": "The handoff is taking very long. Check Telegram; this thread stays live here.",
+    "telegramNote": "Shared with Telegram — replies here also appear in the Telegram chat.",
+    "loadOlder": "Load earlier messages",
+    "loadingOlder": "Loading…",
+    "empty": "No messages yet.",
+    "handoffStill": "Still transferring to Telegram…",
+    "more": "更多",
+    "renameHint": "點擊重新命名",
+    "readOnlyBadge": "唯讀",
+    "heroTitle": "有什麼可以幫你？",
+    "heroSubtitle": "Hermes · {{name}}",
+    "scrollToBottom": "捲動到底部",
+    "handoffChip": {
+      "running": "正在轉交…",
+      "completed": "已在 Telegram",
+      "failed": "轉交失敗",
+      "slow": "轉交較慢"
+    }
+  },
+  "transcript": {
+    "thinking": "Thinking",
+    "tool": {
+      "running": "Running",
+      "done": "Done",
+      "seconds": "{{seconds}}s",
+      "result": "Result",
+      "diff": "Changes",
+      "used": "已使用 {{name}}",
+      "usedCount": "已使用 {{count}} 個工具",
+      "runningName": "正在執行 {{name}}",
+      "call": "呼叫",
+      "summary": "摘要"
+    },
+    "compaction": "Earlier context was compacted",
+    "thought": "已思考",
+    "thoughtFor": "已思考 {{seconds}} 秒",
+    "turn": {
+      "completed": "已完成",
+      "completedIn": "已完成，用時 {{duration}}",
+      "working": "處理中",
+      "workingFor": "處理中，用時 {{duration}} ···",
+      "noReply": "未傳送回覆"
+    },
+    "notice": {
+      "delegation": "背景智慧體已完成",
+      "delegationOne": "背景智慧體已完成",
+      "delegationMany": "{{count}} 個背景智慧體已完成",
+      "process": "背景程序已結束",
+      "schedule": "排程任務",
+      "notification": "來自 Hermes 的通知",
+      "modelSwitch": "模型已切換",
+      "autoContinue": "已恢復中斷的回合",
+      "personalitySwitch": "人格已切換",
+      "explanation": "這則通知觸發了本輪回覆。",
+      "scheduleExplanation": "此排程任務啟動了本次執行。"
+    }
+  },
+  "composer": {
+    "placeholder": "Message this agent… (type / for commands)",
+    "send": "Send",
+    "stop": "Stop",
+    "readOnly": "Read-only: sending is disabled on this host.",
+    "commandHint": "Commands",
+    "attach": "新增圖片和檔案",
+    "placeholderNamed": "傳訊息給 {{name}}"
+  },
+  "prompt": {
+    "approvalTitle": "Approval needed",
+    "allowOnce": "Allow once",
+    "allowSession": "Allow this session",
+    "deny": "Deny",
+    "clarifyTitle": "Hermes has a question",
+    "clarifyPlaceholder": "Your answer",
+    "clarifySubmit": "Answer",
+    "clarifySkip": "Skip",
+    "clarifyCancel": "Cancel"
+  },
+  "errors": {
+    "generic": "Something went wrong.",
+    "HERMES_GATEWAY_UNAVAILABLE": "This agent's Hermes gateway is not reachable. Start it from the agent list, or try again shortly.",
+    "HERMES_RATE_LIMITED": "Hermes is rate limiting requests. Wait a moment and try again.",
+    "HERMES_READ_ONLY": "Hermes is read-only on this host.",
+    "HERMES_DISABLED": "Hermes is turned off on this host."
+  },
+  "dismiss": "關閉",
+  "media": {
+    "download": "下載",
+    "open": "開啟",
+    "openNamed": "開啟 {{name}}",
+    "downloadNamed": "下載 {{name}}",
+    "unavailable": "無法在此開啟該檔案。",
+    "loadFailed": "載入失敗，點擊重試。",
+    "kind": {
+      "image": "圖片",
+      "video": "影片",
+      "audio": "音訊",
+      "pdf": "PDF",
+      "file": "檔案"
+    },
+    "counter": "{{current}} / {{total}}"
+  },
+  "attachments": {
+    "unnamed": "檔案",
+    "tooMany": "每則訊息最多 {{max}} 個檔案。",
+    "imageTooLarge": "圖片最大 20 MB。",
+    "fileTooLarge": "檔案最大 100 MB。",
+    "uploading": "正在上傳 {{percent}}%",
+    "removeNamed": "移除 {{name}}",
+    "dropTitle": "拖放檔案以附加",
+    "dropDisabled": "此主機已關閉傳送檔案",
+    "dropLimits": "圖片最大 20 MB，其他檔案最大 100 MB，每則訊息 10 個"
+  },
+  "mobile": {
+    "menu": "開啟選單",
+    "agents": "智慧體",
+    "updating": "正在更新",
+    "photos": "照片",
+    "camera": "相機",
+    "files": "檔案"
+  },
+  "message": {
+    "react": "回應",
+    "reply": "回覆",
+    "more": "更多",
+    "moreReactions": "更多表情",
+    "you": "你",
+    "yourself": "你自己",
+    "agent": "Hermes",
+    "removeReaction": "移除你的 {{emoji}} 回應",
+    "reactedBy": "{{who}} 的 {{emoji}}",
+    "downloadNamed": "下載 {{name}}",
+    "downloadMarkdown": "下載為 Markdown",
+    "replyingTo": "回覆 {{name}}",
+    "cancelReply": "取消回覆"
+  },
+  "overview": {
+    "profiles": "設定檔",
+    "threads": "對話",
+    "scheduled": "排程工作"
+  }
+}

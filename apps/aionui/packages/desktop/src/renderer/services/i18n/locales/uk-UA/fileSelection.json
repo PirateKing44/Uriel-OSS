@@ -1,0 +1,37 @@
+{
+  "selectFile": "Вибрати файл",
+  "selectDirectory": "Вибрати директорію",
+  "pleaseSelectFile": "Будь ласка, виберіть файл",
+  "pleaseSelectDirectory": "Будь ласка, виберіть директорію",
+  "webFsPicker": {
+    "loadFailed": "Не вдалося відкрити цей каталог",
+    "titleDirectory": "Виберіть папку на сервері",
+    "titleFile": "Виберіть файл на сервері",
+    "selectedCount": "Вибрано: {{count}}",
+    "empty": "Тут порожньо",
+    "emptyFolders": "Тут немає папок",
+    "noMatches": "Немає збігів із «{{filter}}»",
+    "goToParent": "На рівень вище",
+    "goHome": "Перейти до домашньої папки",
+    "pathPlaceholder": "Введіть шлях, наприклад ~/Projects/",
+    "pathLabel": "Шлях на сервері",
+    "breadcrumb": "Шлях до папки",
+    "showHidden": "Показувати приховані",
+    "places": "Місця",
+    "recent": "Нещодавні",
+    "listLabel": "Папки",
+    "open": "Відкрити",
+    "openNamed": "Відкрити {{name}}",
+    "openFolder": "Відкрити папку {{name}}",
+    "symlink": "Посилання",
+    "symlinkTooltip": "Символьне посилання",
+    "shortcuts": {
+      "home": "Домашня папка",
+      "desktop": "Робочий стіл",
+      "documents": "Документи",
+      "downloads": "Завантаження",
+      "localProjects": "Локальні проєкти",
+      "projects": "Проєкти"
+    }
+  }
+}

@@ -1,0 +1,244 @@
+/* One message of a Grok Bot thread: bubble, Grok Bot's hover tray beside it, reactions under it. */
+
+.row {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.row[data-side='user'] {
+  justify-content: flex-end;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  max-width: 84%;
+  min-width: 0;
+}
+
+.row[data-side='user'] .stack {
+  align-items: flex-end;
+}
+
+/* Bubble and tray side by side; the tray sits on the outer side, as in Grok Bot. */
+.line {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  min-width: 0;
+}
+
+.row[data-side='user'] .line {
+  flex-direction: row-reverse;
+}
+
+.bubble {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.tray {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 2px;
+  padding-bottom: 2px;
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+
+.row:hover .tray,
+.row:focus-within .tray,
+.row[data-open] .tray {
+  opacity: 1;
+}
+
+@media (hover: none) {
+  .tray {
+    opacity: 1;
+  }
+}
+
+.action:global(.arco-btn) {
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  color: var(--color-text-3);
+}
+
+.action:global(.arco-btn):hover {
+  color: var(--color-text-1);
+}
+
+.menuItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 280px;
+}
+
+.menuItemText {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---- the quote a reply answers, at the top of its bubble ---- */
+
+.quote {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 4px;
+  padding-left: 6px;
+  border-left: 2px solid currentColor;
+  font-size: 12px;
+  line-height: 17px;
+  opacity: 0.75;
+}
+
+.quoteText {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---- files a message carries ---- */
+
+.file {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 180px;
+  margin: 2px 0;
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: color-mix(in srgb, currentColor 10%, transparent);
+  font-size: 12px;
+  line-height: 17px;
+}
+
+.fileName {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.fileSize {
+  flex: none;
+  opacity: 0.7;
+}
+
+/* ---- reactions ---- */
+
+.reactions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.row[data-side='user'] .reactions {
+  justify-content: flex-end;
+}
+
+.reaction,
+.reaction:global(.arco-btn) {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  height: 22px;
+  padding: 0 7px;
+  border: 1px solid var(--color-border-2);
+  border-radius: 11px;
+  background: var(--color-bg-2);
+  color: var(--color-text-2);
+  font-size: 12px;
+  line-height: 1;
+  user-select: none;
+}
+
+.reaction[data-mine] {
+  border-color: rgb(var(--primary-5));
+  background: rgb(var(--primary-1));
+}
+
+.reactionEmoji {
+  font-size: 13px;
+}
+
+.reactionCount {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- picker ---- */
+
+.reactionPopover :global(.arco-popover-content) {
+  padding: 4px;
+}
+
+.reactionPicker {
+  display: flex;
+  gap: 2px;
+}
+
+.reactionPicker[data-expanded] {
+  display: grid;
+  grid-template-columns: repeat(8, 32px);
+}
+
+.reactionCell:global(.arco-btn) {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.reactionCell:global(.arco-btn)[aria-pressed='true'] {
+  background: var(--color-fill-3);
+}
+
+/* ---- the composer's reply bar ---- */
+
+.replyBar {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 8px;
+  padding: 6px 6px 6px 10px;
+  border-left: 2px solid rgb(var(--primary-6));
+  border-radius: 0 6px 6px 0;
+  background: var(--color-fill-2);
+}
+
+.replyIcon {
+  flex: none;
+  padding-top: 2px;
+  color: rgb(var(--primary-6));
+}
+
+.replyBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.replyName {
+  color: rgb(var(--primary-6));
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+}
+
+.replyText {
+  overflow: hidden;
+  color: var(--color-text-2);
+  font-size: 12px;
+  line-height: 18px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

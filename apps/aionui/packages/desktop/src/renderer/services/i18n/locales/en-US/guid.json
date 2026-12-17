@@ -1,0 +1,91 @@
+{
+  "promptExamplesHint": "Try these instructions",
+  "defaultPrompts": {
+    "understand": "Get to know this project and explain in plain words what it does and where to start",
+    "cleanup": "Find duplicate and useless files in this folder and list them for my confirmation",
+    "create": "Build me a beautiful personal homepage and open it for me when it's done"
+  },
+  "selectAssistantHint": "Select an assistant to start a task",
+  "workspace": {
+    "workInProject": "Work in a project",
+    "optional": "Optional",
+    "clearWorkspace": "Clear",
+    "specifyWorkspace": "Select project folder",
+    "searchPlaceholder": "Search projects…",
+    "noProject": "No Project"
+  },
+  "worktreeRepository": {
+    "title": "Create a Git repository?",
+    "content": "“{{folder}}” is not a Git repository. Worktrees need one so this chat can work on its own branch. Uriel can set one up here and save the folder’s current files as the first commit.",
+    "create": "Create repository",
+    "continueShared": "Continue without worktree",
+    "failed": "Could not create a Git repository: {{reason}}"
+  },
+  "onboarding": {
+    "title": "Set up Uriel",
+    "skip": "Skip setup",
+    "continue": "Continue",
+    "back": "Back",
+    "finishFailed": "Could not finish setup. Try again.",
+    "steps": {
+      "agents": "Connect your agents",
+      "skills": "Import your skills",
+      "projects": "Import your projects"
+    },
+    "agents": {
+      "title": "Connect your agents",
+      "description": "Uriel runs Claude Code and Codex on this host. Get at least one ready to start coding. You can add more later.",
+      "claude": "Claude Code",
+      "codex": "Codex",
+      "state": {
+        "checking": "Checking",
+        "install": "Not installed",
+        "signIn": "Sign-in needed",
+        "ready": "Ready",
+        "attention": "Needs attention"
+      },
+      "hint": {
+        "checking": "Checking this agent on the host…",
+        "install": "Install it on the host, then check again.",
+        "signIn": "It is installed but not signed in. Sign in on the host, then check again.",
+        "ready": "Ready to code.",
+        "attention": "The host could not start this agent. Open its settings to see what went wrong."
+      },
+      "runOnHost": "Run this in a terminal on the computer running Uriel:",
+      "recheck": "I've done this, check again",
+      "openSettings": "Open agent settings",
+      "noCredentials": "Uriel never asks for your passwords or API keys. You sign in through the agent's own login on the host."
+    },
+    "projects": {
+      "title": "Import your projects",
+      "description": "Folders you worked in with Claude Code or Codex on this host, grouped by repository. Git repositories with at least 3 sessions in the last 30 days are already selected.",
+      "scanning": "Looking for recent projects…",
+      "scanFailed": "Could not read session history on the host.",
+      "retry": "Try again",
+      "empty": "No recent Claude Code or Codex projects were found on this host.",
+      "selectedCount": "{{selected}} of {{total}} selected",
+      "selectAll": "Select all",
+      "selectNone": "Select none",
+      "sessions": "Sessions: {{n}}",
+      "truncated": "Only the most recent sessions were scanned, so some older folders may be missing.",
+      "import": "Import selected ({{n}})",
+      "finishWithoutImport": "Finish without importing",
+      "otherFolders": "Other folders",
+      "folderCount": "Folders: {{n}}",
+      "historyNote": "Recent chats from the selected projects are imported too, so you can continue them here.",
+      "historyFailed": "Projects were added, but some chats could not be imported."
+    },
+    "skills": {
+      "title": "Import your skills",
+      "description": "Skills you already use in Claude, Codex, Hermes and the shared agents folder. Importing links them into Uriel, so edits in the original tool show up here, and every chat can use them whatever the model. Hermes skills may need Hermes tools.",
+      "skip": "Skip",
+      "import": "Import ({{n}})"
+    }
+  },
+  "noProjects": {
+    "title": "What should we work on?",
+    "description": "Add a project, or start without one.",
+    "addProject": "Add project",
+    "startWithoutProject": "Start without a project"
+  }
+}

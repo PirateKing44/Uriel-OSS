@@ -1,0 +1,37 @@
+{
+  "selectFile": "파일 선택",
+  "selectDirectory": "디렉토리 선택",
+  "pleaseSelectFile": "파일을 선택하세요",
+  "pleaseSelectDirectory": "디렉토리를 선택하세요",
+  "webFsPicker": {
+    "loadFailed": "이 디렉터리를 열 수 없습니다",
+    "titleDirectory": "서버의 폴더 선택",
+    "titleFile": "서버의 파일 선택",
+    "selectedCount": "{{count}}개 선택됨",
+    "empty": "비어 있습니다",
+    "emptyFolders": "폴더가 없습니다",
+    "noMatches": "\"{{filter}}\"와(과) 일치하는 항목이 없습니다",
+    "goToParent": "상위 폴더로",
+    "goHome": "홈 폴더로 이동",
+    "pathPlaceholder": "경로 입력 (예: ~/Projects/)",
+    "pathLabel": "서버의 경로",
+    "breadcrumb": "폴더 경로",
+    "showHidden": "숨김 항목 표시",
+    "places": "위치",
+    "recent": "최근 항목",
+    "listLabel": "폴더",
+    "open": "열기",
+    "openNamed": "{{name}} 열기",
+    "openFolder": "{{name}} 폴더 열기",
+    "symlink": "링크",
+    "symlinkTooltip": "심볼릭 링크",
+    "shortcuts": {
+      "home": "홈",
+      "desktop": "데스크탑",
+      "documents": "문서",
+      "downloads": "다운로드",
+      "localProjects": "로컬 프로젝트",
+      "projects": "프로젝트"
+    }
+  }
+}

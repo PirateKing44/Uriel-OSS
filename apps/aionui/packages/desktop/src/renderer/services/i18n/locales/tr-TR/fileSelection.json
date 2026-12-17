@@ -1,0 +1,37 @@
+{
+  "selectFile": "Dosya Seç",
+  "selectDirectory": "Klasör Seç",
+  "pleaseSelectFile": "Lütfen bir dosya seçin",
+  "pleaseSelectDirectory": "Lütfen bir klasör seçin",
+  "webFsPicker": {
+    "loadFailed": "Bu dizin açılamıyor",
+    "titleDirectory": "Sunucuda bir klasör seçin",
+    "titleFile": "Sunucuda bir dosya seçin",
+    "selectedCount": "{{count}} seçildi",
+    "empty": "Burada bir şey yok",
+    "emptyFolders": "Burada klasör yok",
+    "noMatches": "\"{{filter}}\" ile eşleşen öğe yok",
+    "goToParent": "Üst klasöre git",
+    "goHome": "Ana klasöre git",
+    "pathPlaceholder": "Bir yol yazın, ör. ~/Projects/",
+    "pathLabel": "Sunucudaki yol",
+    "breadcrumb": "Klasör yolu",
+    "showHidden": "Gizlileri göster",
+    "places": "Konumlar",
+    "recent": "Son kullanılanlar",
+    "listLabel": "Klasörler",
+    "open": "Aç",
+    "openNamed": "{{name}} klasörünü aç",
+    "openFolder": "{{name}} klasörünü aç",
+    "symlink": "Bağlantı",
+    "symlinkTooltip": "Sembolik bağlantı",
+    "shortcuts": {
+      "home": "Ana klasör",
+      "desktop": "Masaüstü",
+      "documents": "Belgeler",
+      "downloads": "İndirilenler",
+      "localProjects": "Yerel Projeler",
+      "projects": "Projeler"
+    }
+  }
+}

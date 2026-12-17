@@ -1,0 +1,66 @@
+{
+  "title": "Grok Bots",
+  "tabs": {
+    "projects": "Proyectos",
+    "bots": "Grok Bots"
+  },
+  "loading": "Leyendo Grok Bot…",
+  "error": "No se pudo leer Grok Bot.",
+  "empty": "Aún no hay bots. Crea uno para empezar.",
+  "selectBot": "Elige un bot para leer su hilo.",
+  "truncated": "Los mensajes anteriores fueron recortados por Grok Bot.",
+  "openInGrokBot": "Abrir en Grok Bot",
+  "openInGrokBotHint": "Traer la ventana real de Grok Bot para este bot.",
+  "newBot": {
+    "title": "Nuevo bot",
+    "nameLabel": "Nombre del bot",
+    "placeholder": "Pon un nombre a tu bot",
+    "create": "Crear",
+    "cancel": "Cancelar",
+    "sectionLabel": "Sección (opcional)"
+  },
+  "composer": {
+    "placeholder": "Mensaje para este bot…",
+    "send": "Enviar",
+    "blocked": "Abre Grok Bot para enviar mensajes",
+    "landed": "Enviado — Grok Bot lo recibió.",
+    "unconfirmed": "Enviado, pero Grok Bot aún no lo ha mostrado."
+  },
+  "provenance": {
+    "from": "de Grok Bot",
+    "fromWithTime": "{{time}} · de Grok Bot"
+  },
+  "blocked": {
+    "notCommandable": "Grok Bot no está en ejecución con el control activado."
+  },
+  "remedy": {
+    "enableControl": "Activar control",
+    "openApp": "Abrir Grok Bot"
+  },
+  "message": {
+    "react": "Reaccionar",
+    "reactWith": "Reaccionar con {{emoji}}",
+    "moreReactions": "Más reacciones",
+    "reply": "Responder",
+    "more": "Más",
+    "copy": "Copiar",
+    "copyRequestId": "Copiar ID de solicitud",
+    "download": "Descargar",
+    "downloadNamed": "Descargar {{name}}",
+    "downloadInApp": "{{name}}: descárgalo en Grok Bot",
+    "copied": "Copiado",
+    "copyFailed": "No se pudo copiar",
+    "you": "Tú",
+    "teammate": "Compañero de equipo",
+    "reactedBy": "{{who}} reaccionó con {{emoji}}",
+    "removeReaction": "Quitar tu {{emoji}}",
+    "reactFailed": "Grok Bot no aceptó la reacción.",
+    "reactUnconfirmed": "Reacción enviada, pero Grok Bot aún no la muestra.",
+    "notReachable": "Grok Bot no encontró ese mensaje en su ventana.",
+    "blocked": "Abre Grok Bot con el control activado para reaccionar, responder o descargar",
+    "replyingTo": "Respondiendo a {{name}}",
+    "cancelReply": "Cancelar respuesta",
+    "replyQuoted": "Enviado con cita: Grok Bot no pudo llegar al mensaje para responderlo.",
+    "earlierMessage": "Un mensaje anterior"
+  }
+}

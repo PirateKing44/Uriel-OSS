@@ -1,0 +1,163 @@
+.page {
+  background: var(--paper);
+  color: var(--ink);
+  container-type: inline-size;
+}
+.inner {
+  box-sizing: border-box;
+  width: min(100%, 960px);
+  margin: auto;
+  padding: 22px clamp(22px, 4cqi, 48px) 48px;
+}
+.heading,
+.agentMeta,
+.sectionHeader,
+.status,
+.profiles,
+.profile,
+.thread,
+.agentMeta button,
+.create {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.heading,
+.agentMeta,
+.sectionHeader {
+  justify-content: space-between;
+}
+.title {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 680;
+  letter-spacing: -0.035em;
+}
+.status {
+  color: var(--sub);
+  font-size: 13px;
+  font-weight: 600;
+  gap: 5px;
+}
+.status[data-online='true'] {
+  color: var(--ok);
+}
+.profiles {
+  flex-wrap: wrap;
+  margin: 20px 0;
+  gap: 9px;
+}
+.profiles .profile {
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  font-size: 14px;
+  font-weight: 590;
+  min-height: 44px;
+  padding: 0 14px;
+  gap: 7px;
+}
+.profiles .profile[aria-pressed='true'] {
+  color: var(--accent);
+  background: var(--tint);
+  border-color: transparent;
+}
+.agentMeta button {
+  color: var(--sub);
+  font-weight: 560;
+  gap: 6px;
+}
+.agentText {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.agentName {
+  font-size: 15px;
+  font-weight: 610;
+}
+.agentSub,
+.threadSub,
+.threadTitle small,
+.empty {
+  font-size: 13px;
+  color: var(--sub);
+  font-weight: 490;
+}
+.section {
+  margin-top: 28px;
+}
+.sectionHeader {
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+.sectionHeader .create {
+  background: var(--ink);
+  color: var(--paper);
+  height: 40px;
+  border: 0;
+  border-radius: 10px;
+  gap: 7px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.section .thread {
+  width: 100%;
+  height: auto;
+  min-height: 64px;
+  padding: 11px 6px;
+  border: 0;
+  border-radius: 0;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  color: var(--sub);
+  text-align: start;
+}
+.section .thread:hover {
+  background: var(--hover);
+}
+.threadTitle {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 15px;
+  color: var(--ink);
+  font-weight: 610;
+}
+.threadTitle small {
+  display: block;
+  margin-top: 4px;
+  text-transform: capitalize;
+}
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--wait-dot);
+}
+.empty {
+  padding: 16px 0;
+}
+@container (max-width:640px) {
+  .inner {
+    padding: 16px 16px 48px;
+  }
+  .title {
+    font-size: 22px;
+  }
+  .profiles {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+  .profiles .profile {
+    padding-inline: 10px;
+  }
+  .section {
+    margin-top: 22px;
+  }
+}

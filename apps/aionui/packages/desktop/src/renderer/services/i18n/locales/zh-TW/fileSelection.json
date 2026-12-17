@@ -1,0 +1,37 @@
+{
+  "selectFile": "選擇檔案",
+  "selectDirectory": "選擇目錄",
+  "pleaseSelectFile": "請選擇一個檔案",
+  "pleaseSelectDirectory": "請選擇一個目錄",
+  "webFsPicker": {
+    "loadFailed": "無法打開該目錄",
+    "titleDirectory": "選擇伺服器上的資料夾",
+    "titleFile": "選擇伺服器上的檔案",
+    "selectedCount": "已選擇 {{count}} 項",
+    "empty": "這裡空空如也",
+    "emptyFolders": "這裡沒有資料夾",
+    "noMatches": "沒有與「{{filter}}」相符的項目",
+    "goToParent": "上一層",
+    "goHome": "前往主資料夾",
+    "pathPlaceholder": "輸入路徑，例如 ~/Projects/",
+    "pathLabel": "伺服器上的路徑",
+    "breadcrumb": "資料夾路徑",
+    "showHidden": "顯示隱藏項目",
+    "places": "位置",
+    "recent": "最近使用",
+    "listLabel": "資料夾",
+    "open": "開啟",
+    "openNamed": "開啟 {{name}}",
+    "openFolder": "開啟資料夾 {{name}}",
+    "symlink": "連結",
+    "symlinkTooltip": "符號連結",
+    "shortcuts": {
+      "home": "主資料夾",
+      "desktop": "桌面",
+      "documents": "文件",
+      "downloads": "下載",
+      "localProjects": "本機專案",
+      "projects": "專案"
+    }
+  }
+}

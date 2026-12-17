@@ -1,0 +1,15 @@
+{
+  "storePresent": true,
+  "storeDir": "/Users/me/Library/Application Support/Grok Bot/sand-client-persistence",
+  "accountSlot": "auth0%7Cuser_01",
+  "control": {
+    "appRunning": true,
+    "controllable": false,
+    "controlPort": 9334,
+    "windowPresent": false,
+    "blockedReason": "GROKBOT_NO_WINDOW",
+    "remedy": "open_window"
+  },
+  "checkedAtMs": 1767225600999,
+  "pushEvents": true
+}

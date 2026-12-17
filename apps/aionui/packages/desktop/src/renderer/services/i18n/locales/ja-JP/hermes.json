@@ -1,0 +1,234 @@
+{
+  "title": "Hermes",
+  "tabs": {
+    "hermes": "Hermes",
+    "mark": {
+      "waiting": "対応が必要な Hermes スレッドがあります",
+      "done": "Hermes のジョブが完了しました"
+    }
+  },
+  "loading": "Loading Hermes…",
+  "error": "Could not reach Hermes.",
+  "retry": "Retry",
+  "emptyAgents": "No Hermes agents found on this host.",
+  "selectAgent": "Pick an agent to see its threads.",
+  "selectThread": "Pick a thread, or start a new one.",
+  "back": "Agents",
+  "notInstalled": {
+    "title": "Hermes is not installed on this host",
+    "description": "Uriel could not find a Hermes home on the machine it runs on. Install Hermes Agent there to see its agents and threads here."
+  },
+  "readOnlyNote": "Hermes is read-only on this host. You can read threads, but not send, start or answer.",
+  "agent": {
+    "start": "Start",
+    "starting": "Starting…",
+    "startConfirm": "Start the Hermes gateway for {{name}}?",
+    "startConfirmOk": "Start",
+    "startFailed": "Could not start {{name}}.",
+    "updating": "Hermes is updating",
+    "codeSkew": "Restart recommended",
+    "codeSkewHint": "The running gateway is older than the installed Hermes code.",
+    "state": {
+      "online": "Online",
+      "starting": "Starting",
+      "offline": "Not running",
+      "warning": "Needs attention"
+    },
+    "switch": "エージェントを切り替え",
+    "activity": {
+      "working": "実行中のスレッドがあります",
+      "waiting": "承認または回答が必要なスレッドがあります",
+      "done": "ジョブが完了しました",
+      "other": {
+        "working": "別のエージェントが作業中です",
+        "waiting": "別のエージェントが対応を待っています",
+        "done": "別のエージェントのジョブが完了しました"
+      }
+    }
+  },
+  "threads": {
+    "new": "New thread",
+    "newFailed": "Could not create a thread.",
+    "search": "Search threads",
+    "empty": "No threads yet.",
+    "noResults": "No threads match your search.",
+    "loadMore": "Load more",
+    "untitled": "Untitled thread",
+    "running": "Running",
+    "messages": "{{count}} messages",
+    "creating": "作成中…",
+    "groups": {
+      "pinned": "ピン留め",
+      "today": "今日",
+      "yesterday": "昨日",
+      "previous7": "過去 7 日間",
+      "previous30": "過去 30 日間",
+      "older": "それ以前"
+    },
+    "status": {
+      "waiting": "承認または回答を待っています",
+      "waitingShort": "待機中",
+      "completed": "完了（未確認）"
+    }
+  },
+  "source": {
+    "telegram": "Telegram",
+    "cron": "Cron",
+    "gui": "Uriel",
+    "cli": "CLI",
+    "other": "Other"
+  },
+  "thread": {
+    "rename": "Rename",
+    "renamePlaceholder": "Thread title",
+    "renameFailed": "Could not rename the thread.",
+    "archive": "Archive",
+    "archiveConfirm": "Archive this thread?",
+    "archiveFailed": "Could not archive the thread.",
+    "continueTelegram": "Continue in Telegram",
+    "continueBusy": "Wait for the current turn to finish before handing off.",
+    "handoffRunning": "Handing off to Telegram…",
+    "handoffCompleted": "Now continuing in Telegram — a new topic was opened with the full context; this thread stays live here too.",
+    "handoffCompletedIn": "Now continuing in Telegram ({{name}}) — a new topic was opened with the full context; this thread stays live here too.",
+    "handoffFailed": "Handoff failed: {{error}}",
+    "handoffTimedOut": "The handoff is taking very long. Check Telegram; this thread stays live here.",
+    "telegramNote": "Shared with Telegram — replies here also appear in the Telegram chat.",
+    "loadOlder": "Load earlier messages",
+    "loadingOlder": "Loading…",
+    "empty": "No messages yet.",
+    "handoffStill": "Still transferring to Telegram…",
+    "more": "その他",
+    "renameHint": "クリックして名前を変更",
+    "readOnlyBadge": "読み取り専用",
+    "heroTitle": "何かお手伝いできることはありますか？",
+    "heroSubtitle": "Hermes · {{name}}",
+    "scrollToBottom": "一番下へスクロール",
+    "handoffChip": {
+      "running": "引き継ぎ中…",
+      "completed": "Telegram で継続中",
+      "failed": "引き継ぎに失敗",
+      "slow": "引き継ぎに時間がかかっています"
+    }
+  },
+  "transcript": {
+    "thinking": "Thinking",
+    "tool": {
+      "running": "Running",
+      "done": "Done",
+      "seconds": "{{seconds}}s",
+      "result": "Result",
+      "diff": "Changes",
+      "used": "{{name}} を使用",
+      "usedCount": "{{count}} 個のツールを使用",
+      "runningName": "{{name}} を実行中",
+      "call": "呼び出し",
+      "summary": "概要"
+    },
+    "compaction": "Earlier context was compacted",
+    "thought": "思考済み",
+    "thoughtFor": "{{seconds}} 秒間思考",
+    "turn": {
+      "completed": "完了",
+      "completedIn": "{{duration}}で完了",
+      "working": "作業中",
+      "workingFor": "作業中（{{duration}}）···",
+      "noReply": "返信は送信されませんでした"
+    },
+    "notice": {
+      "delegation": "バックグラウンドエージェントが完了",
+      "delegationOne": "バックグラウンドエージェントが完了",
+      "delegationMany": "{{count}} 件のバックグラウンドエージェントが完了",
+      "process": "バックグラウンドプロセスが完了",
+      "schedule": "スケジュールされたタスク",
+      "notification": "Hermes からの通知",
+      "modelSwitch": "モデルを変更",
+      "autoContinue": "中断されたターンを再開",
+      "personalitySwitch": "パーソナリティを変更",
+      "explanation": "この通知によりこの応答が開始されました。",
+      "scheduleExplanation": "このスケジュールされたタスクが実行を開始しました。"
+    }
+  },
+  "composer": {
+    "placeholder": "Message this agent… (type / for commands)",
+    "send": "Send",
+    "stop": "Stop",
+    "readOnly": "Read-only: sending is disabled on this host.",
+    "commandHint": "Commands",
+    "attach": "写真とファイルを追加",
+    "placeholderNamed": "{{name}} にメッセージ"
+  },
+  "prompt": {
+    "approvalTitle": "Approval needed",
+    "allowOnce": "Allow once",
+    "allowSession": "Allow this session",
+    "deny": "Deny",
+    "clarifyTitle": "Hermes has a question",
+    "clarifyPlaceholder": "Your answer",
+    "clarifySubmit": "Answer",
+    "clarifySkip": "Skip",
+    "clarifyCancel": "Cancel"
+  },
+  "errors": {
+    "generic": "Something went wrong.",
+    "HERMES_GATEWAY_UNAVAILABLE": "This agent's Hermes gateway is not reachable. Start it from the agent list, or try again shortly.",
+    "HERMES_RATE_LIMITED": "Hermes is rate limiting requests. Wait a moment and try again.",
+    "HERMES_READ_ONLY": "Hermes is read-only on this host.",
+    "HERMES_DISABLED": "Hermes is turned off on this host."
+  },
+  "dismiss": "閉じる",
+  "media": {
+    "download": "ダウンロード",
+    "open": "開く",
+    "openNamed": "{{name}} を開く",
+    "downloadNamed": "{{name}} をダウンロード",
+    "unavailable": "このファイルはここでは開けません。",
+    "loadFailed": "読み込めませんでした。クリックして再試行。",
+    "kind": {
+      "image": "画像",
+      "video": "動画",
+      "audio": "音声",
+      "pdf": "PDF",
+      "file": "ファイル"
+    },
+    "counter": "{{current}} / {{total}}"
+  },
+  "attachments": {
+    "unnamed": "ファイル",
+    "tooMany": "1 メッセージあたり最大 {{max}} ファイルです。",
+    "imageTooLarge": "画像は 20 MB までです。",
+    "fileTooLarge": "ファイルは 100 MB までです。",
+    "uploading": "アップロード中 {{percent}}%",
+    "removeNamed": "{{name}} を削除",
+    "dropTitle": "ファイルをドロップして添付",
+    "dropDisabled": "このホストではファイル送信が無効です",
+    "dropLimits": "画像は 20 MB、その他は 100 MB まで、1 メッセージ 10 件"
+  },
+  "mobile": {
+    "menu": "メニューを開く",
+    "agents": "エージェント",
+    "updating": "更新中",
+    "photos": "写真",
+    "camera": "カメラ",
+    "files": "ファイル"
+  },
+  "message": {
+    "react": "リアクション",
+    "reply": "返信",
+    "more": "その他",
+    "moreReactions": "その他のリアクション",
+    "you": "あなた",
+    "yourself": "自分",
+    "agent": "Hermes",
+    "removeReaction": "{{emoji}} のリアクションを取り消す",
+    "reactedBy": "{{who}} の {{emoji}}",
+    "downloadNamed": "{{name}} をダウンロード",
+    "downloadMarkdown": "Markdown としてダウンロード",
+    "replyingTo": "{{name}} に返信",
+    "cancelReply": "返信をキャンセル"
+  },
+  "overview": {
+    "profiles": "プロフィール",
+    "threads": "スレッド",
+    "scheduled": "スケジュール済み"
+  }
+}

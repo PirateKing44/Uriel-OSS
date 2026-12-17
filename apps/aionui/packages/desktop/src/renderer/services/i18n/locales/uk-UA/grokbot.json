@@ -1,0 +1,66 @@
+{
+  "title": "Grok Bots",
+  "tabs": {
+    "projects": "Проєкти",
+    "bots": "Grok Bots"
+  },
+  "loading": "Читання Grok Bot…",
+  "error": "Не вдалося прочитати Grok Bot.",
+  "empty": "Ще немає ботів. Створіть одного, щоб почати.",
+  "selectBot": "Виберіть бота, щоб прочитати його гілку.",
+  "truncated": "Ранні повідомлення було скорочено Grok Bot.",
+  "openInGrokBot": "Відкрити в Grok Bot",
+  "openInGrokBotHint": "Відкрити справжнє вікно Grok Bot для цього бота.",
+  "newBot": {
+    "title": "Новий бот",
+    "nameLabel": "Назва бота",
+    "placeholder": "Назвіть свого бота",
+    "create": "Створити",
+    "cancel": "Скасувати",
+    "sectionLabel": "Розділ (необов'язково)"
+  },
+  "composer": {
+    "placeholder": "Повідомлення цьому боту…",
+    "send": "Надіслати",
+    "blocked": "Відкрийте Grok Bot, щоб надсилати повідомлення",
+    "landed": "Надіслано — Grok Bot отримав.",
+    "unconfirmed": "Надіслано, але Grok Bot ще не показав."
+  },
+  "provenance": {
+    "from": "від Grok Bot",
+    "fromWithTime": "{{time}} · від Grok Bot"
+  },
+  "blocked": {
+    "notCommandable": "Grok Bot не запущено з увімкненим керуванням."
+  },
+  "remedy": {
+    "enableControl": "Увімкнути керування",
+    "openApp": "Відкрити Grok Bot"
+  },
+  "message": {
+    "react": "Реакція",
+    "reactWith": "Реакція {{emoji}}",
+    "moreReactions": "Інші реакції",
+    "reply": "Відповісти",
+    "more": "Більше",
+    "copy": "Копіювати",
+    "copyRequestId": "Копіювати ID запиту",
+    "download": "Завантажити",
+    "downloadNamed": "Завантажити {{name}}",
+    "downloadInApp": "{{name}}: завантажте в Grok Bot",
+    "copied": "Скопійовано",
+    "copyFailed": "Не вдалося скопіювати",
+    "you": "Ви",
+    "teammate": "Колега",
+    "reactedBy": "{{who}}: реакція {{emoji}}",
+    "removeReaction": "Прибрати вашу реакцію {{emoji}}",
+    "reactFailed": "Grok Bot не прийняв реакцію.",
+    "reactUnconfirmed": "Реакцію надіслано, але Grok Bot її ще не показав.",
+    "notReachable": "Grok Bot не знайшов це повідомлення у своєму вікні.",
+    "blocked": "Щоб реагувати, відповідати чи завантажувати, відкрийте Grok Bot з увімкненим керуванням",
+    "replyingTo": "Відповідь для {{name}}",
+    "cancelReply": "Скасувати відповідь",
+    "replyQuoted": "Надіслано з цитатою: Grok Bot не зміг знайти повідомлення для відповіді.",
+    "earlierMessage": "Раніше повідомлення"
+  }
+}

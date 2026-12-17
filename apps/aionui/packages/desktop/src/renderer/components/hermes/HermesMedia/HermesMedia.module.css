@@ -1,0 +1,376 @@
+/*
+ * Image frame, gallery and file card styles adapted from DeepSeek Harness
+ * (https://github.com/deepseek-ai/deepseek-harness), commit
+ * fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159,
+ * `packages/client/ui-attachment/src/MessageImage.module.css` and
+ * `packages/client/ui-attachment/src/FileCard.module.css`.
+ * MIT License, Copyright (c) 2026 DeepSeek. See THIRD_PARTY_NOTICES.md.
+ * Changes: Uriel tokens, larger ChatGPT-style lone image, a grid for runs.
+ */
+
+.run {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 10px 0;
+  max-width: 100%;
+}
+
+.gallery {
+  display: grid;
+  gap: 6px;
+  max-width: min(100%, 520px);
+}
+
+.gallery[data-count='1'] {
+  display: flex;
+}
+
+.gallery[data-count='2'],
+.gallery[data-count='4'] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.gallery[data-count='3'],
+.gallery[data-many] {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.gallery[data-align='end'] {
+  align-self: flex-end;
+  justify-content: flex-end;
+}
+
+.frame {
+  position: relative;
+  display: block;
+  padding: 0;
+  overflow: hidden;
+  border: 0.5px solid var(--dsw-alias-border-l2);
+  border-radius: var(--dsw-radius-md);
+  background: var(--dsw-alias-markdown-code-block);
+  cursor: zoom-in;
+}
+
+.frame:focus-visible {
+  outline: 2px solid var(--dsw-alias-state-business-primary);
+  outline-offset: 2px;
+}
+
+.frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* A lone image keeps its aspect ratio inside a 420px box. */
+.gallery[data-count='1'] .frame {
+  max-width: min(100%, 420px);
+}
+
+.gallery[data-count='1'] .frame img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: contain;
+}
+
+.gallery:not([data-count='1']) .frame {
+  aspect-ratio: 1;
+}
+
+.gallery[data-compact] .frame {
+  width: 96px;
+  height: 96px;
+  aspect-ratio: auto;
+}
+
+.gallery[data-compact][data-count='1'] .frame img {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+}
+
+.gallery[data-compact] {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.imageError {
+  display: grid;
+  place-items: center;
+  min-width: 120px;
+  min-height: 80px;
+  padding: 8px 12px;
+  color: var(--dsw-alias-label-tertiary);
+  font-size: 12px;
+}
+
+.player {
+  display: block;
+  max-width: min(100%, 520px);
+  border-radius: var(--dsw-radius-md);
+  background: var(--dsw-alias-markdown-code-block);
+}
+
+.audio {
+  width: min(100%, 420px);
+}
+
+.card {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  width: min(100%, 280px);
+  min-height: 64px;
+  padding: 8px 8px 8px 12px;
+  border: 0.5px solid var(--dsw-alias-border-l2);
+  border-radius: var(--dsw-radius-lg);
+  background: var(--dsw-specific-input-major);
+  box-sizing: border-box;
+  text-align: left;
+  transition: background-color 120ms ease;
+}
+
+.card[data-clickable] {
+  cursor: pointer;
+}
+
+@media (hover: hover) {
+  .card[data-clickable]:hover {
+    background: var(--dsw-alias-interactive-bg-hover);
+  }
+}
+
+.card[data-muted] {
+  background: transparent;
+  border-style: dashed;
+}
+
+.cardIcon {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--dsw-radius-sm);
+  background: var(--dsw-specific-bubble);
+  color: var(--dsw-alias-state-business-primary);
+}
+
+.cardIcon[data-kind='pdf'] {
+  background: var(--dsw-alias-interactive-bg-hover-danger);
+  color: var(--dsw-alias-state-error-primary);
+}
+
+.cardIcon[data-kind='video'],
+.cardIcon[data-kind='audio'] {
+  background: var(--dsw-alias-state-business-tertiary);
+  color: var(--dsw-alias-state-business-primary);
+}
+
+.cardBody {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.cardName {
+  overflow: hidden;
+  color: var(--dsw-alias-label-primary);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 22px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cardMeta {
+  overflow: hidden;
+  color: var(--dsw-alias-label-tertiary);
+  font-size: 12px;
+  line-height: 15px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cardActions {
+  display: inline-flex;
+  flex: none;
+  gap: 2px;
+}
+
+.cardActions :global(.arco-btn) {
+  color: var(--dsw-alias-label-tertiary);
+}
+
+@media (hover: hover) {
+  .cardActions :global(.arco-btn:hover) {
+    background: var(--dsw-alias-interactive-bg-active);
+    color: var(--dsw-alias-label-primary);
+  }
+}
+
+.files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.files[data-align='end'] {
+  justify-content: flex-end;
+}
+
+/* ---- phone ---- */
+
+/* A lone image runs the column's full width; runs are two-up. */
+:global([data-hermes-phone]) .gallery:not([data-compact]) {
+  max-width: 100%;
+}
+
+:global([data-hermes-phone]) .gallery[data-count='1']:not([data-compact]) .frame {
+  max-width: 100%;
+}
+
+:global([data-hermes-phone]) .gallery[data-count='1']:not([data-compact]) .frame img {
+  width: 100%;
+  max-height: 70vh;
+}
+
+:global([data-hermes-phone]) .gallery[data-count='3']:not([data-compact]),
+:global([data-hermes-phone]) .gallery[data-many]:not([data-compact]) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+:global([data-hermes-phone]) .player {
+  max-width: 100%;
+}
+
+:global([data-hermes-phone]) .audio {
+  width: 100%;
+}
+
+:global([data-hermes-phone]) .card {
+  width: 100%;
+  min-height: 64px;
+}
+
+:global([data-hermes-phone]) .cardActions :global(.arco-btn) {
+  width: 40px;
+  height: 40px;
+}
+
+/* ---- phone lightbox ---- */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1002;
+  display: flex;
+  flex-direction: column;
+  height: var(--app-vvh, 100dvh);
+  background: rgba(0, 0, 0, var(--lightbox-dim, 1));
+  color: var(--dsw-alias-label-primary-foreground);
+  touch-action: none;
+  animation: hermes-lightbox-in 180ms ease;
+}
+
+.lightboxBar {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: calc(4px + env(safe-area-inset-top, 0px)) 6px 4px;
+  transition: opacity 160ms ease;
+}
+
+.lightboxBar :global(.arco-btn),
+.lightboxBar :global(.arco-btn:hover),
+.lightboxBar :global(.arco-btn:focus) {
+  width: 44px;
+  height: 44px;
+  background: transparent;
+  color: var(--dsw-alias-label-primary-foreground);
+}
+
+.lightboxCount {
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+
+.lightboxStage {
+  position: relative;
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.lightboxStage img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.lightboxName {
+  flex: none;
+  padding: 10px 16px calc(14px + env(safe-area-inset-bottom, 0px));
+  overflow: hidden;
+  font-size: 13px;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  opacity: 0.8;
+}
+
+@keyframes hermes-lightbox-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lightbox {
+    animation: none;
+  }
+}
+
+/* ---- files on their own (a notice's results): tiles in a row, cards side by side ---- */
+
+.strip {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 100%;
+}
+
+.strip .gallery[data-compact] {
+  max-width: 100%;
+  gap: 8px;
+}
+
+.strip .gallery[data-compact] .frame {
+  width: 120px;
+  height: 120px;
+}
+
+.stripFiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.stripFiles .card {
+  width: min(100%, 240px);
+}

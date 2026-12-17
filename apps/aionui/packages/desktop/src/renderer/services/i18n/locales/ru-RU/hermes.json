@@ -1,0 +1,234 @@
+{
+  "title": "Hermes",
+  "tabs": {
+    "hermes": "Hermes",
+    "mark": {
+      "waiting": "Ветке Hermes нужны вы",
+      "done": "Задача Hermes завершена"
+    }
+  },
+  "loading": "Loading Hermes…",
+  "error": "Could not reach Hermes.",
+  "retry": "Retry",
+  "emptyAgents": "No Hermes agents found on this host.",
+  "selectAgent": "Pick an agent to see its threads.",
+  "selectThread": "Pick a thread, or start a new one.",
+  "back": "Agents",
+  "notInstalled": {
+    "title": "Hermes is not installed on this host",
+    "description": "Uriel could not find a Hermes home on the machine it runs on. Install Hermes Agent there to see its agents and threads here."
+  },
+  "readOnlyNote": "Hermes is read-only on this host. You can read threads, but not send, start or answer.",
+  "agent": {
+    "start": "Start",
+    "starting": "Starting…",
+    "startConfirm": "Start the Hermes gateway for {{name}}?",
+    "startConfirmOk": "Start",
+    "startFailed": "Could not start {{name}}.",
+    "updating": "Hermes is updating",
+    "codeSkew": "Restart recommended",
+    "codeSkewHint": "The running gateway is older than the installed Hermes code.",
+    "state": {
+      "online": "Online",
+      "starting": "Starting",
+      "offline": "Not running",
+      "warning": "Needs attention"
+    },
+    "switch": "Сменить агента",
+    "activity": {
+      "working": "Выполняется ветка",
+      "waiting": "Ветке нужно ваше одобрение или ответ",
+      "done": "Задача завершена",
+      "other": {
+        "working": "Другой агент работает",
+        "waiting": "Другому агенту нужны вы",
+        "done": "Другой агент завершил задачу"
+      }
+    }
+  },
+  "threads": {
+    "new": "New thread",
+    "newFailed": "Could not create a thread.",
+    "search": "Search threads",
+    "empty": "No threads yet.",
+    "noResults": "No threads match your search.",
+    "loadMore": "Load more",
+    "untitled": "Untitled thread",
+    "running": "Running",
+    "messages": "{{count}} messages",
+    "creating": "Создание…",
+    "groups": {
+      "pinned": "Закреплённые",
+      "today": "Сегодня",
+      "yesterday": "Вчера",
+      "previous7": "Последние 7 дней",
+      "previous30": "Последние 30 дней",
+      "older": "Ранее"
+    },
+    "status": {
+      "waiting": "Ожидает вашего одобрения или ответа",
+      "waitingShort": "Ожидает",
+      "completed": "Готово, ещё не открыто"
+    }
+  },
+  "source": {
+    "telegram": "Telegram",
+    "cron": "Cron",
+    "gui": "Uriel",
+    "cli": "CLI",
+    "other": "Other"
+  },
+  "thread": {
+    "rename": "Rename",
+    "renamePlaceholder": "Thread title",
+    "renameFailed": "Could not rename the thread.",
+    "archive": "Archive",
+    "archiveConfirm": "Archive this thread?",
+    "archiveFailed": "Could not archive the thread.",
+    "continueTelegram": "Continue in Telegram",
+    "continueBusy": "Wait for the current turn to finish before handing off.",
+    "handoffRunning": "Handing off to Telegram…",
+    "handoffCompleted": "Now continuing in Telegram — a new topic was opened with the full context; this thread stays live here too.",
+    "handoffCompletedIn": "Now continuing in Telegram ({{name}}) — a new topic was opened with the full context; this thread stays live here too.",
+    "handoffFailed": "Handoff failed: {{error}}",
+    "handoffTimedOut": "The handoff is taking very long. Check Telegram; this thread stays live here.",
+    "telegramNote": "Shared with Telegram — replies here also appear in the Telegram chat.",
+    "loadOlder": "Load earlier messages",
+    "loadingOlder": "Loading…",
+    "empty": "No messages yet.",
+    "handoffStill": "Still transferring to Telegram…",
+    "more": "Ещё",
+    "renameHint": "Нажмите, чтобы переименовать",
+    "readOnlyBadge": "Только чтение",
+    "heroTitle": "Чем я могу помочь?",
+    "heroSubtitle": "Hermes · {{name}}",
+    "scrollToBottom": "Прокрутить вниз",
+    "handoffChip": {
+      "running": "Передача…",
+      "completed": "В Telegram",
+      "failed": "Передача не удалась",
+      "slow": "Передача идёт медленно"
+    }
+  },
+  "transcript": {
+    "thinking": "Thinking",
+    "tool": {
+      "running": "Running",
+      "done": "Done",
+      "seconds": "{{seconds}}s",
+      "result": "Result",
+      "diff": "Changes",
+      "used": "Использовано: {{name}}",
+      "usedCount": "Использовано инструментов: {{count}}",
+      "runningName": "Выполняется {{name}}",
+      "call": "Вызов",
+      "summary": "Сводка"
+    },
+    "compaction": "Earlier context was compacted",
+    "thought": "Подумал",
+    "thoughtFor": "Думал {{seconds}} с",
+    "turn": {
+      "completed": "Завершено",
+      "completedIn": "Завершено за {{duration}}",
+      "working": "Работает",
+      "workingFor": "Работает {{duration}} ···",
+      "noReply": "Ответ не отправлен"
+    },
+    "notice": {
+      "delegation": "Фоновые агенты завершили работу",
+      "delegationOne": "Фоновый агент завершил работу",
+      "delegationMany": "Фоновых агентов завершили работу: {{count}}",
+      "process": "Фоновый процесс завершён",
+      "schedule": "Запланированная задача",
+      "notification": "Уведомление от Hermes",
+      "modelSwitch": "Модель изменена",
+      "autoContinue": "Прерванный ход возобновлён",
+      "personalitySwitch": "Личность изменена",
+      "explanation": "Это уведомление вызвало этот ответ.",
+      "scheduleExplanation": "Эта запланированная задача запустила выполнение."
+    }
+  },
+  "composer": {
+    "placeholder": "Message this agent… (type / for commands)",
+    "send": "Send",
+    "stop": "Stop",
+    "readOnly": "Read-only: sending is disabled on this host.",
+    "commandHint": "Commands",
+    "attach": "Добавить фото и файлы",
+    "placeholderNamed": "Написать {{name}}"
+  },
+  "prompt": {
+    "approvalTitle": "Approval needed",
+    "allowOnce": "Allow once",
+    "allowSession": "Allow this session",
+    "deny": "Deny",
+    "clarifyTitle": "Hermes has a question",
+    "clarifyPlaceholder": "Your answer",
+    "clarifySubmit": "Answer",
+    "clarifySkip": "Skip",
+    "clarifyCancel": "Cancel"
+  },
+  "errors": {
+    "generic": "Something went wrong.",
+    "HERMES_GATEWAY_UNAVAILABLE": "This agent's Hermes gateway is not reachable. Start it from the agent list, or try again shortly.",
+    "HERMES_RATE_LIMITED": "Hermes is rate limiting requests. Wait a moment and try again.",
+    "HERMES_READ_ONLY": "Hermes is read-only on this host.",
+    "HERMES_DISABLED": "Hermes is turned off on this host."
+  },
+  "dismiss": "Закрыть",
+  "media": {
+    "download": "Скачать",
+    "open": "Открыть",
+    "openNamed": "Открыть {{name}}",
+    "downloadNamed": "Скачать {{name}}",
+    "unavailable": "Этот файл нельзя открыть отсюда.",
+    "loadFailed": "Не удалось загрузить. Нажмите, чтобы повторить.",
+    "kind": {
+      "image": "Изображение",
+      "video": "Видео",
+      "audio": "Аудио",
+      "pdf": "PDF",
+      "file": "Файл"
+    },
+    "counter": "{{current}} из {{total}}"
+  },
+  "attachments": {
+    "unnamed": "файл",
+    "tooMany": "Не более {{max}} файлов в сообщении.",
+    "imageTooLarge": "Изображения — до 20 МБ.",
+    "fileTooLarge": "Файлы — до 100 МБ.",
+    "uploading": "Загрузка {{percent}}%",
+    "removeNamed": "Удалить {{name}}",
+    "dropTitle": "Перетащите файлы, чтобы прикрепить",
+    "dropDisabled": "Отправка файлов на этом хосте отключена",
+    "dropLimits": "Изображения до 20 МБ, другие файлы до 100 МБ, 10 на сообщение"
+  },
+  "mobile": {
+    "menu": "Открыть меню",
+    "agents": "Агенты",
+    "updating": "Обновляется",
+    "photos": "Фото",
+    "camera": "Камера",
+    "files": "Файлы"
+  },
+  "message": {
+    "react": "Реакция",
+    "reply": "Ответить",
+    "more": "Ещё",
+    "moreReactions": "Другие реакции",
+    "you": "Вы",
+    "yourself": "себе",
+    "agent": "Hermes",
+    "removeReaction": "Убрать вашу реакцию {{emoji}}",
+    "reactedBy": "{{emoji}} от {{who}}",
+    "downloadNamed": "Скачать {{name}}",
+    "downloadMarkdown": "Скачать как Markdown",
+    "replyingTo": "Ответ: {{name}}",
+    "cancelReply": "Отменить ответ"
+  },
+  "overview": {
+    "profiles": "Профили",
+    "threads": "Ветки",
+    "scheduled": "Задачи по расписанию"
+  }
+}

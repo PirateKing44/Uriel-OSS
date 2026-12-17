@@ -1,0 +1,59 @@
+{
+  "title": "Usage",
+  "description": "Tokens, cost and limits from your local Claude and Codex sessions.",
+  "thisHost": "This Mac",
+  "refresh": "Refresh",
+  "loadFailed": "Could not load usage. Try again.",
+  "empty": "No usage found for this period.",
+  "tabs": { "usage": "Usage", "limits": "Limits" },
+  "range": { "24h": "24 hours", "7d": "7 days", "30d": "30 days", "90d": "90 days" },
+  "providers": { "claude": "Claude", "codex": "Codex" },
+  "pricing": {
+    "fresh": "Prices are current ({{count}} models).",
+    "cached": "Prices are from the last download ({{count}} models); working offline.",
+    "unavailable": "No price table available. Only custom prices and provider-reported costs are shown."
+  },
+  "stats": {
+    "cost": "API-equivalent cost",
+    "costHint": "What these tokens would cost at API list prices",
+    "tokens": "Tokens",
+    "cacheSavings": "Cache savings",
+    "sessions": "Sessions"
+  },
+  "chart": { "title": "Over time", "cost": "Cost", "tokens": "Tokens", "empty": "Nothing to chart yet." },
+  "mix": { "tokenTypes": "Token mix", "costTypes": "Cost mix", "speed": "Cost by speed tier" },
+  "models": {
+    "title": "Models",
+    "model": "Model",
+    "tokens": "Tokens",
+    "cost": "Cost",
+    "cacheHit": "Cache hit",
+    "share": "Share",
+    "setPrice": "Set price"
+  },
+  "prices": {
+    "title": "Custom prices and mappings",
+    "hint": "Prices are USD per million tokens. Leave cache prices blank to use the input price. \"Map to\" counts a model's usage under another model and its price.",
+    "thisHost": "This Mac",
+    "modelId": "Model ID",
+    "input": "Input",
+    "output": "Output",
+    "cacheRead": "Cache read",
+    "cacheWrite": "Cache write",
+    "mapTo": "Map to",
+    "add": "Add model",
+    "save": "Save",
+    "remove": "Remove",
+    "willRemove": "This price and mapping will be removed on save.",
+    "saved": "Saved",
+    "saveFailed": "Could not save. Try again."
+  },
+  "limits": {
+    "hint": "Remaining quota in each window.",
+    "notAvailable": "Not available",
+    "remaining": "{{percent}}% left",
+    "resetCredits": "{{count}} reset credit(s) available",
+    "nextExpires": "next expires {{date}}",
+    "pace": { "ahead": "Ahead of pace", "on": "On pace", "under": "Under pace" }
+  }
+}

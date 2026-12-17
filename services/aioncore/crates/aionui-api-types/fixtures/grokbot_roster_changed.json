@@ -1,0 +1,28 @@
+{
+  "roster": {
+    "sections": [
+      { "id": "s1", "name": "SampleWorkspace", "agentCount": 1, "unreadCount": 2 }
+    ],
+    "agents": [
+      {
+        "id": "agent-1",
+        "name": "SampleAgent",
+        "description": "SampleWorkspace Social",
+        "sectionId": "s1",
+        "avatarShape": "blob",
+        "avatarColor": "#33aaff",
+        "hasUnread": true,
+        "unreadCount": 2,
+        "lastMessagePreview": "shipped the thing",
+        "lastActivityAtMs": 1767225600321,
+        "awaitingUserResponse": true,
+        "harness": "grok",
+        "visibility": "private"
+      }
+    ],
+    "selectedAgentId": "agent-1",
+    "unreadTotal": 2,
+    "fingerprint": "4096@1767225600321",
+    "live": true
+  }
+}

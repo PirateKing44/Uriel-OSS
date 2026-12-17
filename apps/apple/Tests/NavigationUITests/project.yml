@@ -1,0 +1,42 @@
+name: NavigationRegression
+options:
+  deploymentTarget:
+    iOS: "26.0"
+packages:
+  CommandCenterCore:
+    path: ${URIEL_APPLE_ROOT}
+targets:
+  NavigationHarness:
+    type: application
+    platform: iOS
+    sources:
+      - path: ${URIEL_APPLE_ROOT}/App
+        excludes: [CommandCenterApp.swift]
+      - path: ${URIEL_APPLE_ROOT}/Tests/NavigationUITests/Harness.swift
+    dependencies:
+      - package: CommandCenterCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.uriel.navigation-regression
+        SWIFT_VERSION: "6.0"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+  NavigationUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: ${URIEL_APPLE_ROOT}/Tests/NavigationUITests/NavigationUITests.swift
+    dependencies:
+      - target: NavigationHarness
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.uriel.navigation-regression.tests
+        SWIFT_VERSION: "6.0"
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  NavigationRegression:
+    build:
+      targets:
+        NavigationHarness: all
+    test:
+      targets: [NavigationUITests]

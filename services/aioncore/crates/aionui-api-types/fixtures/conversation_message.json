@@ -1,0 +1,12 @@
+{
+  "id": "msg-row-1",
+  "conversation_id": "conv-1",
+  "msg_id": "wire-msg-1",
+  "type": "tool_call",
+  "content": { "name": "read_file", "args": { "path": "a.txt" } },
+  "position": "left",
+  "status": "finish",
+  "hidden": true,
+  "created_at": 1767225600789,
+  "backend_turn_id": "turn-55"
+}

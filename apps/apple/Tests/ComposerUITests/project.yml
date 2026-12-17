@@ -1,0 +1,44 @@
+name: ComposerRegression
+options:
+  deploymentTarget:
+    iOS: "26.0"
+packages:
+  CommandCenterCore:
+    path: ${URIEL_APPLE_ROOT}
+targets:
+  ComposerHarness:
+    type: application
+    platform: iOS
+    sources:
+      - path: ${URIEL_APPLE_ROOT}/App
+        excludes: [CommandCenterApp.swift]
+      - path: ${URIEL_APPLE_ROOT}/Tests/ComposerUITests/Harness.swift
+    dependencies:
+      - package: CommandCenterCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.uriel.composer-regression
+        SWIFT_VERSION: "6.0"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSCameraUsageDescription: Test photo attachment capture.
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: Test the recent-photos row.
+  ComposerUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: ${URIEL_APPLE_ROOT}/Tests/ComposerUITests/ComposerUITests.swift
+    dependencies:
+      - target: ComposerHarness
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.uriel.composer-regression.tests
+        SWIFT_VERSION: "6.0"
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  ComposerRegression:
+    build:
+      targets:
+        ComposerHarness: all
+    test:
+      targets: [ComposerUITests]

@@ -1,0 +1,7 @@
+Use a separate test host and a disposable project. Do not use real credentials in feedback.
+
+• Confirm that first launch asks for your own HTTPS host.
+• Sign in, open a project and send a test message.
+• Review a permission request. Confirm that declining it stops the requested action.
+• Sign out and verify that another connection requires a fresh sign-in.
+• Change the host and check that the previous session is not reused.

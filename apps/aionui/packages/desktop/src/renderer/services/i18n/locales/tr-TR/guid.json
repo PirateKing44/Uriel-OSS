@@ -1,0 +1,91 @@
+{
+  "promptExamplesHint": "Bu talimatları deneyin",
+  "defaultPrompts": {
+    "understand": "Bu projeyi incele ve ne yaptığını, nereden başlamam gerektiğini basit bir dille anlat",
+    "cleanup": "Bu klasördeki yinelenen ve gereksiz dosyaları bul, onaylamam için listele",
+    "create": "Bana şık bir kişisel ana sayfa yap ve bitince doğrudan açıp göster"
+  },
+  "selectAssistantHint": "Göreve başlamak için bir asistan seçin",
+  "workspace": {
+    "workInProject": "Projede çalış",
+    "optional": "İsteğe bağlı",
+    "clearWorkspace": "Temizle",
+    "specifyWorkspace": "Proje klasörü seç",
+    "searchPlaceholder": "Proje ara…",
+    "noProject": "Proje Yok"
+  },
+  "worktreeRepository": {
+    "title": "Git deposu oluşturulsun mu?",
+    "content": "“{{folder}}” bir Git deposu değil. Bu sohbetin kendi dalında çalışabilmesi için çalışma ağacının bir Git deposuna ihtiyacı var. Uriel burada bir depo oluşturup klasördeki mevcut dosyaları ilk commit olarak kaydedebilir.",
+    "create": "Depo oluştur",
+    "continueShared": "Çalışma ağacı olmadan devam et",
+    "failed": "Git deposu oluşturulamadı: {{reason}}"
+  },
+  "onboarding": {
+    "title": "Uriel'i kur",
+    "skip": "Kurulumu atla",
+    "continue": "Devam",
+    "back": "Geri",
+    "finishFailed": "Kurulum tamamlanamadı. Tekrar deneyin.",
+    "steps": {
+      "agents": "Ajanlarını bağla",
+      "skills": "Becerilerinizi içe aktarın",
+      "projects": "Projelerini içe aktar"
+    },
+    "agents": {
+      "title": "Ajanlarını bağla",
+      "description": "Uriel bu ana bilgisayarda Claude Code ve Codex çalıştırır. Kodlamaya başlamak için en az birini hazırla. Daha sonra başkalarını da ekleyebilirsin.",
+      "claude": "Claude Code",
+      "codex": "Codex",
+      "state": {
+        "checking": "Kontrol ediliyor",
+        "install": "Kurulu değil",
+        "signIn": "Giriş gerekli",
+        "ready": "Hazır",
+        "attention": "İlgilenilmeli"
+      },
+      "hint": {
+        "checking": "Bu ajan ana bilgisayarda kontrol ediliyor…",
+        "install": "Ana bilgisayara kur, sonra tekrar kontrol et.",
+        "signIn": "Kurulu ama giriş yapılmamış. Ana bilgisayarda giriş yap, sonra tekrar kontrol et.",
+        "ready": "Kodlamaya hazır.",
+        "attention": "Ana bilgisayar bu ajanı başlatamadı. Neyin yanlış gittiğini görmek için ayarlarını aç."
+      },
+      "runOnHost": "Bunu Uriel'in çalıştığı bilgisayarda bir terminalde çalıştır:",
+      "recheck": "Yaptım, tekrar kontrol et",
+      "openSettings": "Ajan ayarlarını aç",
+      "noCredentials": "Uriel parolalarını veya API anahtarlarını asla istemez. Girişi ana bilgisayarda ajanın kendi oturum açma akışıyla yaparsın."
+    },
+    "projects": {
+      "title": "Projelerini içe aktar",
+      "description": "Bu ana bilgisayarda Claude Code veya Codex ile çalıştığınız klasörler, depoya göre gruplanmıştır. Son 30 günde en az 3 oturumu olan Git depoları zaten seçilidir.",
+      "scanning": "Son projeler aranıyor…",
+      "scanFailed": "Ana bilgisayardaki oturum geçmişi okunamadı.",
+      "retry": "Tekrar dene",
+      "empty": "Bu ana bilgisayarda yakın zamanlı Claude Code veya Codex projesi bulunamadı.",
+      "selectedCount": "{{total}} içinden {{selected}} seçili",
+      "selectAll": "Tümünü seç",
+      "selectNone": "Hiçbirini seçme",
+      "sessions": "Oturum: {{n}}",
+      "truncated": "Yalnızca en son oturumlar tarandı, bu yüzden bazı eski klasörler eksik olabilir.",
+      "import": "Seçilenleri içe aktar ({{n}})",
+      "finishWithoutImport": "İçe aktarmadan bitir",
+      "otherFolders": "Diğer klasörler",
+      "folderCount": "Klasör: {{n}}",
+      "historyNote": "Seçilen projelerin son sohbetleri de içe aktarılır, böylece burada devam edebilirsiniz.",
+      "historyFailed": "Projeler eklendi ancak bazı sohbetler içe aktarılamadı."
+    },
+    "skills": {
+      "title": "Becerilerinizi içe aktarın",
+      "description": "Claude, Codex, Hermes ve ortak agents klasöründe zaten kullandığınız beceriler. İçe aktarmak onları Uriel'e bağlar: özgün araçtaki değişiklikler burada görünür ve her sohbet bunları herhangi bir modelle kullanabilir. Hermes becerileri Hermes araçlarına ihtiyaç duyabilir.",
+      "skip": "Atla",
+      "import": "İçe aktar ({{n}})"
+    }
+  },
+  "noProjects": {
+    "title": "Ne üzerinde çalışalım?",
+    "description": "Bir proje ekle ya da proje olmadan başla.",
+    "addProject": "Proje ekle",
+    "startWithoutProject": "Proje olmadan başla"
+  }
+}

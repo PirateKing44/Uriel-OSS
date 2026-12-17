@@ -1,0 +1,124 @@
+/* Standalone chats keep comfortable side insets only when the chat column itself
+   has enough room. Split preview/project layouts can make the column narrow even
+   on wide screens, so this must key off container width instead of viewport. */
+.chat-surface-container {
+  container-type: inline-size;
+}
+
+.chat-surface-fluid {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Keep long agent updates comfortable to scan. This matches the denser but
+   sturdier reading rhythm used by the workspace view without changing code or
+   prose blocks, which retain their own typography. */
+.message-item .markdown-shadow {
+  font-weight: 450;
+  letter-spacing: -0.003em;
+  line-height: 1.58;
+}
+
+.message-item .markdown-shadow :where(p, li, blockquote) {
+  font-weight: inherit;
+}
+
+/* Portable V3 callouts are authored as blockquotes.  Give them a clear,
+   restrained surface while retaining ordinary quoted text and exports. */
+.message-item .markdown-shadow blockquote {
+  margin: 14px 0;
+  padding: 12px 14px;
+  border-inline-start: 3px solid rgb(var(--primary-5));
+  border-radius: 0 10px 10px 0;
+  background: var(--color-fill-1);
+  color: var(--color-text-1);
+}
+
+.message-item .markdown-shadow blockquote > :first-child {
+  margin-top: 0;
+}
+
+.message-item .markdown-shadow blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+@container (min-width: 720px) {
+  .chat-surface-fluid {
+    width: calc(100% - clamp(80px, 10cqw, 240px));
+    max-width: none;
+    margin-inline-start: auto;
+    margin-inline-end: auto;
+  }
+}
+
+@container (min-width: 720px) {
+  .uriel-v3-chat .chat-surface-fluid {
+    max-width: 816px;
+    box-sizing: border-box;
+  }
+
+  .uriel-v3-chat .message-item {
+    padding-inline: 16px;
+  }
+}
+
+.uriel-v3-chat .message-item.justify-end .bg-aou-2 {
+  background-color: var(--soft, var(--color-fill-2)) !important;
+  border-radius: 18px;
+  padding: 12px 16px;
+  font-weight: 500;
+}
+
+/* Match prose inside the Markdown shadow root at every desktop pane width.
+   Set the metrics on the text only, leaving timestamps and tool rows alone. */
+@media (min-width: 768px) {
+  .uriel-v3-chat .message-text-body .whitespace-pre-wrap,
+  .uriel-v3-chat .message-text-body .markdown-shadow {
+    font-size: var(--chat-font-size, 16px);
+    font-weight: 450;
+    letter-spacing: -0.003em;
+    line-height: 24px;
+  }
+}
+
+/* Mobile typography tuning: conversation readability */
+@media (max-width: 767px), (pointer: coarse) and (max-height: 500px) {
+  /* Message body — keep body type compact so messages don't dominate the screen */
+  .message-item .markdown-shadow,
+  .message-item .whitespace-pre-wrap {
+    font-size: var(--chat-font-size, 14px) !important;
+    line-height: calc(var(--chat-font-size, 14px) * 1.4) !important;
+    font-weight: 450;
+    letter-spacing: -0.003em;
+  }
+
+  .message-item .markdown-shadow p,
+  .message-item .markdown-shadow li,
+  .message-item .markdown-shadow blockquote {
+    font-size: var(--chat-font-size, 14px) !important;
+    line-height: calc(var(--chat-font-size, 14px) * 1.4) !important;
+  }
+
+  /* Include each row's padding in its width, so the trailing edge of
+     replies and the input stays inside the same phone gutters. */
+  .uriel-v3-chat .chat-surface-fluid {
+    box-sizing: border-box;
+  }
+
+  /* Vertical rhythm between consecutive messages on mobile. The copy/time row
+     under each bubble is compact on phones, so a smaller gap keeps bubbles apart. */
+  .message-item {
+    margin-top: 10px !important;
+  }
+
+  /* Phone chat column: narrower side gutters than desktop's 20px, and keep the
+     composer clear of the home indicator (not needed while the keyboard covers it). */
+  .chat-surface-container {
+    padding-inline: 12px !important;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  html[data-keyboard-open] .chat-surface-container {
+    padding-bottom: 0;
+  }
+}

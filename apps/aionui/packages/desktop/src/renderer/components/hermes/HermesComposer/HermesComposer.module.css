@@ -1,0 +1,544 @@
+/*
+ * Composer card and attachment chips adapted from DeepSeek Harness
+ * (https://github.com/deepseek-ai/deepseek-harness), commit
+ * fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159:
+ * `packages/client/ui-conversation/src/client/skeleton/InputBar.module.css` (card, draft scrollport),
+ * `packages/client/ui-attachment/src/FileCard.module.css` (pending file card, hover remove, progress track),
+ * `packages/client/ui-attachment/src/client/ComposerAttachments.module.css` (rail).
+ * MIT License, Copyright (c) 2026 DeepSeek. See THIRD_PARTY_NOTICES.md.
+ * Changes: Uriel tokens, ChatGPT round send/stop button, Arco textarea overrides.
+ */
+
+.root {
+  position: relative;
+  width: 100%;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  box-sizing: border-box;
+  padding-top: 8px;
+  border: 0;
+  --dsw-elevation-stroke-color: var(--dsw-alias-border-l2);
+  border-radius: var(--dsw-radius-panel);
+  background: var(--dsw-specific-input-major);
+  box-shadow: var(--dsw-elevation-soft);
+  font-size: var(--dsh-content-font-size, 14px);
+  line-height: 24px;
+}
+
+.card:focus-within {
+  --dsw-elevation-stroke-color: var(--dsw-alias-border-l3);
+}
+
+.card[data-disabled] {
+  opacity: 0.7;
+}
+
+.input {
+  padding: 4px 8px 0 14px;
+}
+
+.input :global(.arco-textarea),
+.input :global(.arco-textarea:hover),
+.input :global(.arco-textarea:focus),
+.input :global(.arco-textarea-focus) {
+  min-height: 36px;
+  padding: 0;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--dsw-alias-label-primary);
+  caret-color: var(--dsw-alias-state-business-primary);
+  font-size: inherit;
+  line-height: inherit;
+  resize: none;
+}
+
+.input :global(.arco-textarea::placeholder) {
+  color: var(--dsw-alias-label-caption);
+  opacity: 1;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 2px 8px 6px;
+}
+
+.toolbarEnd {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.iconButton:global(.arco-btn) {
+  width: 28px;
+  min-width: 28px;
+  height: 28px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background: var(--dsw-specific-selector);
+  color: var(--dsw-alias-label-primary);
+}
+
+@media (hover: hover) {
+  .iconButton:global(.arco-btn:not(:disabled):hover) {
+    background: var(--dsw-alias-interactive-bg-hover-solid);
+  }
+}
+
+/* Doubled class: Arco's own `.arco-btn-secondary:not(.arco-btn-disabled)` colours tie on specificity otherwise. */
+.round.round:global(.arco-btn),
+.round.round:global(.arco-btn:not(:disabled):hover),
+.round.round:global(.arco-btn:not(:disabled):active),
+.round.round:global(.arco-btn:not(:disabled):focus-visible) {
+  width: 34px;
+  min-width: 34px;
+  height: 34px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background: var(--dsw-alias-button-info-fill);
+  color: var(--dsw-static-neutral-00);
+  box-shadow: none;
+  transform: translateY(-2px);
+  transition: background-color 100ms ease;
+}
+
+@media (hover: hover) {
+  .round.round:global(.arco-btn:not(:disabled):hover) {
+    background: var(--dsw-alias-button-info-hover);
+  }
+}
+
+.round.round:global(.arco-btn.arco-btn-disabled),
+.round.round:global(.arco-btn.arco-btn-disabled:hover),
+.round.round:global(.arco-btn:disabled) {
+  background: var(--dsw-alias-button-info-fill);
+  color: var(--dsw-static-neutral-00);
+  opacity: 0.4;
+}
+
+.hint {
+  padding: 6px 4px 0;
+  color: var(--dsw-alias-label-tertiary);
+  font-size: 11px;
+  text-align: center;
+}
+
+/* ---- slash popover ---- */
+
+.popover {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 8px);
+  left: 0;
+  z-index: 20;
+  max-height: 280px;
+  padding: 6px;
+  overflow-y: auto;
+  border: 0;
+  --dsw-elevation-stroke-color: var(--dsw-alias-border-l1);
+  border-radius: var(--dsw-radius-lg);
+  background: var(--dsw-alias-button-floating-fill);
+  box-shadow: var(--dsw-elevation-prominent);
+}
+
+.popoverTitle {
+  padding: 4px 10px 6px;
+  color: var(--dsw-alias-label-tertiary);
+  font-size: 12px;
+}
+
+.option {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 6px 10px;
+  border-radius: var(--dsw-radius-sm);
+  cursor: pointer;
+}
+
+.option[aria-selected='true'] {
+  background: var(--dsw-alias-interactive-bg-hover);
+}
+
+@media (hover: hover) {
+  .option:hover {
+    background: var(--dsw-alias-interactive-bg-hover);
+  }
+}
+
+.optionName {
+  flex: none;
+  color: var(--dsw-alias-label-primary);
+  font-family: var(--ds-font-family-code);
+  font-size: 13px;
+}
+
+.optionDescription {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--dsw-alias-label-tertiary);
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---- reply: the message the next send answers (Uriel addition) ---- */
+
+.replyBar {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 2px 2px 6px;
+  padding: 6px 6px 6px 10px;
+  border-left: 2px solid var(--dsw-alias-state-business-primary);
+  border-radius: 0 var(--dsw-radius-sm) var(--dsw-radius-sm) 0;
+  background: var(--dsw-alias-interactive-bg-hover);
+}
+
+.replyIcon {
+  display: inline-flex;
+  flex: none;
+  padding-top: 2px;
+  color: var(--dsw-alias-state-business-primary);
+}
+
+.replyBody {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.replyName {
+  color: var(--dsw-alias-state-business-primary);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+}
+
+.replyText {
+  overflow: hidden;
+  color: var(--dsw-alias-label-secondary);
+  font-size: 13px;
+  line-height: 19px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.replyClose {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--dsw-radius-sm);
+  color: var(--dsw-alias-label-tertiary);
+  cursor: pointer;
+}
+
+@media (hover: hover) {
+  .replyClose:hover {
+    background: var(--dsw-alias-interactive-bg-active);
+    color: var(--dsw-alias-label-secondary);
+  }
+}
+
+/* ---- attachment chips ---- */
+
+.rail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 2px 4px 4px;
+}
+
+.chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: 220px;
+  height: 56px;
+  padding: 0 28px 0 8px;
+  overflow: hidden;
+  border: 0.5px solid var(--dsw-alias-border-l2);
+  border-radius: var(--dsw-radius-lg);
+  background: var(--dsw-specific-input-major);
+  box-sizing: border-box;
+}
+
+.chip[data-status='error'] {
+  border-color: var(--dsw-alias-state-error-primary);
+}
+
+.chip[data-kind='image'] {
+  width: 56px;
+  padding: 0;
+}
+
+.chipThumb {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.chipIcon {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--dsw-specific-bubble);
+  color: var(--dsw-alias-state-business-primary);
+}
+
+.chipBody {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.chipName {
+  overflow: hidden;
+  color: var(--dsw-alias-label-primary);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chipMeta {
+  overflow: hidden;
+  color: var(--dsw-alias-label-tertiary);
+  font-size: 12px;
+  line-height: 16px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chipMeta[data-error] {
+  display: -webkit-box;
+  color: var(--dsw-alias-state-error-primary);
+  white-space: normal;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+/* A refusal needs room for the host's sentence. */
+.chip[data-kind='file'][data-status='error'] {
+  height: auto;
+  min-height: 56px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.chipOverlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(0, 0, 0, 0.35);
+  color: var(--dsw-alias-label-primary-foreground);
+}
+
+.chipOverlay[data-error] {
+  background: color-mix(in srgb, var(--dsw-alias-state-error-primary) 55%, transparent);
+}
+
+.remove {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--dsw-alias-label-primary);
+  color: var(--dsw-alias-bg-base);
+  cursor: pointer;
+}
+
+.remove:focus-visible {
+  outline: 2px solid var(--dsw-alias-state-business-primary);
+  outline-offset: 1px;
+}
+
+.progressTrack {
+  position: absolute;
+  right: 8px;
+  bottom: 4px;
+  left: 8px;
+  height: 2px;
+  overflow: hidden;
+  border-radius: 1px;
+  background: var(--dsw-alias-interactive-bg-hover-solid);
+}
+
+.progressBar {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--dsw-alias-state-business-primary);
+  transition: width 160ms ease;
+}
+
+/* ---- phone ---- */
+
+/* The card takes focus only to put the keyboard away after a send (no ring). */
+.card:focus {
+  outline: none;
+}
+
+/* Harness: 16px text on touch screens, so iOS does not zoom into the field. */
+@media (pointer: coarse) {
+  .input :global(.arco-textarea) {
+    font-size: 16px;
+  }
+}
+
+.phoneRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+}
+
+.root[data-phone] .card {
+  gap: 4px;
+  padding: 5px;
+  border-radius: 26px;
+}
+
+.root[data-phone] .input {
+  flex: 1;
+  min-width: 0;
+  padding: 0 4px;
+}
+
+.root[data-phone] .input :global(.arco-textarea),
+.root[data-phone] .input :global(.arco-textarea:focus) {
+  padding: 9px 0;
+  font-size: 16px;
+  line-height: 22px;
+}
+
+.root[data-phone] .iconButton:global(.arco-btn),
+.root[data-phone] .round:global(.arco-btn),
+.root[data-phone] .round:global(.arco-btn:not(:disabled):hover),
+.root[data-phone] .round:global(.arco-btn:not(:disabled):active) {
+  position: relative;
+  flex: none;
+  width: 40px;
+  min-width: 40px;
+  height: 40px;
+}
+
+/* 44px tap targets around the 40px round buttons. */
+.root[data-phone] .iconButton:global(.arco-btn)::after,
+.root[data-phone] .round:global(.arco-btn)::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+}
+
+.root[data-phone] .iconButton:global(.arco-btn:not(:disabled):active) {
+  background: var(--dsw-alias-interactive-bg-hover);
+}
+
+.root[data-phone] .toolbarEnd {
+  gap: 4px;
+}
+
+/* Chips scroll sideways in one row instead of wrapping over the thread. */
+.root[data-phone] .rail {
+  flex-wrap: nowrap;
+  padding: 4px 4px 2px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+
+.root[data-phone] .rail::-webkit-scrollbar {
+  display: none;
+}
+
+.root[data-phone] .chip {
+  flex: none;
+  width: 200px;
+  scroll-snap-align: start;
+}
+
+.root[data-phone] .chip[data-kind='image'] {
+  width: 64px;
+  height: 64px;
+}
+
+.root[data-phone] .remove {
+  width: 24px;
+  height: 24px;
+}
+
+.root[data-phone] .remove::after {
+  content: '';
+  position: absolute;
+  inset: -8px;
+}
+
+/* Slash commands: a sheet that sits on the composer, above the keyboard. */
+.root[data-phone] .popover {
+  bottom: calc(100% + 6px);
+  max-height: min(42vh, 340px);
+  padding: 6px 6px 8px;
+  border-radius: 20px;
+  overscroll-behavior: contain;
+}
+
+.root[data-phone] .popoverTitle {
+  padding: 6px 12px 8px;
+  font-size: 13px;
+}
+
+.root[data-phone] .option {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-height: 48px;
+  padding: 8px 12px;
+  border-radius: 14px;
+}
+
+.root[data-phone] .option:active {
+  background: var(--dsw-alias-interactive-bg-hover);
+}
+
+.root[data-phone] .optionName {
+  font-size: 15px;
+}
+
+.root[data-phone] .optionDescription {
+  max-width: 100%;
+  white-space: normal;
+}
+
+/* In the phone row the buttons sit on the text's last line: no optical lift. */
+.root[data-phone] .round.round:global(.arco-btn) {
+  transform: none;
+}

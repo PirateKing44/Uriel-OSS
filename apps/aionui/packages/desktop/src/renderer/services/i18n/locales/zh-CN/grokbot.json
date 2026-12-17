@@ -1,0 +1,66 @@
+{
+  "title": "Grok Bots",
+  "tabs": {
+    "projects": "项目",
+    "bots": "Grok Bots"
+  },
+  "loading": "正在读取 Grok Bot…",
+  "error": "无法读取 Grok Bot。",
+  "empty": "还没有机器人。创建一个开始吧。",
+  "selectBot": "选择一个机器人以查看它的会话。",
+  "truncated": "较早的消息已被 Grok Bot 精简。",
+  "openInGrokBot": "在 Grok Bot 中打开",
+  "openInGrokBotHint": "在此机器人上打开真正的 Grok Bot 窗口。",
+  "newBot": {
+    "title": "新建机器人",
+    "nameLabel": "机器人名称",
+    "placeholder": "为你的机器人命名",
+    "create": "创建",
+    "cancel": "取消",
+    "sectionLabel": "分区（可选）"
+  },
+  "composer": {
+    "placeholder": "给此机器人发消息…",
+    "send": "发送",
+    "blocked": "打开 Grok Bot 以发送消息",
+    "landed": "已发送 — Grok Bot 已接收。",
+    "unconfirmed": "已发送，但 Grok Bot 尚未显示。"
+  },
+  "provenance": {
+    "from": "来自 Grok Bot",
+    "fromWithTime": "{{time}} · 来自 Grok Bot"
+  },
+  "blocked": {
+    "notCommandable": "Grok Bot 未以启用控制的方式运行。"
+  },
+  "remedy": {
+    "enableControl": "启用控制",
+    "openApp": "打开 Grok Bot"
+  },
+  "message": {
+    "react": "回应",
+    "reactWith": "用 {{emoji}} 回应",
+    "moreReactions": "更多表情",
+    "reply": "回复",
+    "more": "更多",
+    "copy": "复制",
+    "copyRequestId": "复制请求 ID",
+    "download": "下载",
+    "downloadNamed": "下载 {{name}}",
+    "downloadInApp": "{{name}}：请在 Grok Bot 中下载",
+    "copied": "已复制",
+    "copyFailed": "复制失败",
+    "you": "你",
+    "teammate": "队友",
+    "reactedBy": "{{who}} 回应了 {{emoji}}",
+    "removeReaction": "移除你的 {{emoji}}",
+    "reactFailed": "Grok Bot 未接受该回应。",
+    "reactUnconfirmed": "回应已发送，但 Grok Bot 尚未显示。",
+    "notReachable": "Grok Bot 在窗口中找不到这条消息。",
+    "blocked": "请在启用控制的情况下打开 Grok Bot 以回应、回复或下载",
+    "replyingTo": "回复 {{name}}",
+    "cancelReply": "取消回复",
+    "replyQuoted": "已附引用发送：Grok Bot 无法定位到要回复的消息。",
+    "earlierMessage": "一条较早的消息"
+  }
+}

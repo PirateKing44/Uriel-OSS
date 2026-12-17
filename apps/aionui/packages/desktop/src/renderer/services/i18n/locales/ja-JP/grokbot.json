@@ -1,0 +1,66 @@
+{
+  "title": "Grok Bots",
+  "tabs": {
+    "projects": "プロジェクト",
+    "bots": "Grok Bots"
+  },
+  "loading": "Grok Bot を読み込み中…",
+  "error": "Grok Bot を読み込めませんでした。",
+  "empty": "まだボットがありません。作成して始めましょう。",
+  "selectBot": "ボットを選んでスレッドを読み取ります。",
+  "truncated": "以前のメッセージは Grok Bot によって省略されました。",
+  "openInGrokBot": "Grok Bot で開く",
+  "openInGrokBotHint": "このボットで実際の Grok Bot ウィンドウを表示します。",
+  "newBot": {
+    "title": "新しいボット",
+    "nameLabel": "ボット名",
+    "placeholder": "ボットに名前を付ける",
+    "create": "作成",
+    "cancel": "キャンセル",
+    "sectionLabel": "セクション（任意）"
+  },
+  "composer": {
+    "placeholder": "このボットにメッセージ…",
+    "send": "送信",
+    "blocked": "メッセージを送るには Grok Bot を開いてください",
+    "landed": "送信済み — Grok Bot が受け取りました。",
+    "unconfirmed": "送信しましたが、Grok Bot はまだ表示していません。"
+  },
+  "provenance": {
+    "from": "Grok Bot より",
+    "fromWithTime": "{{time}} · Grok Bot より"
+  },
+  "blocked": {
+    "notCommandable": "Grok Bot が制御を有効にして実行されていません。"
+  },
+  "remedy": {
+    "enableControl": "制御を有効化",
+    "openApp": "Grok Bot を開く"
+  },
+  "message": {
+    "react": "リアクション",
+    "reactWith": "{{emoji}} でリアクション",
+    "moreReactions": "その他のリアクション",
+    "reply": "返信",
+    "more": "その他",
+    "copy": "コピー",
+    "copyRequestId": "リクエスト ID をコピー",
+    "download": "ダウンロード",
+    "downloadNamed": "{{name}} をダウンロード",
+    "downloadInApp": "{{name}}：Grok Bot でダウンロードしてください",
+    "copied": "コピーしました",
+    "copyFailed": "コピーできませんでした",
+    "you": "あなた",
+    "teammate": "チームメンバー",
+    "reactedBy": "{{who}} が {{emoji}} でリアクション",
+    "removeReaction": "自分の {{emoji}} を取り消す",
+    "reactFailed": "Grok Bot がリアクションを受け付けませんでした。",
+    "reactUnconfirmed": "リアクションを送信しましたが、Grok Bot にまだ表示されていません。",
+    "notReachable": "Grok Bot のウィンドウでそのメッセージが見つかりませんでした。",
+    "blocked": "リアクション、返信、ダウンロードには、制御を有効にして Grok Bot を開いてください",
+    "replyingTo": "{{name}} に返信",
+    "cancelReply": "返信をキャンセル",
+    "replyQuoted": "引用付きで送信しました：Grok Bot が返信先のメッセージに到達できませんでした。",
+    "earlierMessage": "以前のメッセージ"
+  }
+}

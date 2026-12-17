@@ -1,0 +1,37 @@
+{
+  "selectFile": "Выбрать файл",
+  "selectDirectory": "Выбрать директорию",
+  "pleaseSelectFile": "Пожалуйста, выберите файл",
+  "pleaseSelectDirectory": "Пожалуйста, выберите директорию",
+  "webFsPicker": {
+    "loadFailed": "Не удалось открыть этот каталог",
+    "titleDirectory": "Выберите папку на сервере",
+    "titleFile": "Выберите файл на сервере",
+    "selectedCount": "Выбрано: {{count}}",
+    "empty": "Здесь пусто",
+    "emptyFolders": "Здесь нет папок",
+    "noMatches": "Нет совпадений с «{{filter}}»",
+    "goToParent": "На уровень выше",
+    "goHome": "Перейти в домашнюю папку",
+    "pathPlaceholder": "Введите путь, например ~/Projects/",
+    "pathLabel": "Путь на сервере",
+    "breadcrumb": "Путь к папке",
+    "showHidden": "Показывать скрытые",
+    "places": "Места",
+    "recent": "Недавние",
+    "listLabel": "Папки",
+    "open": "Открыть",
+    "openNamed": "Открыть {{name}}",
+    "openFolder": "Открыть папку {{name}}",
+    "symlink": "Ссылка",
+    "symlinkTooltip": "Символическая ссылка",
+    "shortcuts": {
+      "home": "Домашняя папка",
+      "desktop": "Рабочий стол",
+      "documents": "Документы",
+      "downloads": "Загрузки",
+      "localProjects": "Локальные проекты",
+      "projects": "Проекты"
+    }
+  }
+}
