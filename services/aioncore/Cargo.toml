@@ -123,7 +123,7 @@ sqlx = { version = "0.8", features = ["runtime-tokio", "sqlite"] }
 rusqlite = { version = "0.32", features = ["bundled"] }
 
 # Auth / Crypto
-jsonwebtoken = "9"
+jsonwebtoken = { version = "10.4", default-features = false, features = ["aws_lc_rs"] }
 bcrypt = "0.17"
 aes-gcm = "0.10"
 
@@ -158,7 +158,7 @@ include_dir = "0.7"
 notify = "8"
 walkdir = "2"
 ignore = "0.4"
-zip = "2"
+zip = "9.0.5"
 git2 = { version = "0.21.0", default-features = false }
 # Source-control discard sends untracked files to the platform trash instead of
 # unlinking them (mac/win/linux, x64 + arm64).
@@ -187,8 +187,8 @@ which = "7"
 arboard = { version = "3", default-features = false }
 
 # Office
-calamine = "0.36"
-rust_xlsxwriter = "0.82"
+calamine = "0.38"
+rust_xlsxwriter = "0.100"
 sha1 = "0.10"
 sha2 = "0.10"
 
@@ -198,7 +198,7 @@ aws-sdk-bedrock = { version = "1", default-features = false, features = ["rt-tok
 aws-sdk-bedrockruntime = { version = "1", default-features = false, features = ["rt-tokio", "default-https-client"] }
 
 # TLS
-rustls = "0.23"
+rustls = "0.23.46"
 rustls-native-certs = "0.8"
 
 # Pin rustls-webpki to fix RUSTSEC-2026-{0098,0099,0104}

@@ -782,7 +782,7 @@ fn extract_zip(archive_path: &Path, runtime_root: &Path) -> Result<(), NodeRunti
         let mut file = archive
             .by_index(index)
             .map_err(|error| NodeRuntimeError::managed_invalid(format!("read zip entry failed: {error}")))?;
-        let Some(relative_path) = file.enclosed_name().map(|path| path.to_path_buf()) else {
+        let Some(relative_path) = file.enclosed_name() else {
             continue;
         };
         let output_path = runtime_root.join(relative_path);
